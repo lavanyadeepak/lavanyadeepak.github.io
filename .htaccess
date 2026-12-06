@@ -1,9 +1,31 @@
+Options -Indexes
+DirectoryIndex index.php index.html
+
+<IfModule mod_rewrite.c>
 RewriteEngine On
 
-# If the request is for a real file or directory, serve it directly
+# Never serve raw data, tooling or PHP includes
+RewriteRule ^(data|tools)/ - [F,L]
+RewriteRule ^shared/.*\.php$ - [F,L]
+
+# Real files and folders (assets, /temples/, /paws/) are served directly
 RewriteCond %{REQUEST_FILENAME} -f [OR]
 RewriteCond %{REQUEST_FILENAME} -d
 RewriteRule ^ - [L]
 
-# Otherwise, redirect to index.php with the page parameter
-RewriteRule ^([^/]+)/?$ index.php?page=$1 [L,QSA]
+# Everything else goes to the profile router: /work -> index.php?page=work
+RewriteRule ^([a-z0-9-]+)/?$ index.php?page=$1 [L,QSA]
+</IfModule>
+
+<IfModule mod_headers.c>
+Header set X-Content-Type-Options "nosniff"
+Header set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType text/css "access plus 1 week"
+ExpiresByType image/png "access plus 1 month"
+ExpiresByType image/jpeg "access plus 1 month"
+ExpiresByType application/pdf "access plus 1 month"
+</IfModule>
