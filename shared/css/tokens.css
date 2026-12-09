@@ -1,0 +1,31 @@
+/* Design tokens shared by the profile site and microsites.
+   Change an accent here and every page that uses it follows. */
+:root {
+  --bg: #FAF4E8;
+  --surface: #FFFFFF;
+  --ink: #2A1E16;
+  --muted: #5E4B3C;
+  --line: #D9CBB3;
+  --line-soft: #E6D9C2;
+
+  --accent: #8C2F1B;        /* profile: temple maroon */
+  --accent-deep: #5E1D0F;
+  --accent-ink: #FAF4E8;    /* text on accent */
+
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --radius: 16px;
+  --container: 1120px;
+  --gutter: 32px;
+}
+
+[data-theme="temples"] {
+  --accent: #8A5410;        /* saffron brown */
+  --accent-deep: #5C3709;
+}
+
+[data-theme="paws"] {
+  --accent: #2F5640;        /* leaf green */
+  --accent-deep: #1F3A2B;
+}

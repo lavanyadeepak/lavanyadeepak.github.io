@@ -1,0 +1,31 @@
+{
+  "name": "Deepak Vasudevan",
+  "penName": "Lavanya Deepak",
+  "location": "Chennai, Tamil Nadu, India",
+  "description": "Deepak Vasudevan, writing as Lavanya Deepak: software architect with 20+ years in Microsoft and open-source stacks. Work, writing, the Global Hindu Temple Network and street dog welfare.",
+  "tagline": "Software architect with 20+ years in Microsoft and open-source stacks. I build things for work, for temples and for dogs including specifically indie babies, and write about all three.",
+  "base_path": "",
+  "contact_endpoint": "https://formspree.io/f/mnqlyovo",
+  "nav": [
+    { "key": "about",   "label": "About",   "path": "about" },
+    { "key": "work",    "label": "Work",    "path": "work" },
+    { "key": "writing", "label": "Writing", "path": "writing" },
+    { "key": "temples", "label": "Temples", "path": "temples/" },
+    { "key": "paws",    "label": "Paws",    "path": "paws/" },
+    { "key": "contact", "label": "Contact", "path": "contact" }
+  ],
+  "social": [
+    { "label": "X / Twitter", "url": "https://twitter.com/lavanyadeepak" },
+    { "label": "GitHub", "url": "https://github.com/lavanyadeepak" },
+    { "label": "Blog", "url": "https://deepakvasudevan.blogspot.com/" }
+  ],
+  "about": [
+    "I am a developer and community builder. I started on the web in the late 1990s, building homepages while still in college, and I have been building ever since: intranet and extranet portals, healthcare microservices, document systems and small tools for myself.",
+    "Outside work I run two labours of love. The Global Hindu Temple Network gathers temples, hymns and pilgrim resources. The animal welfare site supports street dogs and the people who feed and protect them."
+  ],
+  "faith": [
+    "Follower of Sri Ahobila Mutt, having completed Samasrayanam (Pancha Samskaram) and Bharanyasam (Prapatti). Vadagalai Iyengar.",
+    "Firm believer in the principles of my gurudev, Sri Shanidev.",
+    "Devotee of Swamiyae Saranam Ayyappa."
+  ]
+}

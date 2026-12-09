@@ -1,0 +1,1509 @@
+{
+  "title": "108 Divya Desams",
+  "note": "The 108 abodes of Lord Vishnu praised by the Alvars. Temples that share one number (20 and 34) are counted once in the traditional 108.",
+  "source": "Compiled from the Wikipedia article \"Divya Desam\"; please verify names and spellings before relying on them.",
+  "regions": [
+    {
+      "key": "chola",
+      "name": "Chola Nadu",
+      "from": 1,
+      "to": 40,
+      "count": 40
+    },
+    {
+      "key": "nadu",
+      "name": "Nadu Nadu",
+      "from": 41,
+      "to": 42,
+      "count": 2
+    },
+    {
+      "key": "thondai",
+      "name": "Thondai Nadu",
+      "from": 43,
+      "to": 64,
+      "count": 22
+    },
+    {
+      "key": "malai",
+      "name": "Malai Nadu",
+      "from": 65,
+      "to": 77,
+      "count": 13
+    },
+    {
+      "key": "pandya",
+      "name": "Pandya Nadu",
+      "from": 78,
+      "to": 95,
+      "count": 18
+    },
+    {
+      "key": "vada",
+      "name": "Vada Nadu",
+      "from": 96,
+      "to": 106,
+      "count": 11
+    },
+    {
+      "key": "celestial",
+      "name": "Celestial abodes",
+      "from": 107,
+      "to": 108,
+      "count": 2
+    }
+  ],
+  "temples": [
+    {
+      "id": "1",
+      "number": 1,
+      "slug": "01-ranganathaswamy-temple",
+      "name": "Ranganathaswamy Temple",
+      "region": "chola",
+      "place": "Srirangam, Tiruchirappalli",
+      "state": "Tamil Nadu",
+      "perumal": "Ranganayaki Thayar",
+      "thayar": [
+        "Ranganathaswamy Perumal"
+      ]
+    },
+    {
+      "id": "2",
+      "number": 2,
+      "slug": "02-thiruko-i",
+      "name": "Thirukoḻi",
+      "region": "chola",
+      "place": "Uraiyur, Tiruchirappalli",
+      "state": "Tamil Nadu",
+      "perumal": "Aḻagiya Manavala Perumal",
+      "thayar": [
+        "Kamalavalli Nachiyar"
+      ]
+    },
+    {
+      "id": "3",
+      "number": 3,
+      "slug": "03-thirukkarambanoor",
+      "name": "Thirukkarambanoor",
+      "region": "chola",
+      "place": "Uthamarkoil, Tiruchirappalli",
+      "state": "Tamil Nadu",
+      "perumal": "Purushottama Perumal",
+      "thayar": [
+        "Purushottama Nayaki"
+      ]
+    },
+    {
+      "id": "4",
+      "number": 4,
+      "slug": "04-pundarikakshan-perumal-koil",
+      "name": "Pundarikakshan Perumal Koil",
+      "region": "chola",
+      "place": "Thiruvellarai, Tiruchirappalli",
+      "state": "Tamil Nadu",
+      "perumal": "Pundarikaksha Perumal",
+      "thayar": [
+        "Pankaja Nayaki"
+      ]
+    },
+    {
+      "id": "5",
+      "number": 5,
+      "slug": "05-vadiva-agiya-nambi-perumal-koil",
+      "name": "Vadivaḻagiya Nambi Perumal Koil",
+      "region": "chola",
+      "place": "Anbil, Tiruchirappalli",
+      "state": "Tamil Nadu",
+      "perumal": "Sundararaja Perumal",
+      "thayar": [
+        "Saundaryavalli"
+      ]
+    },
+    {
+      "id": "6",
+      "number": 6,
+      "slug": "06-appakkudathaan-perumal-koil",
+      "name": "Appakkudathaan Perumal Koil",
+      "region": "chola",
+      "place": "Koviladi, Thanjavur",
+      "state": "Tamil Nadu",
+      "perumal": "Appakudatthan Perumal",
+      "thayar": [
+        "Indravalli"
+      ]
+    },
+    {
+      "id": "7",
+      "number": 7,
+      "slug": "07-hara-saabha-vimocchana-perumal-temple",
+      "name": "Hara Saabha Vimocchana Perumal Temple",
+      "region": "chola",
+      "place": "Kandiyur, Thanjavur",
+      "state": "Tamil Nadu",
+      "perumal": "Hara Saabha Vimochana Perumal",
+      "thayar": [
+        "Kamalavalli"
+      ]
+    },
+    {
+      "id": "8",
+      "number": 8,
+      "slug": "08-thirukoodalur",
+      "name": "Thirukoodalur",
+      "region": "chola",
+      "place": "Aduthurai, Thanjavur",
+      "state": "Tamil Nadu",
+      "perumal": "Jagathrakshaga Perumal",
+      "thayar": [
+        "Padmasani"
+      ]
+    },
+    {
+      "id": "9",
+      "number": 9,
+      "slug": "09-thirukavithalam",
+      "name": "Thirukavithalam",
+      "region": "chola",
+      "place": "Kabisthalam, Thanjavur",
+      "state": "Tamil Nadu",
+      "perumal": "Gajendra Varadha Perumal",
+      "thayar": [
+        "Ramamanivalli"
+      ]
+    },
+    {
+      "id": "10",
+      "number": 10,
+      "slug": "10-thiruppullamboothangudi",
+      "name": "Thiruppullamboothangudi",
+      "region": "chola",
+      "place": "Pullabhoothangudi, Thanjavur",
+      "state": "Tamil Nadu",
+      "perumal": "Rama Perumal",
+      "thayar": [
+        "Hemambujavalli"
+      ]
+    },
+    {
+      "id": "11",
+      "number": 11,
+      "slug": "11-thiruaadhanur",
+      "name": "Thiruaadhanur",
+      "region": "chola",
+      "place": "Adanur, Thanjavur",
+      "state": "Tamil Nadu",
+      "perumal": "Andalukkum Aiyyan Perumal",
+      "thayar": [
+        "Ranganayaki Thayar"
+      ]
+    },
+    {
+      "id": "12",
+      "number": 12,
+      "slug": "12-thirukudanthai",
+      "name": "Thirukudanthai",
+      "region": "chola",
+      "place": "Kumbakonam, Thanjavur",
+      "state": "Tamil Nadu",
+      "perumal": "Aravamuda Perumal",
+      "thayar": [
+        "Komalavalli"
+      ]
+    },
+    {
+      "id": "13",
+      "number": 13,
+      "slug": "13-thiruvinnagar",
+      "name": "Thiruvinnagar",
+      "region": "chola",
+      "place": "Tirunageswaram, Thanjavur",
+      "state": "Tamil Nadu",
+      "perumal": "Uppiliappan Perumal",
+      "thayar": [
+        "Bhumidevi"
+      ]
+    },
+    {
+      "id": "14",
+      "number": 14,
+      "slug": "14-thirunaraiyur",
+      "name": "Thirunaraiyur",
+      "region": "chola",
+      "place": "Nachiyar Kovil, Thiruvarur",
+      "state": "Tamil Nadu",
+      "perumal": "Srinivasa Perumal",
+      "thayar": [
+        "Vanchulavalli"
+      ]
+    },
+    {
+      "id": "15",
+      "number": 15,
+      "slug": "15-thirucherai",
+      "name": "Thirucherai",
+      "region": "chola",
+      "place": "Tirucherai, Thanjavur",
+      "state": "Tamil Nadu",
+      "perumal": "Saranatha Perumal",
+      "thayar": [
+        "Saranayaki"
+      ]
+    },
+    {
+      "id": "16",
+      "number": 16,
+      "slug": "16-thirukannamangai",
+      "name": "Thirukannamangai",
+      "region": "chola",
+      "place": "Thirukannamangai, Thiruvarur",
+      "state": "Tamil Nadu",
+      "perumal": "Bhaktavatsala Perumal",
+      "thayar": [
+        "Abishekavalli"
+      ]
+    },
+    {
+      "id": "17",
+      "number": 17,
+      "slug": "17-thirukannapuram",
+      "name": "Thirukannapuram",
+      "region": "chola",
+      "place": "Tirukannapuram, Nagapattinam",
+      "state": "Tamil Nadu",
+      "perumal": "Sowriraja Perumal",
+      "thayar": [
+        "Kannapura Nayaki"
+      ]
+    },
+    {
+      "id": "18",
+      "number": 18,
+      "slug": "18-thirukannangudi",
+      "name": "Thirukannangudi",
+      "region": "chola",
+      "place": "Tirukannankudi, Nagapattinam",
+      "state": "Tamil Nadu",
+      "perumal": "Lokanatha Perumal",
+      "thayar": [
+        "Loganayaki"
+      ]
+    },
+    {
+      "id": "19",
+      "number": 19,
+      "slug": "19-thirunagai",
+      "name": "Thirunagai",
+      "region": "chola",
+      "place": "Nagapattinam, Nagapattinam",
+      "state": "Tamil Nadu",
+      "perumal": "Sundararaja Perumal",
+      "thayar": [
+        "Saundaryavalli"
+      ]
+    },
+    {
+      "id": "20a",
+      "number": 20,
+      "slug": "20a-thiruthanjai-mamanikoil",
+      "name": "Thiruthanjai Mamanikoil",
+      "region": "chola",
+      "place": "Thanjavur, Thanjavur",
+      "state": "Tamil Nadu",
+      "perumal": "Neelamegha Perumal",
+      "thayar": [
+        "Raktapankajavalli"
+      ]
+    },
+    {
+      "id": "20b",
+      "number": 20,
+      "slug": "20b-manikundram",
+      "name": "Manikundram",
+      "region": "chola",
+      "place": "Thanjavur, Thanjavur",
+      "state": "Tamil Nadu",
+      "perumal": "Manikundra Perumal",
+      "thayar": [
+        "Ambujavalli"
+      ]
+    },
+    {
+      "id": "20c",
+      "number": 20,
+      "slug": "20c-thanjaiyali-nagar",
+      "name": "Thanjaiyali Nagar",
+      "region": "chola",
+      "place": "Thanjavur, Thanjavur",
+      "state": "Tamil Nadu",
+      "perumal": "Narasimha Perumal",
+      "thayar": [
+        "Thanjanayaki"
+      ]
+    },
+    {
+      "id": "21",
+      "number": 21,
+      "slug": "21-thirunandhipura-vinnagaram",
+      "name": "Thirunandhipura Vinnagaram",
+      "region": "chola",
+      "place": "Nathan Kovil, Thiruvarur",
+      "state": "Tamil Nadu",
+      "perumal": "Jagannatha Perumal",
+      "thayar": [
+        "Shenbagavalli"
+      ]
+    },
+    {
+      "id": "22",
+      "number": 22,
+      "slug": "22-thiruvelliyangudi",
+      "name": "Thiruvelliyangudi",
+      "region": "chola",
+      "place": "Thiruvelliyangudi, Thanjavur",
+      "state": "Tamil Nadu",
+      "perumal": "Kolavilli Rama Perumal",
+      "thayar": [
+        "Maragadhavalli"
+      ]
+    },
+    {
+      "id": "23",
+      "number": 23,
+      "slug": "23-thiruvazhundur",
+      "name": "Thiruvazhundur",
+      "region": "chola",
+      "place": "Theranzhdur, Mayiladuthurai",
+      "state": "Tamil Nadu",
+      "perumal": "Sri Devadiraja Perumal",
+      "thayar": [
+        "Senkamalavalli"
+      ]
+    },
+    {
+      "id": "24",
+      "number": 24,
+      "slug": "24-thiruchirupuliyur",
+      "name": "Thiruchirupuliyur",
+      "region": "chola",
+      "place": "Thirusirupuliyur, Thiruvarur",
+      "state": "Tamil Nadu",
+      "perumal": "Krupasamudra Perumal",
+      "thayar": [
+        "Dayanayaki"
+      ]
+    },
+    {
+      "id": "25",
+      "number": 25,
+      "slug": "25-thiruthalaichanga-nanmadiyam",
+      "name": "Thiruthalaichanga Nanmadiyam",
+      "region": "chola",
+      "place": "Thalachangadu, Mayiladuthurai",
+      "state": "Tamil Nadu",
+      "perumal": "Chandrasaabahara Perumal",
+      "thayar": [
+        "Thalaichanga Nachiyar"
+      ]
+    },
+    {
+      "id": "26",
+      "number": 26,
+      "slug": "26-thiruindalur",
+      "name": "Thiruindalur",
+      "region": "chola",
+      "place": "Indalur, Mayiladuthurai",
+      "state": "Tamil Nadu",
+      "perumal": "Sri Parimala Ranganatha Perumal",
+      "thayar": [
+        "Parimala Ranganayaki"
+      ]
+    },
+    {
+      "id": "27",
+      "number": 27,
+      "slug": "27-thirukkavalambadi",
+      "name": "Thirukkavalambadi",
+      "region": "chola",
+      "place": "Thirunangur, Mayiladuthurai",
+      "state": "Tamil Nadu",
+      "perumal": "Gopala Krishna Perumal",
+      "thayar": [
+        "Senkamala Nachiyar"
+      ]
+    },
+    {
+      "id": "28",
+      "number": 28,
+      "slug": "28-thirukazhicheerama-vinnagaram",
+      "name": "Thirukazhicheerama Vinnagaram",
+      "region": "chola",
+      "place": "Sirkazhi, Mayiladuthurai",
+      "state": "Tamil Nadu",
+      "perumal": "Trivikrama Perumal",
+      "thayar": [
+        "Lokanayaki"
+      ]
+    },
+    {
+      "id": "29",
+      "number": 29,
+      "slug": "29-thiruarimeya-vinnagaram",
+      "name": "Thiruarimeya Vinnagaram",
+      "region": "chola",
+      "place": "Thirunangur, Mayiladuthurai",
+      "state": "Tamil Nadu",
+      "perumal": "Kudamudakoothan Perumal",
+      "thayar": [
+        "Amrudhagadavalli"
+      ]
+    },
+    {
+      "id": "30",
+      "number": 30,
+      "slug": "30-thiruvanpurushothamam",
+      "name": "Thiruvanpurushothamam",
+      "region": "chola",
+      "place": "Thirunangur, Mayiladuthurai",
+      "state": "Tamil Nadu",
+      "perumal": "Purushottama Perumal",
+      "thayar": [
+        "Purushotthama Nayaki"
+      ]
+    },
+    {
+      "id": "31",
+      "number": 31,
+      "slug": "31-thirusemponsaikoil",
+      "name": "Thirusemponsaikoil",
+      "region": "chola",
+      "place": "Thirunangur, Mayiladuthurai",
+      "state": "Tamil Nadu",
+      "perumal": "Hemaranganatha Perumal",
+      "thayar": [
+        "Sweda Pushpavalli"
+      ]
+    },
+    {
+      "id": "32",
+      "number": 32,
+      "slug": "32-thirumanimadakoil",
+      "name": "Thirumanimadakoil",
+      "region": "chola",
+      "place": "Thirunangur, Mayiladuthurai",
+      "state": "Tamil Nadu",
+      "perumal": "Sashvatha Deepaya Narayana Perumal",
+      "thayar": [
+        "Pundareegavalli"
+      ]
+    },
+    {
+      "id": "33",
+      "number": 33,
+      "slug": "33-thiruvaikunta-vinnagaram",
+      "name": "Thiruvaikunta Vinnagaram",
+      "region": "chola",
+      "place": "Thirunangur, Mayiladuthurai",
+      "state": "Tamil Nadu",
+      "perumal": "Vaikundanatha Perumal",
+      "thayar": [
+        "Vaikundavalli"
+      ]
+    },
+    {
+      "id": "34a",
+      "number": 34,
+      "slug": "34a-thiruvali",
+      "name": "Thiruvali",
+      "region": "chola",
+      "place": "Thiruvali, Mayiladuthurai",
+      "state": "Tamil Nadu",
+      "perumal": "Kedarapathivaraya Perumal",
+      "thayar": [
+        "Amrudhagadavalli"
+      ]
+    },
+    {
+      "id": "34b",
+      "number": 34,
+      "slug": "34b-thirunagari",
+      "name": "Thirunagari",
+      "region": "chola",
+      "place": "Thirunagari, Mayiladuthurai",
+      "state": "Tamil Nadu",
+      "perumal": "Devaraja Perumal",
+      "thayar": [
+        "Amurdha Valli"
+      ]
+    },
+    {
+      "id": "35",
+      "number": 35,
+      "slug": "35-thiruthevanarthogai",
+      "name": "Thiruthevanarthogai",
+      "region": "chola",
+      "place": "Thirunangur, Mayiladuthurai",
+      "state": "Tamil Nadu",
+      "perumal": "Devanayaka Perumal",
+      "thayar": [
+        "Samudradanaya"
+      ]
+    },
+    {
+      "id": "36",
+      "number": 36,
+      "slug": "36-thiruthetriambalam",
+      "name": "Thiruthetriambalam",
+      "region": "chola",
+      "place": "Thirunangur, Mayiladuthurai",
+      "state": "Tamil Nadu",
+      "perumal": "Lakshmiranga Perumal",
+      "thayar": [
+        "Rakthapankajavalli"
+      ]
+    },
+    {
+      "id": "37",
+      "number": 37,
+      "slug": "37-thirumanikoodam",
+      "name": "Thirumanikoodam",
+      "region": "chola",
+      "place": "Thirunangur, Mayiladuthurai",
+      "state": "Tamil Nadu",
+      "perumal": "Varadharaja Perumal",
+      "thayar": [
+        "Boonayagi"
+      ]
+    },
+    {
+      "id": "38",
+      "number": 38,
+      "slug": "38-thiruvellakulam",
+      "name": "Thiruvellakulam",
+      "region": "chola",
+      "place": "Thirunangur, Mayiladuthurai",
+      "state": "Tamil Nadu",
+      "perumal": "Srinivasa Perumal",
+      "thayar": [
+        "Padmavathi"
+      ]
+    },
+    {
+      "id": "39",
+      "number": 39,
+      "slug": "39-thiruparthanpalli",
+      "name": "Thiruparthanpalli",
+      "region": "chola",
+      "place": "Parthanpalli, Mayiladuthurai",
+      "state": "Tamil Nadu",
+      "perumal": "Taamaraiyaal Kelvan Perumal",
+      "thayar": [
+        "Tamarai Nayagi"
+      ]
+    },
+    {
+      "id": "40",
+      "number": 40,
+      "slug": "40-thiruchitrakoodam",
+      "name": "Thiruchitrakoodam",
+      "region": "chola",
+      "place": "Chidambaram, Cuddalore",
+      "state": "Tamil Nadu",
+      "perumal": "Govindaraja Perumal",
+      "thayar": [
+        "Pundareekavalli"
+      ]
+    },
+    {
+      "id": "41",
+      "number": 41,
+      "slug": "41-thiruvanthipuram",
+      "name": "Thiruvanthipuram",
+      "region": "nadu",
+      "place": "Thiruvanthipuram, Cuddalore",
+      "state": "Tamil Nadu",
+      "perumal": "Devanatha Perumal",
+      "thayar": [
+        "Hemambujavalli"
+      ]
+    },
+    {
+      "id": "42",
+      "number": 42,
+      "slug": "42-thirukkoyilur",
+      "name": "Thirukkoyilur",
+      "region": "nadu",
+      "place": "Thirukoyilur, Kallakurichi",
+      "state": "Tamil Nadu",
+      "perumal": "Trivikrama Perumal",
+      "thayar": [
+        "Pushpavalli"
+      ]
+    },
+    {
+      "id": "43",
+      "number": 43,
+      "slug": "43-thirukkachi-atthigiri",
+      "name": "Thirukkachi - Atthigiri",
+      "region": "thondai",
+      "place": "Kanchipuram, Kanchipuram",
+      "state": "Tamil Nadu",
+      "perumal": "Varadharaja Perumal",
+      "thayar": [
+        "Perundevi Thayar"
+      ]
+    },
+    {
+      "id": "44",
+      "number": 44,
+      "slug": "44-ashtabujagaram",
+      "name": "Ashtabujagaram",
+      "region": "thondai",
+      "place": "Kanchipuram, Kanchipuram",
+      "state": "Tamil Nadu",
+      "perumal": "Ashtabhuja Perumal",
+      "thayar": [
+        "Padmasani"
+      ]
+    },
+    {
+      "id": "45",
+      "number": 45,
+      "slug": "45-thiruthanka",
+      "name": "Thiruthanka",
+      "region": "thondai",
+      "place": "Kanchipuram, Kanchipuram",
+      "state": "Tamil Nadu",
+      "perumal": "Deepaprakasa Perumal",
+      "thayar": [
+        "Maragadhavalli"
+      ]
+    },
+    {
+      "id": "46",
+      "number": 46,
+      "slug": "46-thiruvelukkai",
+      "name": "Thiruvelukkai",
+      "region": "thondai",
+      "place": "Kanchipuram, Kanchipuram",
+      "state": "Tamil Nadu",
+      "perumal": "Yoga Narasimha Perumal",
+      "thayar": [
+        "Amritavalli"
+      ]
+    },
+    {
+      "id": "47",
+      "number": 47,
+      "slug": "47-thiruneeragam",
+      "name": "Thiruneeragam",
+      "region": "thondai",
+      "place": "Kanchipuram, Kanchipuram",
+      "state": "Tamil Nadu",
+      "perumal": "Jagadeesha Perumal",
+      "thayar": [
+        "Nilamangai Valli"
+      ]
+    },
+    {
+      "id": "48",
+      "number": 48,
+      "slug": "48-thiruppadagam",
+      "name": "Thiruppadagam",
+      "region": "thondai",
+      "place": "Kanchipuram, Kanchipuram",
+      "state": "Tamil Nadu",
+      "perumal": "Pandavadootha Perumal",
+      "thayar": [
+        "Rukmini"
+      ]
+    },
+    {
+      "id": "49",
+      "number": 49,
+      "slug": "49-nilathingal-thundam",
+      "name": "Nilathingal Thundam",
+      "region": "thondai",
+      "place": "Kanchipuram, Kanchipuram",
+      "state": "Tamil Nadu",
+      "perumal": "Chandrasooda Perumal",
+      "thayar": [
+        "Chandrasoodavalli"
+      ]
+    },
+    {
+      "id": "50",
+      "number": 50,
+      "slug": "50-thiruooragam",
+      "name": "Thiruooragam",
+      "region": "thondai",
+      "place": "Kanchipuram, Kanchipuram",
+      "state": "Tamil Nadu",
+      "perumal": "Trivikrama Perumal",
+      "thayar": [
+        "Amudavalli"
+      ]
+    },
+    {
+      "id": "51",
+      "number": 51,
+      "slug": "51-thiruvekka",
+      "name": "Thiruvekka",
+      "region": "thondai",
+      "place": "Kanchipuram, Kanchipuram",
+      "state": "Tamil Nadu",
+      "perumal": "Yathottakari Perumal",
+      "thayar": [
+        "Komalavalli"
+      ]
+    },
+    {
+      "id": "52",
+      "number": 52,
+      "slug": "52-thirukkaragam",
+      "name": "Thirukkaragam",
+      "region": "thondai",
+      "place": "Kanchipuram, Kanchipuram",
+      "state": "Tamil Nadu",
+      "perumal": "Karunagara Perumal",
+      "thayar": [
+        "Padmamani"
+      ]
+    },
+    {
+      "id": "53",
+      "number": 53,
+      "slug": "53-thirukkarvaanam",
+      "name": "Thirukkarvaanam",
+      "region": "thondai",
+      "place": "Kanchipuram, Kanchipuram",
+      "state": "Tamil Nadu",
+      "perumal": "Neelamega Perumal",
+      "thayar": [
+        "Kamalavalli"
+      ]
+    },
+    {
+      "id": "54",
+      "number": 54,
+      "slug": "54-thirukkalvanur",
+      "name": "Thirukkalvanur",
+      "region": "thondai",
+      "place": "Kanchipuram, Kanchipuram",
+      "state": "Tamil Nadu",
+      "perumal": "Adi Varaha Perumal",
+      "thayar": [
+        "Anjilai Valli"
+      ]
+    },
+    {
+      "id": "55",
+      "number": 55,
+      "slug": "55-thiruppavalavannam",
+      "name": "Thiruppavalavannam",
+      "region": "thondai",
+      "place": "Kanchipuram, Kanchipuram",
+      "state": "Tamil Nadu",
+      "perumal": "Pavalavarna Perumal",
+      "thayar": [
+        "Pavalavalli"
+      ]
+    },
+    {
+      "id": "56",
+      "number": 56,
+      "slug": "56-thiru-parameswara-vinnagaram",
+      "name": "Thiru Parameswara Vinnagaram",
+      "region": "thondai",
+      "place": "Kanchipuram, Kanchipuram",
+      "state": "Tamil Nadu",
+      "perumal": "Vaikundanatha Perumal",
+      "thayar": [
+        "Vaikundavalli"
+      ]
+    },
+    {
+      "id": "57",
+      "number": 57,
+      "slug": "57-thiruputkuzhi",
+      "name": "Thiruputkuzhi",
+      "region": "thondai",
+      "place": "Thiruputkuzhi, Kanchipuram",
+      "state": "Tamil Nadu",
+      "perumal": "Vijayaraghava Perumal",
+      "thayar": [
+        "Maragadhavalli"
+      ]
+    },
+    {
+      "id": "58",
+      "number": 58,
+      "slug": "58-thirunindravur",
+      "name": "Thirunindravur",
+      "region": "thondai",
+      "place": "Thirunindravur, Tiruvallur",
+      "state": "Tamil Nadu",
+      "perumal": "Bhaktavatsala Perumal",
+      "thayar": [
+        "Sudhavalli"
+      ]
+    },
+    {
+      "id": "59",
+      "number": 59,
+      "slug": "59-thiruvallur",
+      "name": "Thiruvallur",
+      "region": "thondai",
+      "place": "Thiruvallur, Tiruvallur",
+      "state": "Tamil Nadu",
+      "perumal": "Vaidya Veeraraghava Perumal",
+      "thayar": [
+        "Kanakavalli"
+      ]
+    },
+    {
+      "id": "60",
+      "number": 60,
+      "slug": "60-thiruvallikeni",
+      "name": "Thiruvallikeni",
+      "region": "thondai",
+      "place": "Chennai, Chennai",
+      "state": "Tamil Nadu",
+      "perumal": "Venkatakrishna Perumal",
+      "thayar": [
+        "Rukmini"
+      ]
+    },
+    {
+      "id": "61",
+      "number": 61,
+      "slug": "61-thiruneermalai-tambaram",
+      "name": "Thiruneermalai, Tambaram",
+      "region": "thondai",
+      "place": "Chengalpattu, Chengalpattu",
+      "state": "Tamil Nadu",
+      "perumal": "Neervanna Perumal",
+      "thayar": [
+        "Animamalar Mangai"
+      ]
+    },
+    {
+      "id": "62",
+      "number": 62,
+      "slug": "62-thiruvidanthai",
+      "name": "Thiruvidanthai",
+      "region": "thondai",
+      "place": "Thiruvidanthai, Chengalpattu",
+      "state": "Tamil Nadu",
+      "perumal": "Nityakalyana Perumal",
+      "thayar": [
+        "Komalavalli"
+      ]
+    },
+    {
+      "id": "63",
+      "number": 63,
+      "slug": "63-thirukkadanmallai",
+      "name": "Thirukkadanmallai",
+      "region": "thondai",
+      "place": "Mahabalipuram, Chengalpattu",
+      "state": "Tamil Nadu",
+      "perumal": "Sthalasayana Perumal",
+      "thayar": [
+        "Boosthalamangadevi"
+      ]
+    },
+    {
+      "id": "64",
+      "number": 64,
+      "slug": "64-thirukkadigai",
+      "name": "Thirukkadigai",
+      "region": "thondai",
+      "place": "Sholinghur, Vellore",
+      "state": "Tamil Nadu",
+      "perumal": "Yoga Narasimha Perumal",
+      "thayar": [
+        "Amritavalli"
+      ]
+    },
+    {
+      "id": "65",
+      "number": 65,
+      "slug": "65-thirunavai",
+      "name": "Thirunavai",
+      "region": "malai",
+      "place": "Tirunavaya, Malappuram",
+      "state": "Kerala",
+      "perumal": "Navamukunda Perumal",
+      "thayar": [
+        "Malarmangai"
+      ]
+    },
+    {
+      "id": "66",
+      "number": 66,
+      "slug": "66-thiruvithuvakodu",
+      "name": "Thiruvithuvakodu",
+      "region": "malai",
+      "place": "Thiruvithuvakoodu, Palakkad",
+      "state": "Kerala",
+      "perumal": "Abhayapradhaya Perumal",
+      "thayar": [
+        "Vithuvakoduvalli"
+      ]
+    },
+    {
+      "id": "67",
+      "number": 67,
+      "slug": "67-thrikkakara-vamanamoorthy-kshethram-thirukatkarai",
+      "name": "Thrikkakara Vamanamoorthy Kshethram (Thirukatkarai)",
+      "region": "malai",
+      "place": "Thrikkakara, Ernakulam",
+      "state": "Kerala",
+      "perumal": "Katkaraswami Perumal",
+      "thayar": [
+        "Vathsalyavalli"
+      ]
+    },
+    {
+      "id": "68",
+      "number": 68,
+      "slug": "68-thirumoozhikkalam",
+      "name": "Thirumoozhikkalam",
+      "region": "malai",
+      "place": "Thirumoozhikulam, Ernakulam",
+      "state": "Kerala",
+      "perumal": "Sookthinatha Perumal",
+      "thayar": [
+        "Madhuraveni"
+      ]
+    },
+    {
+      "id": "69",
+      "number": 69,
+      "slug": "69-sree-vallabha-temple-thiruvallavazh",
+      "name": "Sree Vallabha Temple (Thiruvallavazh)",
+      "region": "malai",
+      "place": "Thiruvalla, Pathanamthitta",
+      "state": "Kerala",
+      "perumal": "Vallabhaswami Perumal",
+      "thayar": [
+        "Vathsalyavalli"
+      ]
+    },
+    {
+      "id": "70",
+      "number": 70,
+      "slug": "70-thrikodithanam-mahavishnu-temple-thirukkodithanam",
+      "name": "Thrikodithanam Mahavishnu Temple (Thirukkodithanam)",
+      "region": "malai",
+      "place": "Thrikkodithanam, Kottayam",
+      "state": "Kerala",
+      "perumal": "Amruthanarayana Perumal",
+      "thayar": [
+        "Karpagavalli"
+      ]
+    },
+    {
+      "id": "71",
+      "number": 71,
+      "slug": "71-thrichittatt-mahavishnu-temple-thiruchengundrur",
+      "name": "Thrichittatt Mahavishnu Temple (Thiruchengundrur)",
+      "region": "malai",
+      "place": "Chengannur, Alappuzha",
+      "state": "Kerala",
+      "perumal": "Devathideva Perumal",
+      "thayar": [
+        "Rakthapankajavalli"
+      ]
+    },
+    {
+      "id": "72",
+      "number": 72,
+      "slug": "72-thiruppuliyur",
+      "name": "Thiruppuliyur",
+      "region": "malai",
+      "place": "Thripuliyur, Alappuzha",
+      "state": "Kerala",
+      "perumal": "Maayapiran Perumal",
+      "thayar": [
+        "Porkodi Nachiyar"
+      ]
+    },
+    {
+      "id": "73",
+      "number": 73,
+      "slug": "73-aranmula-parthasarathy-temple-thiruvaranvilai",
+      "name": "Aranmula Parthasarathy Temple (Thiruvaranvilai)",
+      "region": "malai",
+      "place": "Aranmula, Pathanamthitta",
+      "state": "Kerala",
+      "perumal": "Kuralappan Perumal",
+      "thayar": [
+        "Padmasani Nachiyar"
+      ]
+    },
+    {
+      "id": "74",
+      "number": 74,
+      "slug": "74-thiruvanvandoor",
+      "name": "Thiruvanvandoor",
+      "region": "malai",
+      "place": "Thiruvanvandoor, Alappuzha",
+      "state": "Kerala",
+      "perumal": "Paambanaiyappan Perumal",
+      "thayar": [
+        "Kamalavalli Nachiyar"
+      ]
+    },
+    {
+      "id": "75",
+      "number": 75,
+      "slug": "75-thiruvananthapuram",
+      "name": "Thiruvananthapuram",
+      "region": "malai",
+      "place": "Thiruvananthapuram, Thiruvananthapuram",
+      "state": "Kerala",
+      "perumal": "Ananthapadmanabhaswami Perumal",
+      "thayar": [
+        "Harilakshmi"
+      ]
+    },
+    {
+      "id": "76",
+      "number": 76,
+      "slug": "76-thiruvattaru",
+      "name": "Thiruvattaru",
+      "region": "malai",
+      "place": "Thiruvattar, Kanyakumari",
+      "state": "Tamil Nadu",
+      "perumal": "Adhikesava Perumal",
+      "thayar": [
+        "Maragadhavalli"
+      ]
+    },
+    {
+      "id": "77",
+      "number": 77,
+      "slug": "77-thiruvanparisaram",
+      "name": "Thiruvanparisaram",
+      "region": "malai",
+      "place": "Thiruppathisaram, Kanyakumari",
+      "state": "Tamil Nadu",
+      "perumal": "Thiruvaḻmarbhan Perumal",
+      "thayar": [
+        "Kamalavalli"
+      ]
+    },
+    {
+      "id": "78",
+      "number": 78,
+      "slug": "78-thirukkurungudi",
+      "name": "Thirukkurungudi",
+      "region": "pandya",
+      "place": "Thirukkurungudi, Tirunelveli",
+      "state": "Tamil Nadu",
+      "perumal": "Vamanakshetrapoornaya Perumal",
+      "thayar": [
+        "Vamanakshetravalli"
+      ]
+    },
+    {
+      "id": "79",
+      "number": 79,
+      "slug": "79-thirucheeravaramangai",
+      "name": "Thirucheeravaramangai",
+      "region": "pandya",
+      "place": "Nanguneri, Tirunelveli",
+      "state": "Tamil Nadu",
+      "perumal": "Thothadhrinatha Perumal",
+      "thayar": [
+        "Chireevaramangaivalli"
+      ]
+    },
+    {
+      "id": "80",
+      "number": 80,
+      "slug": "80-thiruvaigundam",
+      "name": "Thiruvaigundam",
+      "region": "pandya",
+      "place": "Srivaikuntam, Thoothukudi",
+      "state": "Tamil Nadu",
+      "perumal": "Vaikuntanatha Perumal",
+      "thayar": [
+        "Boonayagi",
+        "Vaigundavalli"
+      ]
+    },
+    {
+      "id": "81",
+      "number": 81,
+      "slug": "81-thiruvaragunamangai",
+      "name": "Thiruvaragunamangai",
+      "region": "pandya",
+      "place": "Natham, Thoothukudi",
+      "state": "Tamil Nadu",
+      "perumal": "Vijayasana Perumal",
+      "thayar": [
+        "Varagunavalli"
+      ]
+    },
+    {
+      "id": "82",
+      "number": 82,
+      "slug": "82-thiruppuliangudi",
+      "name": "Thiruppuliangudi",
+      "region": "pandya",
+      "place": "Thirupulingudi, Thoothukudi",
+      "state": "Tamil Nadu",
+      "perumal": "Kaaichina Vendhan Perumal",
+      "thayar": [
+        "Malarmagal Nachiyar",
+        "Poomagal Nachiyar"
+      ]
+    },
+    {
+      "id": "83",
+      "number": 83,
+      "slug": "83-thirutholaivillimangalam-navathirupathi",
+      "name": "Thirutholaivillimangalam (Navathirupathi)",
+      "region": "pandya",
+      "place": "Tholavillimangalam, Thoothukudi",
+      "state": "Tamil Nadu",
+      "perumal": "Aravindalochana Perumal",
+      "thayar": [
+        "Karunthadanganni Nachiyar"
+      ]
+    },
+    {
+      "id": "84",
+      "number": 84,
+      "slug": "84-thirukkulandai-navathirupathi",
+      "name": "Thirukkulandai (Navathirupathi)",
+      "region": "pandya",
+      "place": "Perungulam, Thoothukudi",
+      "state": "Tamil Nadu",
+      "perumal": "Srinivasa Perumal",
+      "thayar": [
+        "Alamelumangai Thayar",
+        "Kulandhai Valli"
+      ]
+    },
+    {
+      "id": "85",
+      "number": 85,
+      "slug": "85-thirukkolur-navathirupathi",
+      "name": "Thirukkolur (Navathirupathi)",
+      "region": "pandya",
+      "place": "Thirukolur, Thoothukudi",
+      "state": "Tamil Nadu",
+      "perumal": "Vaithamanithi Perumal",
+      "thayar": [
+        "Amudhavalli",
+        "Koloorvalli"
+      ]
+    },
+    {
+      "id": "86",
+      "number": 86,
+      "slug": "86-thirupperai",
+      "name": "Thirupperai",
+      "region": "pandya",
+      "place": "Thenthiruperai, Thoothukudi",
+      "state": "Tamil Nadu",
+      "perumal": "Magara Nedungkuḻai Kathar Perumal",
+      "thayar": [
+        "Kuḻaikkadhu Valli",
+        "Thirupperai Nachiyar"
+      ]
+    },
+    {
+      "id": "87",
+      "number": 87,
+      "slug": "87-thirukkurugur",
+      "name": "Thirukkurugur",
+      "region": "pandya",
+      "place": "Alwarthirunagari, Thoothukudi",
+      "state": "Tamil Nadu",
+      "perumal": "Aadhinatha Perumal",
+      "thayar": [
+        "Aadhinadha Valli",
+        "Gurukoor Valli"
+      ]
+    },
+    {
+      "id": "88",
+      "number": 88,
+      "slug": "88-srivillipputhur",
+      "name": "Srivillipputhur",
+      "region": "pandya",
+      "place": "Srivilliputhur, Virudhunagar",
+      "state": "Tamil Nadu",
+      "perumal": "Vatapatrasayee Perumal",
+      "thayar": [
+        "Kodhadevi"
+      ]
+    },
+    {
+      "id": "89",
+      "number": 89,
+      "slug": "89-thiruthangal",
+      "name": "Thiruthangal",
+      "region": "pandya",
+      "place": "Thiruthankal, Virudhunagar",
+      "state": "Tamil Nadu",
+      "perumal": "Narayana Perumal",
+      "thayar": [
+        "Sengamala Thayar"
+      ]
+    },
+    {
+      "id": "90",
+      "number": 90,
+      "slug": "90-thirukkoodal",
+      "name": "Thirukkoodal",
+      "region": "pandya",
+      "place": "Madurai, Madurai",
+      "state": "Tamil Nadu",
+      "perumal": "Koodal Aḻagar Perumal",
+      "thayar": [
+        "Madhuravalli Thayar"
+      ]
+    },
+    {
+      "id": "91",
+      "number": 91,
+      "slug": "91-thirumaliruncholai",
+      "name": "Thirumaliruncholai",
+      "region": "pandya",
+      "place": "Alagar Koyil, Madurai",
+      "state": "Tamil Nadu",
+      "perumal": "Kallaḻagar Perumal",
+      "thayar": [
+        "Sundaravalli"
+      ]
+    },
+    {
+      "id": "92",
+      "number": 92,
+      "slug": "92-thirumogur",
+      "name": "Thirumogur",
+      "region": "pandya",
+      "place": "Thirumohur, Madurai",
+      "state": "Tamil Nadu",
+      "perumal": "Kalamega Perumal",
+      "thayar": [
+        "Mohavalli"
+      ]
+    },
+    {
+      "id": "93",
+      "number": 93,
+      "slug": "93-thirukkoshtiyur",
+      "name": "Thirukkoshtiyur",
+      "region": "pandya",
+      "place": "Thirukoshtiyur, Sivaganga",
+      "state": "Tamil Nadu",
+      "perumal": "Uraga Mellanayaan Perumal",
+      "thayar": [
+        "Mahalakshmi"
+      ]
+    },
+    {
+      "id": "94",
+      "number": 94,
+      "slug": "94-thiruppullani",
+      "name": "Thiruppullani",
+      "region": "pandya",
+      "place": "Thirupullani, Ramanathapuram",
+      "state": "Tamil Nadu",
+      "perumal": "Kalyana Jagannatha Perumal",
+      "thayar": [
+        "Kalyanavalli",
+        "Padmasani"
+      ]
+    },
+    {
+      "id": "95",
+      "number": 95,
+      "slug": "95-thirumeyyam",
+      "name": "Thirumeyyam",
+      "region": "pandya",
+      "place": "Thirumayam, Pudukottai",
+      "state": "Tamil Nadu",
+      "perumal": "Sathyagirinatha Perumal",
+      "thayar": [
+        "Uyya Vandha Nachiyar"
+      ]
+    },
+    {
+      "id": "96",
+      "number": 96,
+      "slug": "96-thiruvayodhi-ayodhya",
+      "name": "Thiruvayodhi (Ayodhya)",
+      "region": "vada",
+      "place": "Ayodhya, Ayodhya",
+      "state": "Uttar Pradesh",
+      "perumal": "Ramachandra Perumal",
+      "thayar": [
+        "Seethadevi"
+      ]
+    },
+    {
+      "id": "97",
+      "number": 97,
+      "slug": "97-naimisaranyam",
+      "name": "Naimisaranyam",
+      "region": "vada",
+      "place": "Misrikh Neemsar, Sitapur",
+      "state": "Uttar Pradesh",
+      "perumal": "Devaraja Perumal",
+      "thayar": [
+        "Harilakshmi"
+      ]
+    },
+    {
+      "id": "98",
+      "number": 98,
+      "slug": "98-thirupruthi-jyothirmath",
+      "name": "Thirupruthi (Jyothirmath)",
+      "region": "vada",
+      "place": "Jyotirmath, Chamoli",
+      "state": "Uttarakhand",
+      "perumal": "Paramapurusha Perumal",
+      "thayar": [
+        "Parimalavalli"
+      ]
+    },
+    {
+      "id": "99",
+      "number": 99,
+      "slug": "99-thirukkandamenum-kadinagar",
+      "name": "Thirukkandamenum Kadinagar",
+      "region": "vada",
+      "place": "Devaprayag, Tehri Garhwal",
+      "state": "Uttarakhand",
+      "perumal": "Purushottama Perumal",
+      "thayar": [
+        "Pundareegavalli"
+      ]
+    },
+    {
+      "id": "100",
+      "number": 100,
+      "slug": "100-thiruvadari-badrinath",
+      "name": "Thiruvadari (Badrinath)",
+      "region": "vada",
+      "place": "Badrinath, Chamoli",
+      "state": "Uttarakhand",
+      "perumal": "Badrinarayana Perumal",
+      "thayar": [
+        "Aravindhavalli"
+      ]
+    },
+    {
+      "id": "101",
+      "number": 101,
+      "slug": "101-thiru-saligram-muktinath",
+      "name": "Thiru Saligram (Muktinath)",
+      "region": "vada",
+      "place": "Muktinath Valley, Mustang",
+      "state": "Nepal",
+      "perumal": "Srimurti Perumal",
+      "thayar": [
+        "Sridevi"
+      ]
+    },
+    {
+      "id": "102",
+      "number": 102,
+      "slug": "102-thiruvadamadurai-mathura",
+      "name": "Thiruvadamadurai (Mathura)",
+      "region": "vada",
+      "place": "Mathura, Mathura",
+      "state": "Uttar Pradesh",
+      "perumal": "Govardhanagiridhari Perumal",
+      "thayar": [
+        "Satyabama"
+      ]
+    },
+    {
+      "id": "103",
+      "number": 103,
+      "slug": "103-thiruvaipadi-gokula",
+      "name": "Thiruvaipadi (Gokula)",
+      "region": "vada",
+      "place": "Gokul, Mathura",
+      "state": "Uttar Pradesh",
+      "perumal": "Navamohanakrishna Perumal",
+      "thayar": [
+        "Rukmini",
+        "Sathyabama"
+      ]
+    },
+    {
+      "id": "104",
+      "number": 104,
+      "slug": "104-thirudwarakai-dwarka",
+      "name": "Thirudwarakai (Dwarka)",
+      "region": "vada",
+      "place": "Dwarka, Devbhoomi Dwarka",
+      "state": "Gujarat",
+      "perumal": "Dwarakadheesha Perumal",
+      "thayar": [
+        "Rukmini"
+      ]
+    },
+    {
+      "id": "105",
+      "number": 105,
+      "slug": "105-singavel-kundram-ahobilam",
+      "name": "Singavel Kundram (Ahobilam)",
+      "region": "vada",
+      "place": "Ahobilam, Kurnool",
+      "state": "Andhra Pradesh",
+      "perumal": "Prahlada Varada Narasimha Swamy",
+      "thayar": [
+        "Lakshmi"
+      ]
+    },
+    {
+      "id": "106",
+      "number": 106,
+      "slug": "106-thiruvenkadam",
+      "name": "Thiruvenkadam",
+      "region": "vada",
+      "place": "Tirupati, Chittoor",
+      "state": "Andhra Pradesh",
+      "perumal": "Srinivasa Perumal",
+      "thayar": [
+        "Padmavati"
+      ]
+    },
+    {
+      "id": "107",
+      "number": 107,
+      "slug": "107-tirupparkatal-kshira-sagara",
+      "name": "Tirupparkatal (Kshira Sagara)",
+      "region": "celestial",
+      "place": "Not on earth (higher heavens)",
+      "state": "",
+      "perumal": "Parkadal Natha Perumal",
+      "thayar": [
+        "Kadal Magal"
+      ]
+    },
+    {
+      "id": "108",
+      "number": 108,
+      "slug": "108-tirupparamapadam-vaikuntha",
+      "name": "Tirupparamapadam (Vaikuntha)",
+      "region": "celestial",
+      "place": "Not on earth (Paravyoma)",
+      "state": "",
+      "perumal": "Paramapada Nathan",
+      "thayar": [
+        "Paramapada Nayaki"
+      ]
+    }
+  ]
+}

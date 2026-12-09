@@ -1,0 +1,40 @@
+{
+  "projects": [
+    {
+      "id": "todolist-web",
+      "title": "ToDoList Web",
+      "summary": "A web rebuild of the AbstractSpoon ToDoList desktop app, as a replacement for Microsoft To Do.",
+      "stack": ["Node", "EJS", "SQLite"],
+      "featured": true,
+      "placeholder": false,
+      "url": null
+    },
+    {
+      "id": "spiritual-chanting",
+      "title": "Spiritual Chanting",
+      "summary": "A system for managing and organizing spiritual chants and meditations.",
+      "stack": ["Javascript", "HTML", "CSS"],
+      "featured": true,
+      "placeholder": false,
+      "url": null
+    },
+    {
+      "id": "spiritual-chanting-android",
+      "title": "Spiritual Chanting - Android",
+      "summary": "A mobile app for managing and organizing spiritual chants and meditations on Android devices.",
+      "stack": ["Flutter"],
+      "featured": true,
+      "placeholder": true,
+      "url": null
+    },
+    {
+      "id": "tweet-helper",
+      "title": "Tweet Bank",
+      "summary": "A tool to generate tweets from a bank of pre-written tweets, allowing users to click a button to post a tweet from the bank or copy a tweet to their clipboard.",
+      "stack": ["Node", "Express", "JSON"],
+      "featured": true,
+      "placeholder": false,
+      "url": null
+    }
+  ]
+}

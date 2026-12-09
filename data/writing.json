@@ -1,0 +1,16 @@
+{
+  "blogs": [
+    { "title": "Deepak Vasudevan", "url": "https://deepakvasudevan.blogspot.com/", "note": "Main blog" },
+    { "title": "Lavanya Deepak", "url": "https://lavanyadeepak.blogspot.com/", "note": "Earlier writing" },
+    { "title": "LD Voyage", "url": "https://ldvoyage.wordpress.com/", "note": "Travel" },
+    { "title": "Views and Reviews", "url": "https://viewsreviews.wordpress.com/", "note": "Opinion and reviews" }
+  ],
+  "tips": [
+    { "title": "New Scripting Console", "file": "downloads/tips/new_scripting_console.pdf" },
+    { "title": "Elegant Email Hyperlinks", "file": "downloads/tips/elegant_email_hyperlinks.pdf" },
+    { "title": "Tooltips with HTML Entities", "file": "downloads/tips/tooltips_with_html_entities.pdf" },
+    { "title": "Netscape Communicator Tips", "file": "downloads/tips/netscape_communicator_tips.pdf" },
+    { "title": "Netscape Communicator Discovery", "file": "downloads/tips/netscape_communicator_discovery.pdf" },
+    { "title": "If a Vandalur Zoo Tiger Appears Before Me (in Indru Minnithazh & Nakkal Naiyandi Nana compilation) — Page 7", "file": "downloads/tips/puli_contest.pdf#page=7" }
+  ]
+}

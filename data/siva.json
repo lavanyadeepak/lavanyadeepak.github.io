@@ -1,0 +1,5546 @@
+{
+  "title": "Siva temples",
+  "note": "Compiled from the Tevaram Paadal Petra Sthalams lists. Spelling follows the source PDFs.",
+  "expected": 276,
+  "regions": [
+    {
+      "key": "sozha-north",
+      "name": "Sozha Nadu (North)",
+      "count": 68,
+      "first": "1",
+      "last": "61",
+      "pdf": "temples/siva/northsozha.pdf"
+    },
+    {
+      "key": "sozha-south",
+      "name": "Sozha Nadu (South)",
+      "count": 130,
+      "first": "62",
+      "last": "182",
+      "pdf": "temples/siva/southsozha.pdf"
+    },
+    {
+      "key": "thondai",
+      "name": "Thondai Nadu",
+      "count": 34,
+      "first": "244",
+      "last": "273",
+      "pdf": "temples/siva/thondai.pdf"
+    },
+    {
+      "key": "nadu",
+      "name": "Nadu Nadu",
+      "count": 1,
+      "first": "238",
+      "last": "238",
+      "pdf": "temples/siva/nadu.pdf"
+    },
+    {
+      "key": "pandya",
+      "name": "Pandya Nadu",
+      "count": 14,
+      "first": "196",
+      "last": "210",
+      "pdf": "temples/siva/pandya.pdf"
+    },
+    {
+      "key": "kongu",
+      "name": "Kongu Nadu",
+      "count": 8,
+      "first": "210",
+      "last": "216b",
+      "pdf": "temples/siva/kongu.pdf"
+    },
+    {
+      "key": "malai",
+      "name": "Malai Nadu",
+      "count": 1,
+      "first": "209",
+      "last": "209",
+      "pdf": "temples/siva/malai.pdf"
+    },
+    {
+      "key": "vada",
+      "name": "Vada Nadu",
+      "count": 5,
+      "first": "239",
+      "last": "243",
+      "pdf": "temples/siva/vada.pdf"
+    },
+    {
+      "key": "thulluva",
+      "name": "Thulluva Nadu",
+      "count": 1,
+      "first": "274",
+      "last": "274",
+      "pdf": "temples/siva/thulluva.pdf"
+    },
+    {
+      "key": "ezha",
+      "name": "Ezha Nadu",
+      "count": 2,
+      "first": "195a",
+      "last": "195b",
+      "pdf": "temples/siva/eazha.pdf"
+    }
+  ],
+  "temples": [
+    {
+      "id": "1",
+      "name": "Natrajar",
+      "region": "sozha-north",
+      "deities": [
+        "Tirumoolanathar",
+        "Natrajar",
+        "Sivakamiammai",
+        "Ummaiammai"
+      ],
+      "theerthams": "Sivagangai",
+      "sthalaVriksham": "Ala maram",
+      "pathigam": [
+        "Sambandar",
+        "Appar",
+        "Sundarar"
+      ],
+      "place": "Chidambaram",
+      "state": "Tamil Nadu",
+      "access": "Chidambaram, Tamil Nadu (This is an important town in Tamil Nadu and is well-connected by Road and Rail routes)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "1-natrajar"
+    },
+    {
+      "id": "2a",
+      "name": "Pasupatheswarar",
+      "region": "sozha-north",
+      "deities": [
+        "Pasupatheswarar",
+        "Nallanayaki"
+      ],
+      "theerthams": "Sivagangai",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar"
+      ],
+      "place": "Tiruvetkalam",
+      "state": "Tamil Nadu",
+      "access": "Tiruvetkalam, Tamil Nadu (3 Kms east of Chidambaram)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "2a-pasupatheswarar"
+    },
+    {
+      "id": "2b",
+      "name": "Pasupatheswarar",
+      "region": "sozha-north",
+      "deities": [
+        "Pasupatheswarar",
+        "Santhanayagi"
+      ],
+      "theerthams": "",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Appar"
+      ],
+      "place": "Tirukondeeswaram",
+      "state": "Tamil Nadu",
+      "access": "Tirukondeeswaram, Tamil Nadu (2.5 Kms West of Nannilam Railway Station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "2b-pasupatheswarar"
+    },
+    {
+      "id": "3",
+      "name": "Uchinathar",
+      "region": "sozha-north",
+      "deities": [
+        "Uchinathar",
+        "Kanakambigai"
+      ],
+      "theerthams": "Kruba Samuthiram",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tirunelvoyal",
+      "state": "Tamil Nadu",
+      "access": "Tirunelvoyal, Tamil Nadu (2.5 Kms South-East to Chidambaram and is adjacent to Sivapuri)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "3-uchinathar"
+    },
+    {
+      "id": "4",
+      "name": "Paulvananathar",
+      "region": "sozha-north",
+      "deities": [
+        "Paulvananathar",
+        "Vedanayaki"
+      ],
+      "theerthams": "",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar",
+        "Sundarar"
+      ],
+      "place": "Tirukazhippalai",
+      "state": "Tamil Nadu",
+      "access": "Tirukazhippalai, Tamil Nadu (Near Sivapuri)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "4-paulvananathar"
+    },
+    {
+      "id": "5",
+      "name": "Sivalogathyagar",
+      "region": "sozha-north",
+      "deities": [
+        "Sivalogathyagar",
+        "Tiruvenneerrutrammai"
+      ],
+      "theerthams": "Panchakshara theertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tiruperumanam",
+      "state": "Tamil Nadu",
+      "access": "Tiruperumanam, Tamil Nadu (6 Kms from Kollidam Railway Station near Chidambaram)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "5-sivalogathyagar"
+    },
+    {
+      "id": "6",
+      "name": "Tirumaniazhagar",
+      "region": "sozha-north",
+      "deities": [
+        "Tirumaniazhagar",
+        "Vadivammai"
+      ],
+      "theerthams": "Manthira Pushkarani",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tirumayendrapalli",
+      "state": "Tamil Nadu",
+      "access": "Tirumayendrapalli, Tamil Nadu (6 Kms Eastward from Kollidam Railway Station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "6-tirumaniazhagar"
+    },
+    {
+      "id": "7",
+      "name": "Mullaivannathar",
+      "region": "sozha-north",
+      "deities": [
+        "Mullaivannathar",
+        "Kothaiammai"
+      ],
+      "theerthams": "Chakara theertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tirumullaivoyal",
+      "state": "Tamil Nadu",
+      "access": "Tirumullaivoyal, Tamil Nadu (15 Kms East of Sirkali, on the Sea Shore)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "7-mullaivannathar"
+    },
+    {
+      "id": "8",
+      "name": "Sundareswar",
+      "region": "sozha-north",
+      "deities": [
+        "Sundareswar",
+        "Azhagammai"
+      ],
+      "theerthams": "Ambuvi",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tirukalikamur",
+      "state": "Tamil Nadu",
+      "access": "Tirukalikamur, Tamil Nadu (5 Kms South-West to Then-Thirumullaivoyal)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "8-sundareswar"
+    },
+    {
+      "id": "9",
+      "name": "Chayavaneswarar",
+      "region": "sozha-north",
+      "deities": [
+        "Chayavaneswarar",
+        "Kuyilinunanmozhiammai"
+      ],
+      "theerthams": "Kaveri",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tirusaikkadu",
+      "state": "Tamil Nadu",
+      "access": "Tirusaikkadu, Tamil Nadu (About 15 Kms South-East of Sirkali)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "9-chayavaneswarar"
+    },
+    {
+      "id": "10",
+      "name": "Pallavaneswarar",
+      "region": "sozha-north",
+      "deities": [
+        "Pallavaneswarar",
+        "Soundara Nayaki"
+      ],
+      "theerthams": "Kaveri",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "TTiruppalaneeswarar",
+      "state": "Tamil Nadu",
+      "access": "TTiruppalaneeswarar, Tamil Nadu (About 16 Kms South-East of Sirkali)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "10-pallavaneswarar"
+    },
+    {
+      "id": "11",
+      "name": "Swetaranyeswarar",
+      "region": "sozha-north",
+      "deities": [
+        "Swetaranyeswarar",
+        "Brahma Vidyanayaki"
+      ],
+      "theerthams": "Soma, Surya, Agni theertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar",
+        "Sundarar"
+      ],
+      "place": "Tiruvenkadu",
+      "state": "Tamil Nadu",
+      "access": "Tiruvenkadu, Tamil Nadu (11 Kms East of Vaideeswaran Koil)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "11-swetaranyeswarar"
+    },
+    {
+      "id": "12",
+      "name": "Araniya Sundareswarar",
+      "region": "sozha-north",
+      "deities": [
+        "Araniya Sundareswarar",
+        "Akilanda nayaki"
+      ],
+      "theerthams": "Amirthapoigai",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Keezhai Tirukattupalli",
+      "state": "Tamil Nadu",
+      "access": "Keezhai Tirukattupalli, Tamil Nadu (1.5 West of Thiruvenkadu)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "12-araniya-sundareswarar"
+    },
+    {
+      "id": "13",
+      "name": "Velladai Eswaran",
+      "region": "sozha-north",
+      "deities": [
+        "Velladai Eswaran",
+        "Kaviyankanniammai"
+      ],
+      "theerthams": "",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Sundarar"
+      ],
+      "place": "Tirukkarugavur",
+      "state": "Tamil Nadu",
+      "access": "Tirukkarugavur, Tamil Nadu (About 6 Kms East of Sirkali, en route Thirumullaivoil)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "13-velladai-eswaran"
+    },
+    {
+      "id": "14a",
+      "name": "Brahmapureesar",
+      "region": "sozha-north",
+      "deities": [
+        "Brahmapureesar",
+        "Tiruthoniyappar",
+        "Tirunilainayaki",
+        "Periyanayaki"
+      ],
+      "theerthams": "Brahma theertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar",
+        "Sundarar"
+      ],
+      "place": "Sirkali",
+      "state": "Tamil Nadu",
+      "access": "Sirkali, Tamil Nadu (This is a significant Railway Station of Tamil Nadu)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "14a-brahmapureesar"
+    },
+    {
+      "id": "14b",
+      "name": "Brahmapureesar",
+      "region": "sozha-north",
+      "deities": [
+        "Brahmapureesar",
+        "Poonkuzhalnayagi"
+      ],
+      "theerthams": "Annamampoigai",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Thirvambarpperunthirukoyil",
+      "state": "Tamil Nadu",
+      "access": "Thirvambarpperunthirukoyil, Tamil Nadu (3 Kms from Poonthotta Railway Station, which is near Peralam Railway Station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "14b-brahmapureesar"
+    },
+    {
+      "id": "15",
+      "name": "Chathapurinathar",
+      "region": "sozha-north",
+      "deities": [
+        "Chathapurinathar",
+        "Osai Kodutha nayagi"
+      ],
+      "theerthams": "Surya theertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar",
+        "Sundarar"
+      ],
+      "place": "Tirukolakka",
+      "state": "Tamil Nadu",
+      "access": "Tirukolakka, Tamil Nadu (About 1 Km West of Chidambaram)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "15-chathapurinathar"
+    },
+    {
+      "id": "16",
+      "name": "Vaidhyanathar",
+      "region": "sozha-north",
+      "deities": [
+        "Vaidhyanathar",
+        "Thaiyalnayagi"
+      ],
+      "theerthams": "Sidhamirtha theertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar"
+      ],
+      "place": "Vaitheeswarankoil",
+      "state": "Tamil Nadu",
+      "access": "Vaitheeswarankoil, Tamil Nadu (This Railway Station is located 6 Kms South-West of Sirkali)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "16-vaidhyanathar"
+    },
+    {
+      "id": "16a",
+      "name": "Kannayiranathar",
+      "region": "sozha-north",
+      "deities": [
+        "Kannayiranathar",
+        "Muruguvalar Kothainayaki"
+      ],
+      "theerthams": "Indra theertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tirukannarkoil",
+      "state": "Tamil Nadu",
+      "access": "Tirukannarkoil, Tamil Nadu (About 2.5 Kms South-West of Vaitheeswaran Koil)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "16a-kannayiranathar"
+    },
+    {
+      "id": "16b",
+      "name": "Kannayiranathar",
+      "region": "sozha-north",
+      "deities": [
+        "Kannayiranathar",
+        "Kayilayanayagi"
+      ],
+      "theerthams": "Brahma",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tirukkarayil",
+      "state": "Tamil Nadu",
+      "access": "Tirukkarayil, Tamil Nadu (5 Kms south-West of Mavur Road Railway Station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "16b-kannayiranathar"
+    },
+    {
+      "id": "17",
+      "name": "Kadaimudinathar",
+      "region": "sozha-north",
+      "deities": [
+        "Kadaimudinathar",
+        "Abiramiammai"
+      ],
+      "theerthams": "",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tirukadaimudi",
+      "state": "Tamil Nadu",
+      "access": "Tirukadaimudi, Tamil Nadu (3 Kms from Anandhathandavapuram)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "17-kadaimudinathar"
+    },
+    {
+      "id": "18",
+      "name": "Mahalakshminathar",
+      "region": "sozha-north",
+      "deities": [
+        "Mahalakshminathar",
+        "Ulaganayaki"
+      ],
+      "theerthams": "",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar",
+        "Sundarar"
+      ],
+      "place": "Tiruninrayur",
+      "state": "Tamil Nadu",
+      "access": "Tiruninrayur, Tamil Nadu (3 Kms from Anandhathandavapuram)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "18-mahalakshminathar"
+    },
+    {
+      "id": "19",
+      "name": "Sivaloganathar",
+      "region": "sozha-north",
+      "deities": [
+        "Sivaloganathar",
+        "Chokkanayakiammai"
+      ],
+      "theerthams": "",
+      "sthalaVriksham": "Punga maram",
+      "pathigam": [
+        "Sambandar",
+        "Appar",
+        "Sundarar"
+      ],
+      "place": "Tirupungur",
+      "state": "Tamil Nadu",
+      "access": "Tirupungur, Tamil Nadu (5 Kms Westward from Vaitheeswaran Koil Railway Station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "19-sivaloganathar"
+    },
+    {
+      "id": "20",
+      "name": "Arutsomanathar",
+      "region": "sozha-north",
+      "deities": [
+        "Arutsomanathar",
+        "Veyuru"
+      ],
+      "theerthams": "Sengkazhunee",
+      "sthalaVriksham": "Makizhamaran",
+      "pathigam": [
+        "Sundarar"
+      ],
+      "place": "Tiruneedur",
+      "state": "Tamil Nadu",
+      "access": "Tiruneedur, Tamil Nadu (Located north of Mayuram)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "20-arutsomanathar"
+    },
+    {
+      "id": "21",
+      "name": "Aapachsagayar",
+      "region": "sozha-north",
+      "deities": [
+        "Aapachsagayar",
+        "Periyanaagi"
+      ],
+      "theerthams": "Agni",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar"
+      ],
+      "place": "Tiruanniyur",
+      "state": "Tamil Nadu",
+      "access": "Tiruanniyur, Tamil Nadu (3 km to the North-west of Tiruveezhimizhalai.)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "21-aapachsagayar"
+    },
+    {
+      "id": "22",
+      "name": "Kalyana Sundarar",
+      "region": "sozha-north",
+      "deities": [
+        "Kalyana Sundarar",
+        "Parimala Sugantha Nayagi"
+      ],
+      "theerthams": "",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Sundarar"
+      ],
+      "place": "Tiruvelvikudi",
+      "state": "Tamil Nadu",
+      "access": "Tiruvelvikudi, Tamil Nadu (5 Kms North-East of Courtallam, near Mayuram)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "22-kalyana-sundarar"
+    },
+    {
+      "id": "23",
+      "name": "Airavatanathar",
+      "region": "sozha-north",
+      "deities": [
+        "Airavatanathar",
+        "Malarkuzhal Maathammai"
+      ],
+      "theerthams": "",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sundarar"
+      ],
+      "place": "Tiruedirkollpadi",
+      "state": "Tamil Nadu",
+      "access": "Tiruedirkollpadi, Tamil Nadu (3 Kms North-West of Thiruvelvikudi)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "23-airavatanathar"
+    },
+    {
+      "id": "24",
+      "name": "Arulvallalnathar",
+      "region": "sozha-north",
+      "deities": [
+        "Arulvallalnathar",
+        "Yazhin Menmozhiyammai"
+      ],
+      "theerthams": "Samuthra",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar"
+      ],
+      "place": "Tirumananjeri",
+      "state": "Tamil Nadu",
+      "access": "Tirumananjeri, Tamil Nadu (Next to Mayuram; 8 Kms from Courtallam Station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "24-arulvallalnathar"
+    },
+    {
+      "id": "25a",
+      "name": "Veerateswarar",
+      "region": "sozha-north",
+      "deities": [
+        "Veerateswarar",
+        "Yogeesar",
+        "Gnanambigai"
+      ],
+      "theerthams": "Sula",
+      "sthalaVriksham": "Kadukkaai",
+      "pathigam": [
+        "Appar"
+      ],
+      "place": "Tirukkurukkai",
+      "state": "Tamil Nadu",
+      "access": "Tirukkurukkai, Tamil Nadu (11 Kms from Needur Railway Station. Accessible from Mayuram, Needur and Anniyur)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "25a-veerateswarar"
+    },
+    {
+      "id": "25b",
+      "name": "Veerateswarar",
+      "region": "sozha-north",
+      "deities": [
+        "Veerateswarar",
+        "Ellankodammai"
+      ],
+      "theerthams": "Chandirapushkarni",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tirupariyalur",
+      "state": "Tamil Nadu",
+      "access": "Tirupariyalur, Tamil Nadu (2.5 km southeast of Semponpalli village, which is near Mayuram)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "25b-veerateswarar"
+    },
+    {
+      "id": "26",
+      "name": "Kutramporutha Nathar",
+      "region": "sozha-north",
+      "deities": [
+        "Kutramporutha Nathar",
+        "Kolvaraiyammai"
+      ],
+      "theerthams": "Indra, Surya",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Sundarar"
+      ],
+      "place": "Tirukaruppariyalur",
+      "state": "Tamil Nadu",
+      "access": "Tirukaruppariyalur, Tamil Nadu (Can be reached from Vaitheeswarankoil, Tiruppurugur and Mannippalayam.)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "26-kutramporutha-nathar"
+    },
+    {
+      "id": "27",
+      "name": "Konthalanathar",
+      "region": "sozha-north",
+      "deities": [
+        "Konthalanathar",
+        "Konthalanayagi"
+      ],
+      "theerthams": "Sundara",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Appar"
+      ],
+      "place": "Tirukkurukukka",
+      "state": "Tamil Nadu",
+      "access": "Tirukkurukukka, Tamil Nadu (This place is situated 9 km North-west of Vaitheeswarankoil is one and a half kilometers to the south of Tirukaruppariyalur)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "27-konthalanathar"
+    },
+    {
+      "id": "28",
+      "name": "Maanikkavannar",
+      "region": "sozha-north",
+      "deities": [
+        "Maanikkavannar",
+        "Vandarpoonguzhalammai"
+      ],
+      "theerthams": "Brama",
+      "sthalaVriksham": "Vaigai",
+      "pathigam": [
+        "Sambandar",
+        "Sundarar"
+      ],
+      "place": "Tiruvallolliputhur",
+      "state": "Tamil Nadu",
+      "access": "Tiruvallolliputhur, Tamil Nadu (Tiruvallolliputhur is reached via Tiruppungur, situated 8 km to the west of Vaitheeswarankoil)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "28-maanikkavannar"
+    },
+    {
+      "id": "29a",
+      "name": "Neelakandar",
+      "region": "sozha-north",
+      "deities": [
+        "Neelakandar",
+        "Amrithakaravalliammai"
+      ],
+      "theerthams": "Amritha",
+      "sthalaVriksham": "Elluppai",
+      "pathigam": [
+        "Sundarar"
+      ],
+      "place": "Tirumannippadikkarai",
+      "state": "Tamil Nadu",
+      "access": "Tirumannippadikkarai, Tamil Nadu (The place is situated 13 km west from Vaitheeswarankoil)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "29a-neelakandar"
+    },
+    {
+      "id": "29b",
+      "name": "Neelakandar",
+      "region": "sozha-north",
+      "deities": [
+        "Neelakandar",
+        "Neelamalarkannammai"
+      ],
+      "theerthams": "Neelorpava theertham",
+      "sthalaVriksham": "Vellerukku maram",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Thriuverukkathampuliyur",
+      "state": "Tamil Nadu",
+      "access": "Thriuverukkathampuliyur, Tamil Nadu (Located near Vriddhachalam at a distance of 11 km)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "29b-neelakandar"
+    },
+    {
+      "id": "30",
+      "name": "Thuyarantheerta Nathar",
+      "region": "sozha-north",
+      "deities": [
+        "Thuyarantheerta Nathar",
+        "Poongodi Nayagi"
+      ],
+      "theerthams": "Kollidam",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar"
+      ],
+      "place": "Tiruvomampuliyur",
+      "state": "Tamil Nadu",
+      "access": "Tiruvomampuliyur, Tamil Nadu (30 Kms from Chidambaram; 18 Kms North of Courtallam)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "30-thuyarantheerta-nathar"
+    },
+    {
+      "id": "31",
+      "name": "Padanchali Nathar",
+      "region": "sozha-north",
+      "deities": [
+        "Padanchali Nathar",
+        "Kolavalaikkaiyamai"
+      ],
+      "theerthams": "Putkarani",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sundarar"
+      ],
+      "place": "Tirukkanattumullur",
+      "state": "Tamil Nadu",
+      "access": "Tirukkanattumullur, Tamil Nadu (3 Kms South of Omampuliyur)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "31-padanchali-nathar"
+    },
+    {
+      "id": "32",
+      "name": "Soundaresurar",
+      "region": "sozha-north",
+      "deities": [
+        "Soundaresurar",
+        "Tirupurasundari"
+      ],
+      "theerthams": "Karuniya",
+      "sthalaVriksham": "Punnagam",
+      "pathigam": [
+        "Sambandar",
+        "Appar"
+      ],
+      "place": "Tirunaraiyur",
+      "state": "Tamil Nadu",
+      "access": "Tirunaraiyur, Tamil Nadu (16 Kms South-west of Chidambaram, en route Mannarkudi)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "32-soundaresurar"
+    },
+    {
+      "id": "33",
+      "name": "Amudakadeswarar",
+      "region": "sozha-north",
+      "deities": [
+        "Amudakadeswarar",
+        "Jyoti Minnammai"
+      ],
+      "theerthams": "Aadi",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar"
+      ],
+      "place": "Tirukkadambur",
+      "state": "Tamil Nadu",
+      "access": "Tirukkadambur, Tamil Nadu (6 Kms north-west of Omampuliyur)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "33-amudakadeswarar"
+    },
+    {
+      "id": "34",
+      "name": "Pasupatinathar",
+      "region": "sozha-north",
+      "deities": [
+        "Pasupatinathar",
+        "Kampanadiyammai"
+      ],
+      "theerthams": "Putkarini",
+      "sthalaVriksham": "Konri",
+      "pathigam": [
+        "Sambandar",
+        "Appar"
+      ],
+      "place": "Tiruppandanainallur",
+      "state": "Tamil Nadu",
+      "access": "Tiruppandanainallur, Tamil Nadu (10 Kms north-west of Courtallam)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "34-pasupatinathar"
+    },
+    {
+      "id": "35",
+      "name": "Agnisuvarar",
+      "region": "sozha-north",
+      "deities": [
+        "Agnisuvarar",
+        "Karpaga Nayagi"
+      ],
+      "theerthams": "Agni",
+      "sthalaVriksham": "Purasu",
+      "pathigam": [
+        "Appar"
+      ],
+      "place": "Tirukanjanur",
+      "state": "Tamil Nadu",
+      "access": "Tirukanjanur, Tamil Nadu (Located on the Northern bank of river Kaveri is the sacred place Tirukanjanur, 2 km from Narasinganpettai)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "35-agnisuvarar"
+    },
+    {
+      "id": "36",
+      "name": "Kodikaeswarar",
+      "region": "sozha-north",
+      "deities": [
+        "Kodikaeswarar",
+        "Vadivammai"
+      ],
+      "theerthams": "Kaveri",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar"
+      ],
+      "place": "Tirukkodikka",
+      "state": "Tamil Nadu",
+      "access": "Tirukkodikka, Tamil Nadu (Situated at a distance of two kilometers from Narasinganpettai railway station and 2 1/2 km from Tiruvidaimaruthur)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "36-kodikaeswarar"
+    },
+    {
+      "id": "37",
+      "name": "Puraneswarar",
+      "region": "sozha-north",
+      "deities": [
+        "Puraneswarar",
+        "Mangalanayagi"
+      ],
+      "theerthams": "Mangala",
+      "sthalaVriksham": "Kongilavam",
+      "pathigam": [
+        "Samandar",
+        "Appar"
+      ],
+      "place": "Tirumangalangudi",
+      "state": "Tamil Nadu",
+      "access": "Tirumangalangudi, Tamil Nadu (The village is situated 3 km from Aduthurai station and 6 km from Tiruvidaimaruthur)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "37-puraneswarar"
+    },
+    {
+      "id": "38",
+      "name": "Sadaiappar",
+      "region": "sozha-north",
+      "deities": [
+        "Sadaiappar",
+        "Periyanayagi"
+      ],
+      "theerthams": "Brahma Theertam",
+      "sthalaVriksham": "Pannai",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tiruppanandal",
+      "state": "Tamil Nadu",
+      "access": "Tiruppanandal, Tamil Nadu (10 Kms from Aduthurai Railway Station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "38-sadaiappar"
+    },
+    {
+      "id": "39",
+      "name": "Balukandanathar",
+      "region": "sozha-north",
+      "deities": [
+        "Balukandanathar",
+        "Periyanayagi"
+      ],
+      "theerthams": "Manniyaru",
+      "sthalaVriksham": "Aathi",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tiruaappadi",
+      "state": "Tamil Nadu",
+      "access": "Tiruaappadi, Tamil Nadu (1.5 Kms from Tiruppanandal)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "39-balukandanathar"
+    },
+    {
+      "id": "40",
+      "name": "Sathyagirisurar",
+      "region": "sozha-north",
+      "deities": [
+        "Sathyagirisurar",
+        "Sagideviammai"
+      ],
+      "theerthams": "Manniyaru",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tirucheainyallur",
+      "state": "Tamil Nadu",
+      "access": "Tirucheainyallur, Tamil Nadu (15 Kms from Kumbakonam)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "40-sathyagirisurar"
+    },
+    {
+      "id": "41",
+      "name": "Karkadesuvarar",
+      "region": "sozha-north",
+      "deities": [
+        "Karkadesuvarar",
+        "Arumarundammai"
+      ],
+      "theerthams": "Pangaya",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tirundudevankudi",
+      "state": "Tamil Nadu",
+      "access": "Tirundudevankudi, Tamil Nadu (8 Kms Eastward of Kumbakonam)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "41-karkadesuvarar"
+    },
+    {
+      "id": "42",
+      "name": "Yoganandar",
+      "region": "sozha-north",
+      "deities": [
+        "Yoganandar",
+        "Shandanayagi"
+      ],
+      "theerthams": "Sadaya",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tiruviyalur",
+      "state": "Tamil Nadu",
+      "access": "Tiruviyalur, Tamil Nadu (6 Kms from Kumbakonam)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "42-yoganandar"
+    },
+    {
+      "id": "43",
+      "name": "Kodeeswarar",
+      "region": "sozha-north",
+      "deities": [
+        "Kodeeswarar",
+        "Panthadu"
+      ],
+      "theerthams": "Kodi",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Appar"
+      ],
+      "place": "Tirukkottaiyur",
+      "state": "Tamil Nadu",
+      "access": "Tirukkottaiyur, Tamil Nadu(3 Kms west-ward of Kumbakonam)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "43-kodeeswarar"
+    },
+    {
+      "id": "44",
+      "name": "Ezhuthtarinathar",
+      "region": "sozha-north",
+      "deities": [
+        "Ezhuthtarinathar",
+        "Poongombunayagi"
+      ],
+      "theerthams": "Airavada",
+      "sthalaVriksham": "Shenbaga",
+      "pathigam": [
+        "Sambandar",
+        "Appar"
+      ],
+      "place": "Tiruvinnambar",
+      "state": "Tamil Nadu",
+      "access": "Tiruvinnambar, Tamil Nadu (6 Kms from Kumbakonam)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "44-ezhuthtarinathar"
+    },
+    {
+      "id": "45",
+      "name": "Satchinathar",
+      "region": "sozha-north",
+      "deities": [
+        "Satchinathar",
+        "Karumpana Sollammao"
+      ],
+      "theerthams": "Brahma",
+      "sthalaVriksham": "Vanni",
+      "pathigam": [
+        "Sambandar",
+        "Appar",
+        "Sundarar"
+      ],
+      "place": "Tiruppurambayam",
+      "state": "Tamil Nadu",
+      "access": "Tiruppurambayam, Tamil Nadu (10 Kms from North-West of Kumbakonam, near Kollidam and Manniyaru)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "45-satchinathar"
+    },
+    {
+      "id": "46",
+      "name": "Visayanathar",
+      "region": "sozha-north",
+      "deities": [
+        "Visayanathar",
+        "Mangainayagi"
+      ],
+      "theerthams": "Arjuna",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar",
+        "Sundarar"
+      ],
+      "place": "Triuvisayamangai",
+      "state": "Tamil Nadu",
+      "access": "Triuvisayamangai, Tamil Nadu (13 Kms from Kumbakonam)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "46-visayanathar"
+    },
+    {
+      "id": "47",
+      "name": "Vilvavananathar",
+      "region": "sozha-north",
+      "deities": [
+        "Vilvavananathar",
+        "Poovaivalli"
+      ],
+      "theerthams": "",
+      "sthalaVriksham": "Vilva",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tiruvaigavur",
+      "state": "Tamil Nadu",
+      "access": "Tiruvaigavur, Tamil Nadu (15 Kms from Kumbakonam and 8 Kms from Sundaraperumal Koil)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "47-vilvavananathar"
+    },
+    {
+      "id": "48",
+      "name": "Azhagu Sadaimudinathar",
+      "region": "sozha-north",
+      "deities": [
+        "Azhagu Sadaimudinathar",
+        "Azhagu Sadaimudinathammai"
+      ],
+      "theerthams": "Kaveri",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tiruvadakurangaduthurai",
+      "state": "Tamil Nadu",
+      "access": "Tiruvadakurangaduthurai, Tamil Nadu (11 km to the East of Tiruvaiyaru is the temple of Tiruvadakurangaduthurai)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "48-azhagu-sadaimudinathar"
+    },
+    {
+      "id": "49",
+      "name": "Aabathasagayanathar",
+      "region": "sozha-north",
+      "deities": [
+        "Aabathasagayanathar",
+        "Periyanaagi"
+      ],
+      "theerthams": "Mangala",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar"
+      ],
+      "place": "Tiruppazhanam",
+      "state": "Tamil Nadu",
+      "access": "Tiruppazhanam, Tamil Nadu (3 Kms from Thiruvaiyaru)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "49-aabathasagayanathar"
+    },
+    {
+      "id": "50",
+      "name": "Iyaarappar",
+      "region": "sozha-north",
+      "deities": [
+        "Iyaarappar",
+        "Aramvalarthanayagi"
+      ],
+      "theerthams": "Panchanatha",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Sundarar",
+        "Appar"
+      ],
+      "place": "Tiruvaiyaru",
+      "state": "Tamil Nadu",
+      "access": "Tiruvaiyaru, Tamil Nadu (11 Kms north of Tanjore)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "50-iyaarappar"
+    },
+    {
+      "id": "51",
+      "name": "Nediyadiyappar",
+      "region": "sozha-north",
+      "deities": [
+        "Nediyadiyappar",
+        "Vaalambigai"
+      ],
+      "theerthams": "Kaveri",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar"
+      ],
+      "place": "Tiruneithanam",
+      "state": "Tamil Nadu",
+      "access": "Tiruneithanam, Tamil Nadu (1.5 East of Thiruvaiyaru)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "51-nediyadiyappar"
+    },
+    {
+      "id": "52",
+      "name": "Viyakkirapurisurar",
+      "region": "sozha-north",
+      "deities": [
+        "Viyakkirapurisurar",
+        "Soundaranayagi"
+      ],
+      "theerthams": "Kollidam",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar"
+      ],
+      "place": "Tirupperumpuliyar",
+      "state": "Tamil Nadu",
+      "access": "Tirupperumpuliyar, Tamil Nadu (4 Kms North-West of Thiruvaiyaru)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "52-viyakkirapurisurar"
+    },
+    {
+      "id": "53",
+      "name": "Vachirathampanathar",
+      "region": "sozha-north",
+      "deities": [
+        "Vachirathampanathar",
+        "Azhamgammai"
+      ],
+      "theerthams": "Kollidam",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tirumazhapadi",
+      "state": "Tamil Nadu",
+      "access": "Tirumazhapadi, Tamil Nadu (5 Kms from Thiruvaiyaru)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "53-vachirathampanathar"
+    },
+    {
+      "id": "54",
+      "name": "Vadamoolanathar",
+      "region": "sozha-north",
+      "deities": [
+        "Vadamoolanathar",
+        "Arundavanayagi"
+      ],
+      "theerthams": "Brahma",
+      "sthalaVriksham": "Aalavaram",
+      "pathigam": [
+        "Sambandar",
+        "Appar",
+        "Sundarar"
+      ],
+      "place": "Tiruppazhuvoor",
+      "state": "Tamil Nadu",
+      "access": "Tiruppazhuvoor, Tamil Nadu (16 Kms from Thiruvaiyaru and 11 Kms from Ariyalur Railway Station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "54-vadamoolanathar"
+    },
+    {
+      "id": "55",
+      "name": "Semmeniyappar",
+      "region": "sozha-north",
+      "deities": [
+        "Semmeniyappar",
+        "Sirayogi Nayagi"
+      ],
+      "theerthams": "Kollidam",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar"
+      ],
+      "place": "Tirukkanoor",
+      "state": "Tamil Nadu",
+      "access": "Tirukkanoor, Tamil Nadu (11 Kms from Bhoodalur Railway Station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "55-semmeniyappar"
+    },
+    {
+      "id": "56",
+      "name": "Sathyavaisurar",
+      "region": "sozha-north",
+      "deities": [
+        "Sathyavaisurar",
+        "Soundaranayagi"
+      ],
+      "theerthams": "Gayathri, Kollidam",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar"
+      ],
+      "place": "Tirupperanbil Aalandurai",
+      "state": "Tamil Nadu",
+      "access": "Tirupperanbil Aalandurai, Tamil Nadu (5 Kms from Lalgudi Railway Station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "56-sathyavaisurar"
+    },
+    {
+      "id": "56",
+      "name": "Ambiravananathar",
+      "region": "sozha-north",
+      "deities": [
+        "Ambiravananathar",
+        "Azhagiyanayagi"
+      ],
+      "theerthams": "Gayathri",
+      "sthalaVriksham": "Manaram",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tirumaandurai",
+      "state": "Tamil Nadu",
+      "access": "Tirumaandurai, Tamil Nadu (West-ward Lalgudi Railway Station and 5 Kms from Thirumaandurai)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "56-ambiravananathar"
+    },
+    {
+      "id": "57",
+      "name": "Tirumulanathar",
+      "region": "sozha-north",
+      "deities": [
+        "Tirumulanathar",
+        "Moganayagi"
+      ],
+      "theerthams": "Kollidam",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tiruppatturai",
+      "state": "Tamil Nadu",
+      "access": "Tiruppatturai, Tamil Nadu (6 Kms from Thiruverumbur Railway Station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "57-tirumulanathar"
+    },
+    {
+      "id": "58",
+      "name": "Jambukeswarar",
+      "region": "sozha-north",
+      "deities": [
+        "Jambukeswarar",
+        "Akilandeswari"
+      ],
+      "theerthams": "Kaveri",
+      "sthalaVriksham": "Vellainaval maram",
+      "pathigam": [
+        "Sambandar",
+        "Appar",
+        "Sundarar"
+      ],
+      "place": "Tiruvannikkavu",
+      "state": "Tamil Nadu",
+      "access": "Tiruvannikkavu, Tamil Nadu (1 Kms from Trichy-Srirangam Railway Station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "58-jambukeswarar"
+    },
+    {
+      "id": "59",
+      "name": "Mattrari Varadhar",
+      "region": "sozha-north",
+      "deities": [
+        "Mattrari Varadhar",
+        "Visalashmi ammai"
+      ],
+      "theerthams": "Visalakshi",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar",
+        "Sundarar"
+      ],
+      "place": "Tiruppainjeeli",
+      "state": "Tamil Nadu",
+      "access": "Tiruppainjeeli, Tamil Nadu (2.5 km from Manachanallur. Thiis place can also be reached via Nochiyam from Pichandavarkoil)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "59-mattrari-varadhar"
+    },
+    {
+      "id": "60",
+      "name": "Marrrarivaradhar",
+      "region": "sozha-north",
+      "deities": [
+        "Visaklakshi Balasoundari",
+        "Brahma Annamam"
+      ],
+      "theerthams": "Vanni",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sundarar",
+        "Sambandar"
+      ],
+      "place": "Tiruvasi",
+      "state": "Tamil Nadu",
+      "access": "Tiruvasi, Tamil Nadu (5 km from Pichandavarkoil station and 5 km to the north-west of Tiruvannaikka)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "60-marrrarivaradhar"
+    },
+    {
+      "id": "61",
+      "name": "Maragathachalar",
+      "region": "sozha-north",
+      "deities": [
+        "Maragathachalar",
+        "Maragathavalliammai"
+      ],
+      "theerthams": "Amritha",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tiruveengoimalai",
+      "state": "Tamil Nadu",
+      "access": "Tiruveengoimalai, Tamil Nadu (1.5 km from Kuzhithalai station is Tirukkadambandurai. Crossing 1.5 km distance in the river Kaveri is Tiruveengoimalai)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "61-maragathachalar"
+    },
+    {
+      "id": "62",
+      "name": "Rathnagirinathar",
+      "region": "sozha-south",
+      "deities": [
+        "Rathnagirinathar",
+        "Surumbar Kuzhalammai"
+      ],
+      "theerthams": "Gowri, Kaveri",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Appar"
+      ],
+      "place": "Tiruvatpokki",
+      "state": "Tamil Nadu",
+      "access": "Tiruvatpokki, Tamil Nadu (about 11 Kms from Kuzhithalai, en route Manapparai)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "62-rathnagirinathar"
+    },
+    {
+      "id": "63",
+      "name": "Kadambavannadar",
+      "region": "sozha-south",
+      "deities": [
+        "Kadambavannadar",
+        "Muttrillamullaiamai"
+      ],
+      "theerthams": "Gnana kaveri",
+      "sthalaVriksham": "Kadambamaram",
+      "pathigam": [
+        "Appar"
+      ],
+      "place": "Tirukadambandurai",
+      "state": "Tamil Nadu",
+      "access": "Tirukadambandurai, Tamil Nadu (about 1.5 Kms from Kuzhithalai)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "63-kadambavannadar"
+    },
+    {
+      "id": "64",
+      "name": "Paraithurainathar",
+      "region": "sozha-south",
+      "deities": [
+        "Paraithurainathar",
+        "Ponmayilammai"
+      ],
+      "theerthams": "Kaveri",
+      "sthalaVriksham": "Parali",
+      "pathigam": [
+        "Sambandar",
+        "Appar"
+      ],
+      "place": "Tirupparaithurai",
+      "state": "Tamil Nadu",
+      "access": "Tirupparaithurai, Tamil Nadu (about 2.5 Kms from Elamanur near Trichy)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "64-paraithurainathar"
+    },
+    {
+      "id": "65",
+      "name": "Uchcinathar",
+      "region": "sozha-south",
+      "deities": [
+        "Uchcinathar",
+        "Anjanatchiamman"
+      ],
+      "theerthams": "Ponnoliodai Gananavavi",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar",
+        "Sundarar"
+      ],
+      "place": "Tirukkarrkudi",
+      "state": "Tamil Nadu",
+      "access": "Tirukkarrkudi, Tamil Nadu (about 4 Kms from Trichy)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "65-uchcinathar"
+    },
+    {
+      "id": "66",
+      "name": "Panchavarnanadar",
+      "region": "sozha-south",
+      "deities": [
+        "Panchavarnanadar",
+        "Gandhimathiammai"
+      ],
+      "theerthams": "Panchavarna",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tirumukkacharam",
+      "state": "Tamil Nadu",
+      "access": "Tirumukkacharam, Tamil Nadu (about 1.5 Kms east of Trichy)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "66-panchavarnanadar"
+    },
+    {
+      "id": "67",
+      "name": "Thayumanavar",
+      "region": "sozha-south",
+      "deities": [
+        "Thayumanavar",
+        "Mattuvarkuzhalammai"
+      ],
+      "theerthams": "",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar"
+      ],
+      "place": "Trichy",
+      "state": "Tamil Nadu",
+      "access": "Trichy, Tamil Nadu (A significant city of Tamil Nadu)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "67-thayumanavar"
+    },
+    {
+      "id": "68",
+      "name": "Erumbeezar",
+      "region": "sozha-south",
+      "deities": [
+        "Erumbeezar",
+        "Narunguzhalnayagi"
+      ],
+      "theerthams": "",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Appar"
+      ],
+      "place": "Tiruverumbur",
+      "state": "Tamil Nadu",
+      "access": "Tiruverumbur, Tamil Nadu (10 Kms east of Trichy)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "68-erumbeezar"
+    },
+    {
+      "id": "69",
+      "name": "Nithya Sundarar",
+      "region": "sozha-south",
+      "deities": [
+        "Nithya Sundarar",
+        "Oppila Nayagi"
+      ],
+      "theerthams": "Surya",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tirunedungallam",
+      "state": "Tamil Nadu",
+      "access": "Tirunedungallam, Tamil Nadu (12 Kms east of Thiruverumbur Railway Station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "69-nithya-sundarar"
+    },
+    {
+      "id": "70",
+      "name": "Theeyadiappar",
+      "region": "sozha-south",
+      "deities": [
+        "Theeyadiappar",
+        "Varkondamullaiammai"
+      ],
+      "theerthams": "Kaveri",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar"
+      ],
+      "place": "Melai Tirukkathupalli",
+      "state": "Tamil Nadu",
+      "access": "Melai Tirukkathupalli, Tamil Nadu (8 Kms from Bhoodaulur Railway Station, west of Tanjore)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "70-theeyadiappar"
+    },
+    {
+      "id": "71",
+      "name": "Athmanathar",
+      "region": "sozha-south",
+      "deities": [
+        "Athmanathar",
+        "Gnanambigai"
+      ],
+      "theerthams": "Tiruparkulam",
+      "sthalaVriksham": "Alamaram",
+      "pathigam": [
+        "Appar"
+      ],
+      "place": "Tiruvalampozhil",
+      "state": "Tamil Nadu",
+      "access": "Tiruvalampozhil, Tamil Nadu (10 km from Thanjavur is Tirukkandiyur.To its west is Tiruppunthuruthi. 2 km from Tiruppunthuruthi is Tiruvalampozhil)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "71-athmanathar"
+    },
+    {
+      "id": "72a",
+      "name": "Puttpavanathar",
+      "region": "sozha-south",
+      "deities": [
+        "Puttpavanathar",
+        "Azhagarndanayagi"
+      ],
+      "theerthams": "Kasiba",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Appar"
+      ],
+      "place": "Azhagarndanayagi",
+      "state": "Tamil Nadu",
+      "access": "Azhagarndanayagi, Tamil Nadu (Tiruppunthuruthi is situated 3 km west of Tirukkandiyur and to the north of Thanjavur)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "72a-puttpavanathar"
+    },
+    {
+      "id": "72b",
+      "name": "Puttpavanathar",
+      "region": "sozha-south",
+      "deities": [
+        "Puttpavanathar",
+        "Karpagavalli"
+      ],
+      "theerthams": "Karumguzhitheertham",
+      "sthalaVriksham": "Palamaram",
+      "pathigam": [
+        "Appar"
+      ],
+      "place": "Tiruppuvanoor",
+      "state": "Tamil Nadu",
+      "access": "Tiruppuvanoor, Tamil Nadu (3 km from Needamangalam railway station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "72b-puttpavanathar"
+    },
+    {
+      "id": "73",
+      "name": "Veerattanathar",
+      "region": "sozha-south",
+      "deities": [
+        "Veerattanathar",
+        "Mangalanayagi"
+      ],
+      "theerthams": "Kaveri",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar"
+      ],
+      "place": "Tirukkandiyur",
+      "state": "Tamil Nadu",
+      "access": "Tirukkandiyur, Tamil Nadu (Located 10 km from Thanjavur, on the way to Tiruvaiyaru)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "73-veerattanathar"
+    },
+    {
+      "id": "74",
+      "name": "Tholaiyaselvanathar",
+      "region": "sozha-south",
+      "deities": [
+        "Tholaiyaselvanathar",
+        "Oappilavammai"
+      ],
+      "theerthams": "Kaveri",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar",
+        "Sundarar"
+      ],
+      "place": "Tiruchottruthurai",
+      "state": "Tamil Nadu",
+      "access": "Tiruchottruthurai, Tamil Nadu (2.5 km from Tirukkandiyur)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "74-tholaiyaselvanathar"
+    },
+    {
+      "id": "75",
+      "name": "Vedapurieesar",
+      "region": "sozha-south",
+      "deities": [
+        "Vedapurieesar",
+        "Mangayarkarasiammai"
+      ],
+      "theerthams": "Sundara",
+      "sthalaVriksham": "",
+      "pathigam": [],
+      "place": "Thirvedikudi",
+      "state": "Tamil Nadu",
+      "access": "Thirvedikudi, Tamil Nadu (3 km from Tirukkandiyur)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "75-vedapurieesar"
+    },
+    {
+      "id": "76a",
+      "name": "Pasupathinathar",
+      "region": "sozha-south",
+      "deities": [
+        "Pasupathinathar",
+        "Ulaganaagi"
+      ],
+      "theerthams": "Chakkra",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tiruthenkudithitai",
+      "state": "Tamil Nadu",
+      "access": "Tiruthenkudithitai, Tamil Nadu (Tiruthenkudithittai railway station is 10 km northeast from Thanjavur)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "76a-pasupathinathar"
+    },
+    {
+      "id": "76b",
+      "name": "Pasupathinathar",
+      "region": "sozha-south",
+      "deities": [
+        "Pasupathinathar",
+        "Kirupanayagi"
+      ],
+      "theerthams": "Ambiravathi",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tirukaruvuraanilai",
+      "state": "Tamil Nadu",
+      "access": "Tirukaruvuraanilai, Tamil Nadu (Karuvur railway station is near to the temple)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "76b-pasupathinathar"
+    },
+    {
+      "id": "77",
+      "name": "Alandarithaeswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Alandarithaeswarar",
+        "Alliangothai Palavallinayagi"
+      ],
+      "theerthams": "Siva, Kaveri",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tiruppullamangai",
+      "state": "Tamil Nadu",
+      "access": "Tiruppullamangai, Tamil Nadu (2.5 km North-west of Pasupathikoil railway station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "77-alandarithaeswarar"
+    },
+    {
+      "id": "78",
+      "name": "Alandurainathar",
+      "region": "sozha-south",
+      "deities": [
+        "Alandurainathar",
+        "Alliangothai Devanayagi"
+      ],
+      "theerthams": "Kaveri",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tiruchakkarappalli",
+      "state": "Tamil Nadu",
+      "access": "Tiruchakkarappalli, Tamil Nadu (1 km West of Iyyampettai railway station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "78-alandurainathar"
+    },
+    {
+      "id": "79",
+      "name": "Mullaivananathar",
+      "region": "sozha-south",
+      "deities": [
+        "Mullaivananathar",
+        "Karumbanaiallammai"
+      ],
+      "theerthams": "Brahma",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar"
+      ],
+      "place": "Tirukkarugavur",
+      "state": "Tamil Nadu",
+      "access": "Tirukkarugavur, Tamil Nadu (6 km South-West of Iyyampettai railway station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "79-mullaivananathar"
+    },
+    {
+      "id": "80",
+      "name": "Palaivananathar",
+      "region": "sozha-south",
+      "deities": [
+        "Palaivananathar",
+        "Thavalavennagaiammai"
+      ],
+      "theerthams": "Kaveri",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Appar"
+      ],
+      "place": "Tirukkarugavur",
+      "state": "Tamil Nadu",
+      "access": "Tirukkarugavur, Tamil Nadu (Situated 1.5 km north-east of Papanasam Railway station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "80-palaivananathar"
+    },
+    {
+      "id": "81",
+      "name": "Periyavandavar",
+      "region": "sozha-south",
+      "deities": [
+        "Periyavandavar",
+        "Tirupurasundariammai"
+      ],
+      "theerthams": "Sapthasagara",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar Tirunnallur",
+        "TamilNadu (Situated 3kms South of Sundaraperumal Railway station",
+        "near"
+      ],
+      "place": null,
+      "state": null,
+      "access": "Kumbakonam)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "81-periyavandavar"
+    },
+    {
+      "id": "82",
+      "name": "Pasupathiswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Pasupathiswarar",
+        "Mangalanayagi"
+      ],
+      "theerthams": "Brahma Theertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tiruavoor Pasupathiswaram",
+      "state": "Tamil Nadu",
+      "access": "Tiruavoor Pasupathiswaram, Tamil Nadu (7.5km south-west of Pattisuram)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "82-pasupathiswarar"
+    },
+    {
+      "id": "83",
+      "name": "Sivakozhundeeswar",
+      "region": "sozha-south",
+      "deities": [
+        "Sivakozhundeeswar",
+        "Periyanayagi"
+      ],
+      "theerthams": "Soolatheertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Appar"
+      ],
+      "place": "Tiruchattimuttram",
+      "state": "Tamil Nadu",
+      "access": "Tiruchattimuttram, Tamil Nadu(3 km from Darasuram railway station, which is 6 km south- west of Kumbhakonam)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "83-sivakozhundeeswar"
+    },
+    {
+      "id": "84",
+      "name": "Patteeswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Patteeswarar",
+        "Palvallainayagi"
+      ],
+      "theerthams": "Gnana",
+      "sthalaVriksham": "Vani",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tirupatteeswaram",
+      "state": "Tamil Nadu",
+      "access": "Tirupatteeswaram, Tamil Nadu(6 km south-west of Kumbakonam)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "84-patteeswarar"
+    },
+    {
+      "id": "85",
+      "name": "Someswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Someswarar",
+        "Sornakalanayagi"
+      ],
+      "theerthams": "Soma",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Appar"
+      ],
+      "place": "Pazhaiarai",
+      "state": "Tamil Nadu",
+      "access": "Pazhaiarai, Tamil Nadu(east of Pattisuram)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "85-someswarar"
+    },
+    {
+      "id": "86a",
+      "name": "Karpaganathar",
+      "region": "sozha-south",
+      "deities": [
+        "Karpaganathar",
+        "Periyanayagi"
+      ],
+      "theerthams": "Arubatharukodi kaveri",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar"
+      ],
+      "place": "Tiruvalanchuzi",
+      "state": "Tamil Nadu",
+      "access": "Tiruvalanchuzi, Tamil Nadu(6kms west of Kumbakonam)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "86a-karpaganathar"
+    },
+    {
+      "id": "86b",
+      "name": "Karpaganathar",
+      "region": "sozha-south",
+      "deities": [
+        "Karpaganathar",
+        "Soundaranayagi"
+      ],
+      "theerthams": "Pillayar",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tirukadikulam",
+      "state": "Tamil Nadu",
+      "access": "Tirukadikulam, Tamil Nadu(6 km from Thillaivillagam station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "86b-karpaganathar"
+    },
+    {
+      "id": "87",
+      "name": "Kumbeswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Kumbeswarar",
+        "Mangalanayagi"
+      ],
+      "theerthams": "Kaveri - Mahamagam Tank",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar"
+      ],
+      "place": "Kumbakonam",
+      "state": "Tamil Nadu",
+      "access": "Kumbakonam, Tamil Nadu(This is a significant town well-connected to all parts of Tamil Nadu)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "87-kumbeswarar"
+    },
+    {
+      "id": "88",
+      "name": "Madanthaipagar",
+      "region": "sozha-south",
+      "deities": [
+        "Madanthaipagar",
+        "Periyanayagi"
+      ],
+      "theerthams": "Mahamagam Tank",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Appar"
+      ],
+      "place": "Tirukkudanthai Kizhkottam",
+      "state": "Tamil Nadu",
+      "access": "Tirukkudanthai Kizhkottam, Tamil Nadu (This is near Kumbakonam)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "88-madanthaipagar"
+    },
+    {
+      "id": "89",
+      "name": "Kasiviswanathar",
+      "region": "sozha-south",
+      "deities": [
+        "Kasiviswanathar",
+        "Kasivisalakshi"
+      ],
+      "theerthams": "Kasipathi",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tirukkudanthai Karonam",
+      "state": "Tamil Nadu",
+      "access": "Tirukkudanthai Karonam, Tamil Nadu (South of Kumbakonam Mahamagam tank)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "89-kasiviswanathar"
+    },
+    {
+      "id": "90",
+      "name": "Sanbakaranyeswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Sanbakaranyeswarar",
+        "Kundaramullainayagi"
+      ],
+      "theerthams": "Naga, Surya Pushkarani",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar",
+        "Sundarar"
+      ],
+      "place": "Tirunageswaram",
+      "state": "Tamil Nadu",
+      "access": "Tirunageswaram, Tamil Nadu (6km east of Kumbhakonam)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "90-sanbakaranyeswarar"
+    },
+    {
+      "id": "91",
+      "name": "Mahalingeswara",
+      "region": "sozha-south",
+      "deities": [
+        "Mahalingeswara",
+        "Marudhappa",
+        "Perunalamamulainayagi"
+      ],
+      "theerthams": "Karunanidhi",
+      "sthalaVriksham": "Marudu",
+      "pathigam": [
+        "Appar",
+        "Sundarar",
+        "Sambandar"
+      ],
+      "place": "Tiruvidaimarudur",
+      "state": "Tamil Nadu",
+      "access": "Tiruvidaimarudur, Tamil Nadu ( 8km north-east of Kumbakonam)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "91-mahalingeswara"
+    },
+    {
+      "id": "92",
+      "name": "Abathasahayanathar",
+      "region": "sozha-south",
+      "deities": [
+        "Abathasahayanathar",
+        "Pavallakodiammal"
+      ],
+      "theerthams": "Sahaya",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Samandar",
+        "Appar"
+      ],
+      "place": "Tiruthenkurangadutharai",
+      "state": "Tamil Nadu",
+      "access": "Tiruthenkurangadutharai, Tamil Nadu ( 4km east of Thiruvidaimarudhur)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "92-abathasahayanathar"
+    },
+    {
+      "id": "93",
+      "name": "Neelakandeswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Neelakandeswarar",
+        "Umaiammai"
+      ],
+      "theerthams": "Vanneelam",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Appar"
+      ],
+      "place": "Tiruneelakudi",
+      "state": "Tamil Nadu",
+      "access": "Tiruneelakudi, Tamil Nadu ( 4km from Aduthurai Railway Station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "93-neelakandeswarar"
+    },
+    {
+      "id": "94",
+      "name": "Vaikalnadeswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Vaikalnadeswarar",
+        "Komalleswarar",
+        "Vaikal ambiga Illankothaiammai"
+      ],
+      "theerthams": "",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tiruvaikal Madakovil",
+      "state": "Tamil Nadu",
+      "access": "Tiruvaikal Madakovil, Tamil Nadu ( 4km south of Aadudurai railway station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "94-vaikalnadeswarar"
+    },
+    {
+      "id": "95",
+      "name": "Umamaheswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Umamaheswarar",
+        "Mangalanayaki"
+      ],
+      "theerthams": "Gangai",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar"
+      ],
+      "place": "Tirunallam",
+      "state": "Tamil Nadu",
+      "access": "Tirunallam, Tamil Nadu (10km southeast of Tiruvidaimarudur)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "95-umamaheswarar"
+    },
+    {
+      "id": "96",
+      "name": "Kokileswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Kokileswarar",
+        "Soundaranayaki"
+      ],
+      "theerthams": "Madura",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar"
+      ],
+      "place": "Tirukozhambam",
+      "state": "Tamil Nadu",
+      "access": "Tirukozhambam, Tamil Nadu (3 km southeast from Narasinganpettai railway station, which is situated in Thanjavur district)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "96-kokileswarar"
+    },
+    {
+      "id": "97",
+      "name": "Masilamanithayagar",
+      "region": "sozha-south",
+      "deities": [
+        "Masilamanithayagar",
+        "Oappilamulaiammai"
+      ],
+      "theerthams": "Gomuthi",
+      "sthalaVriksham": "Padar Arasu",
+      "pathigam": [
+        "Sambandar",
+        "Sundarar",
+        "Appar"
+      ],
+      "place": "Tiruvavidutharai",
+      "state": "Tamil Nadu",
+      "access": "Tiruvavidutharai, Tamil Nadu (2.5 km east from Narasinganpettai railway station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "97-masilamanithayagar"
+    },
+    {
+      "id": "98",
+      "name": "Utharavedeswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Utharavedeswarar",
+        "Mugighambigai"
+      ],
+      "theerthams": "Sundara",
+      "sthalaVriksham": "Kuttral",
+      "pathigam": [
+        "Sambandar",
+        "Sundarar",
+        "Appar"
+      ],
+      "place": "Tiruthuruthi",
+      "state": "Tamil Nadu",
+      "access": "Tiruthuruthi, Tamil Nadu (8.5 km southwest Mayuram)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "98-utharavedeswarar"
+    },
+    {
+      "id": "99",
+      "name": "Vedapureeswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Vedapureeswarar",
+        "Soundarambigai"
+      ],
+      "theerthams": "Veda",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tiruvazhundur",
+      "state": "Tamil Nadu",
+      "access": "Tiruvazhundur, Tamil Nadu (5km southeast from Kuttralam railway station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "99-vedapureeswarar"
+    },
+    {
+      "id": "100",
+      "name": "Mayuranathar",
+      "region": "sozha-south",
+      "deities": [
+        "Mayuranathar",
+        "Anjolnayagi"
+      ],
+      "theerthams": "Kaveri",
+      "sthalaVriksham": "Mamaram",
+      "pathigam": [
+        "Sambandar",
+        "Sundarar",
+        "Appar"
+      ],
+      "place": "Tirumayiladuthurai",
+      "state": "Tamil Nadu",
+      "access": "Tirumayiladuthurai, Tamil Nadu (Situated south of river Kaveri)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "100-mayuranathar"
+    },
+    {
+      "id": "101",
+      "name": "Thuraikattumvallar",
+      "region": "sozha-south",
+      "deities": [
+        "Thuraikattumvallar",
+        "Thozhiammai"
+      ],
+      "theerthams": "Kaveri",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tiruvillanagar",
+      "state": "Tamil Nadu",
+      "access": "Tiruvillanagar, Tamil Nadu (7 km east of Mayuram)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "101-thuraikattumvallar"
+    },
+    {
+      "id": "102a",
+      "name": "Veerateswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Veerateswarar",
+        "Yogeesar",
+        "Gnanambigai"
+      ],
+      "theerthams": "Sula",
+      "sthalaVriksham": "Kadukkaai",
+      "pathigam": [
+        "Appar Tirukkurukkai",
+        "TamilNadu (11 km from Needur railway station",
+        "Also accessible from"
+      ],
+      "place": null,
+      "state": null,
+      "access": "Mayuram, Needur and Anniyur)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "102a-veerateswarar"
+    },
+    {
+      "id": "102b",
+      "name": "Veerateswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Veerateswarar",
+        "Ellankodammai"
+      ],
+      "theerthams": "Chandirapushkarni",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tirupariyalur",
+      "state": "Tamil Nadu",
+      "access": "Tirupariyalur, Tamil Nadu (2.5 km southeast of Semponpalli village, which is near Mayuram)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "102b-veerateswarar"
+    },
+    {
+      "id": "103",
+      "name": "Sawarnapureesar",
+      "region": "sozha-south",
+      "deities": [
+        "Sawarnapureesar",
+        "Maruvar Kuzzhaliammai"
+      ],
+      "theerthams": "Veerabadra theertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar"
+      ],
+      "place": "Tiruchemponpalli",
+      "state": "Tamil Nadu",
+      "access": "Tiruchemponpalli, Tamil Nadu (10.5 km east of Maayuram)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "103-sawarnapureesar"
+    },
+    {
+      "id": "104",
+      "name": "Nattrunaiappar",
+      "region": "sozha-south",
+      "deities": [
+        "Nattrunaiappar",
+        "Malaianmadandai"
+      ],
+      "theerthams": "Sonna",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar",
+        "Sundarar"
+      ],
+      "place": "Tirunanipalli",
+      "state": "Tamil Nadu",
+      "access": "Tirunanipalli, Tamil Nadu (13km northeast of Mayuram railway station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "104-nattrunaiappar"
+    },
+    {
+      "id": "105",
+      "name": "Valampuranathar",
+      "region": "sozha-south",
+      "deities": [
+        "Valampuranathar",
+        "Vaduvakirkkannammai"
+      ],
+      "theerthams": "Brahma",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar",
+        "Sundarar"
+      ],
+      "place": "Tiruvalampuram",
+      "state": "Tamil Nadu",
+      "access": "Tiruvalampuram, Tamil Nadu (13.5 km from Sirkali on the way south-east to Kaveripoompattinam)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "105-valampuranathar"
+    },
+    {
+      "id": "106",
+      "name": "Sangarullnayagar",
+      "region": "sozha-south",
+      "deities": [
+        "Sangarullnayagar",
+        "Soundaranayagi"
+      ],
+      "theerthams": "Kaveri",
+      "sthalaVriksham": "Vilvam",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tiruthalaichangadu",
+      "state": "Tamil Nadu",
+      "access": "Tiruthalaichangadu, Tamil Nadu (2.5 km north-west of Aakkoor railway station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "106-sangarullnayagar"
+    },
+    {
+      "id": "107",
+      "name": "Thanthonriyappar",
+      "region": "sozha-south",
+      "deities": [
+        "Thanthonriyappar",
+        "Vannedunn Kanniyammai"
+      ],
+      "theerthams": "Kumuda",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar"
+      ],
+      "place": "Tiruakkur",
+      "state": "Tamil Nadu",
+      "access": "Tiruakkur, Tamil Nadu (16 km from Mayiladuthurai towards east, on the way to Thrangampadi)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "107-thanthonriyappar"
+    },
+    {
+      "id": "108a",
+      "name": "Amirthagateswar",
+      "region": "sozha-south",
+      "deities": [
+        "Amirthagateswar",
+        "Abiramiammai"
+      ],
+      "theerthams": "Amritha",
+      "sthalaVriksham": "Vilvam",
+      "pathigam": [
+        "Sambandar",
+        "Appar",
+        "Sundarar"
+      ],
+      "place": "Tirukkadavur",
+      "state": "Tamil Nadu",
+      "access": "Tirukkadavur, Tamil Nadu (22 Kms, on the Mayiladuthurai-Tharngampadi railway line)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "108a-amirthagateswar"
+    },
+    {
+      "id": "108b",
+      "name": "Amirthagateswar",
+      "region": "sozha-south",
+      "deities": [
+        "Amirthagateswar",
+        "Maiyarthadangannammai"
+      ],
+      "theerthams": "Amirtha",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sundarar"
+      ],
+      "place": "Tirukodikkuzhagar",
+      "state": "Tamil Nadu",
+      "access": "Tirukodikkuzhagar, Tamil Nadu (9.5 km from Vedaranyam)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "108b-amirthagateswar"
+    },
+    {
+      "id": "109",
+      "name": "Brahmapureeswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Brahmapureeswarar",
+        "Malar Kuzhan Minnammai"
+      ],
+      "theerthams": "Kasi",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar",
+        "Sundarar"
+      ],
+      "place": "Tirukkadavur Mayanam",
+      "state": "Tamil Nadu",
+      "access": "Tirukkadavur Mayanam, Tamil Nadu(1.5 km east of Tirukkadavur)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "109-brahmapureeswarar"
+    },
+    {
+      "id": "110",
+      "name": "Tirumeniazhagar",
+      "region": "sozha-south",
+      "deities": [
+        "Tirumeniazhagar",
+        "Santhananaagi"
+      ],
+      "theerthams": "Chandra Pushkarani",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tiruvettakkudi",
+      "state": "Tamil Nadu",
+      "access": "Tiruvettakkudi, Tamil Nadu (9.5 km north-east of Karaikal)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "110-tirumeniazhagar"
+    },
+    {
+      "id": "111",
+      "name": "Parvatheeswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Parvatheeswarar",
+        "Sakthiammai"
+      ],
+      "theerthams": "",
+      "sthalaVriksham": "",
+      "pathigam": [],
+      "place": "Tiruthellicheri",
+      "state": "Tamil Nadu",
+      "access": "Tiruthellicheri, Tamil Nadu (1 km to the North-west of Karaikal station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "111-parvatheeswarar"
+    },
+    {
+      "id": "112",
+      "name": "Yazhmurinadeswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Yazhmurinadeswarar",
+        "Thenamirdhavalli"
+      ],
+      "theerthams": "Vindu, Brahma",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Samandar"
+      ],
+      "place": "Tirudarmapuram",
+      "state": "Tamil Nadu",
+      "access": "Tirudarmapuram, Tamil Nadu (1 km west of Karaikal station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "112-yazhmurinadeswarar"
+    },
+    {
+      "id": "113",
+      "name": "Dharbaranyeswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Dharbaranyeswarar"
+      ],
+      "theerthams": "Nalla",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar",
+        "Sundarar"
+      ],
+      "place": "Tirunallaru",
+      "state": "Tamil Nadu",
+      "access": "Tirunallaru, Tamil Nadu (5 km from Karaikal)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "113-dharbaranyeswarar"
+    },
+    {
+      "id": "114",
+      "name": "Iravatheswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Iravatheswarar",
+        "Vandamar Poonkuzhalane"
+      ],
+      "theerthams": "Surya",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tirukkotaru",
+      "state": "Tamil Nadu",
+      "access": "Tirukkotaru, Tamil Nadu (5 km from Tirunallar railway station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "114-iravatheswarar"
+    },
+    {
+      "id": "115a",
+      "name": "Brahmapureesar",
+      "region": "sozha-south",
+      "deities": [
+        "Brahmapureesar",
+        "Tiruthoniyappar",
+        "Tirunilainayaki",
+        "Periyanayaki"
+      ],
+      "theerthams": "Brahma theertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar",
+        "Sundarar"
+      ],
+      "place": "Sirkali",
+      "state": "Tamil Nadu",
+      "access": "Sirkali, Tamil Nadu (This is a significant town of Tamil Nadu)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "115a-brahmapureesar"
+    },
+    {
+      "id": "115b",
+      "name": "Brahmapureesar",
+      "region": "sozha-south",
+      "deities": [
+        "Brahmapureesar",
+        "Poonkuzhalnayagi"
+      ],
+      "theerthams": "Annamampoigai",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Thirvambarpperunthirukoyil",
+      "state": "Tamil Nadu",
+      "access": "Thirvambarpperunthirukoyil, Tamil Nadu (3 km from Poonthotta station, next to Peralam railway station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "115b-brahmapureesar"
+    },
+    {
+      "id": "116",
+      "name": "Mahalanadar",
+      "region": "sozha-south",
+      "deities": [
+        "Mahalanadar",
+        "Patchanayagi"
+      ],
+      "theerthams": "Mahala",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tiruvambar Mahalam",
+      "state": "Tamil Nadu",
+      "access": "Tiruvambar Mahalam, Tamil Nadu (6 km south-east of Perallam railway station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "116-mahalanadar"
+    },
+    {
+      "id": "117",
+      "name": "Muyarchinathar",
+      "region": "sozha-south",
+      "deities": [
+        "Muyarchinathar",
+        "Soundaranayagi"
+      ],
+      "theerthams": "Suryaputkarani",
+      "sthalaVriksham": "Vilvamaram",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tirumeeichur",
+      "state": "Tamil Nadu",
+      "access": "Tirumeeichur, Tamil Nadu (1.5 km from Peralam railway station towards west)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "117-muyarchinathar"
+    },
+    {
+      "id": "118",
+      "name": "Sakala Bhuvaneswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Sakala Bhuvaneswarar",
+        "Megalambigai"
+      ],
+      "theerthams": "Suryaputkarani",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Appar"
+      ],
+      "place": "Tirumeeichurillankoil",
+      "state": "Tamil Nadu",
+      "access": "Tirumeeichurillankoil, Tamil Nadu (1.5 km from Peralam railway station towards west)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "118-sakala-bhuvaneswarar"
+    },
+    {
+      "id": "119",
+      "name": "Mutheeswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Mutheeswarar",
+        "Porkodinayagi"
+      ],
+      "theerthams": "Chandra",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tiruthiladaipathi",
+      "state": "Tamil Nadu",
+      "access": "Tiruthiladaipathi, Tamil Nadu (5 km from Peralam station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "119-mutheeswarar"
+    },
+    {
+      "id": "120",
+      "name": "Pambeeswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Pambeeswarar",
+        "Vandaarpoonkuzhaliammai"
+      ],
+      "theerthams": "",
+      "sthalaVriksham": "Vanni",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tiruppambaram",
+      "state": "Tamil Nadu",
+      "access": "Tiruppambaram, Tamil Nadu (7 km from Peralam railway station, towards west)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "120-pambeeswarar"
+    },
+    {
+      "id": "121",
+      "name": "Mangaleswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Mangaleswarar",
+        "Mangalanayagi"
+      ],
+      "theerthams": "Surya",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tiruchirukkudi",
+      "state": "Tamil Nadu",
+      "access": "Tiruchirukkudi, Tamil Nadu (en route Tirumeeichur, Tirupambaram from Perallam station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "121-mangaleswarar"
+    },
+    {
+      "id": "122",
+      "name": "Nethrarnbaneswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Nethrarnbaneswarar",
+        "Sundara Kuchambigai"
+      ],
+      "theerthams": "Vishnu",
+      "sthalaVriksham": "Veezhi Plants",
+      "pathigam": [
+        "Appar",
+        "Sundarar",
+        "Sambandar"
+      ],
+      "place": "Tiruveezhimizhalai",
+      "state": "Tamil Nadu",
+      "access": "Tiruveezhimizhalai, Tamil Nadu (9.5 km south of Kutralam station, next to Mayiladuthurai)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "122-nethrarnbaneswarar"
+    },
+    {
+      "id": "123a",
+      "name": "Agneeswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Agneeswarar",
+        "Parvathiyammai"
+      ],
+      "theerthams": "Agni",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Appar"
+      ],
+      "place": "Tiruvanniyur",
+      "state": "Tamil Nadu",
+      "access": "Tiruvanniyur, Tamil Nadu (3 km from Tiruveezhimizhalai)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "123a-agneeswarar"
+    },
+    {
+      "id": "123b",
+      "name": "Agneeswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Agneeswarar",
+        "Karundazl Kuzhalammai"
+      ],
+      "theerthams": "Agni",
+      "sthalaVriksham": "Punnaimaram",
+      "pathigam": [
+        "Sambandar",
+        "Appar",
+        "Sundarar"
+      ],
+      "place": "Tiruppugalur",
+      "state": "Tamil Nadu",
+      "access": "Tiruppugalur, Tamil Nadu (6.5 km west of Nannilam railway station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "123b-agneeswarar"
+    },
+    {
+      "id": "123c",
+      "name": "Agneeswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Agneeswarar",
+        "Panjinmelladiammai"
+      ],
+      "theerthams": "",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tirukkollikadu",
+      "state": "Tamil Nadu",
+      "access": "Tirukkollikadu, Tamil Nadu (10 km north-west of Alathambadi railway station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "123c-agneeswarar"
+    },
+    {
+      "id": "124",
+      "name": "Sargunatheswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Sargunatheswarar",
+        "Sarvanganayagi"
+      ],
+      "theerthams": "",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Appar"
+      ],
+      "place": "Tirukkaruvili",
+      "state": "Tamil Nadu",
+      "access": "Tirukkaruvili, Tamil Nadu (110 km, towards west from Nachiarkoil. Nachiarkoil is 10 km from Kumbakonam)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "124-sargunatheswarar"
+    },
+    {
+      "id": "125",
+      "name": "Sivananda Nadeswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Sivananda Nadeswarar",
+        "Malaiarasi"
+      ],
+      "theerthams": "Mangala",
+      "sthalaVriksham": "Vanni",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tiruppenu Perundurai",
+      "state": "Tamil Nadu",
+      "access": "Tiruppenu Perundurai, Tamil Nadu (Tiruppandurai is near Tirunaraiyur, which is about 9 km south west of Kumbakonam.)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "125-sivananda-nadeswarar"
+    },
+    {
+      "id": "126",
+      "name": "Siddhanadeswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Siddhanadeswarar",
+        "Azhayambigai"
+      ],
+      "theerthams": "Brahma",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Sundarar"
+      ],
+      "place": "Tirunaraiyur Siddheeswaram",
+      "state": "Tamil Nadu",
+      "access": "Tirunaraiyur Siddheeswaram, Tamil Nadu (9 km south-west of Kumbakonam)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "126-siddhanadeswarar"
+    },
+    {
+      "id": "127",
+      "name": "Padikkasallithaeswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Padikkasallithaeswarar",
+        "Azhagammai"
+      ],
+      "theerthams": "Varnasura",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Sundarar",
+        "Appar"
+      ],
+      "place": "Tiruarisirkaraiputhur",
+      "state": "Tamil Nadu",
+      "access": "Tiruarisirkaraiputhur, Tamil Nadu (7 km south-west of Kumbakonam)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "127-padikkasallithaeswarar"
+    },
+    {
+      "id": "128",
+      "name": "Sivapuranathar",
+      "region": "sozha-south",
+      "deities": [
+        "Sivapuranathar",
+        "Singaravalli"
+      ],
+      "theerthams": "Sura",
+      "sthalaVriksham": "Shenbaga",
+      "pathigam": [
+        "Sambandar",
+        "Sundarar"
+      ],
+      "place": "Tirusivapuram",
+      "state": "Tamil Nadu",
+      "access": "Tirusivapuram, Tamil Nadu (5 km south-east of Kumbakonam)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "128-sivapuranathar"
+    },
+    {
+      "id": "129",
+      "name": "Amritha Kaleswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Amritha Kaleswarar",
+        "Amritha valli"
+      ],
+      "theerthams": "Nalveda",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sundarar"
+      ],
+      "place": "Tirukalayanallur",
+      "state": "Tamil Nadu",
+      "access": "Tirukalayanallur, Tamil Nadu (4.5 km south-east of Kumbakonam, on the way to Needamangalam)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "129-amritha-kaleswarar"
+    },
+    {
+      "id": "130",
+      "name": "Sargunalingeswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Sargunalingeswarar",
+        "Sarvalankaraminnammai"
+      ],
+      "theerthams": "Amaltheertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tirukkarukudi",
+      "state": "Tamil Nadu",
+      "access": "Tirukkarukudi, Tamil Nadu (6 km from Kumbakonam through Kalaiyanallur route)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "130-sargunalingeswarar"
+    },
+    {
+      "id": "131",
+      "name": "Vanchilingeswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Vanchilingeswarar",
+        "Mangalanayagi"
+      ],
+      "theerthams": "Guptagangai",
+      "sthalaVriksham": "Sandhanamaram",
+      "pathigam": [
+        "Sambandar",
+        "Sundarar",
+        "Appar"
+      ],
+      "place": "Tiruvanchiyam",
+      "state": "Tamil Nadu",
+      "access": "Tiruvanchiyam, Tamil Nadu (en route Tiruvarur to Kumbakonam, 18 km, towards north- west)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "131-vanchilingeswarar"
+    },
+    {
+      "id": "132",
+      "name": "Madhurvaneswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Madhurvaneswarar",
+        "Madhuvananayagi"
+      ],
+      "theerthams": "Brahmatheertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sundarar"
+      ],
+      "place": "Nannilam",
+      "state": "Tamil Nadu",
+      "access": "Nannilam, Tamil Nadu ( 5 km west of Nannilam railway station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "132-madhurvaneswarar"
+    },
+    {
+      "id": "133a",
+      "name": "Pasupatheswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Pasupatheswarar",
+        "Nallanayaki"
+      ],
+      "theerthams": "Sivagangai",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar"
+      ],
+      "place": "Tiruvetkalam",
+      "state": "Tamil Nadu",
+      "access": "Tiruvetkalam, Tamil Nadu (3 km east of Chidambaram)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "133a-pasupatheswarar"
+    },
+    {
+      "id": "133b",
+      "name": "Pasupatheswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Pasupatheswarar",
+        "Santhanayagi"
+      ],
+      "theerthams": "",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Appar"
+      ],
+      "place": "Tirukondeeswaram",
+      "state": "Tamil Nadu",
+      "access": "Tirukondeeswaram, Tamil Nadu (2.5 km west of Nannilam railway station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "133b-pasupatheswarar"
+    },
+    {
+      "id": "134",
+      "name": "Soundaryanathar",
+      "region": "sozha-south",
+      "deities": [
+        "Soundaryanathar",
+        "Periyanayagi"
+      ],
+      "theerthams": "Amritha",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Sundarar"
+      ],
+      "place": "Tiruppanaiyur",
+      "state": "Tamil Nadu",
+      "access": "Tiruppanaiyur, Tamil Nadu (1.5 km from Andipandhal which is 10.5 km north of Tiruvarur)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "134-soundaryanathar"
+    },
+    {
+      "id": "135",
+      "name": "Veerataneswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Veerataneswarar",
+        "Maivarkuzhaliammai"
+      ],
+      "theerthams": "",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tiruvirkudi",
+      "state": "Tamil Nadu",
+      "access": "Tiruvirkudi, Tamil Nadu (5 km from Tiruvirkudi station situated north of Tiruvaiyaru)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "135-veerataneswarar"
+    },
+    {
+      "id": "136",
+      "name": "Varthamaneswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Varthamaneswarar",
+        "Kaundhagh Kuzhalammai"
+      ],
+      "theerthams": "Agni",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tiruppugalur Varthamaneswaram",
+      "state": "Tamil Nadu",
+      "access": "Tiruppugalur Varthamaneswaram, Tamil Nadu(6.5 km west of Nannilam railway station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "136-varthamaneswarar"
+    },
+    {
+      "id": "137",
+      "name": "Ramanadeswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Ramanadeswarar",
+        "Karuvarkuzhaliammai"
+      ],
+      "theerthams": "Manigangai",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tiruviramanadheesweeram",
+      "state": "Tamil Nadu",
+      "access": "Tiruviramanadheesweeram, Tamil Nadu(7 km west of Nannilam railway station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "137-ramanadeswarar"
+    },
+    {
+      "id": "138",
+      "name": "Tiruppayattreesar",
+      "region": "sozha-south",
+      "deities": [
+        "Tiruppayattreesar",
+        "Kaviankanniammai"
+      ],
+      "theerthams": "",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Appar"
+      ],
+      "place": "Tiruppayattrur",
+      "state": "Tamil Nadu",
+      "access": "Tiruppayattrur, Tamil Nadu (4.5 km east of Tiruvirkudi. Tiruvirkudi is 6km from Tiruvaiyaru)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "138-tiruppayattreesar"
+    },
+    {
+      "id": "139",
+      "name": "Ganapatheeswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Ganapatheeswarar",
+        "Tirukuzhanmadammai"
+      ],
+      "theerthams": "Surya",
+      "sthalaVriksham": "Aathi",
+      "pathigam": [
+        "Sambandar Appar"
+      ],
+      "place": "Tiruchenkattankudi",
+      "state": "Tamil Nadu",
+      "access": "Tiruchenkattankudi, Tamil Nadu (6 km from Nannilam station.3 km from there is Tiruchenkattankudi)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "139-ganapatheeswarar"
+    },
+    {
+      "id": "140",
+      "name": "Manikka Vannar",
+      "region": "sozha-south",
+      "deities": [
+        "Manikka Vannar",
+        "Vanduveer Kuzgalammai"
+      ],
+      "theerthams": "Sivagangai",
+      "sthalaVriksham": "Vanni",
+      "pathigam": [
+        "Sambandar",
+        "Appar"
+      ],
+      "place": "Tirumarugal",
+      "state": "Tamil Nadu",
+      "access": "Tirumarugal, Tamil Nadu (5.5 km southeast of Tiruppugalur)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "140-manikka-vannar"
+    },
+    {
+      "id": "141",
+      "name": "Azavandeeswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Azavandeeswarar",
+        "Malarkannammai"
+      ],
+      "theerthams": "Brahma",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tiruchattamangai",
+      "state": "Tamil Nadu",
+      "access": "Tiruchattamangai, Tamil Nadu (8 km form Tirunallar towards south-west and 1.5 km from Tirumugalur)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "141-azavandeeswarar"
+    },
+    {
+      "id": "142",
+      "name": "Kayaroganeswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Kayaroganeswarar",
+        "Neelayadakshi"
+      ],
+      "theerthams": "Deva, Brahma",
+      "sthalaVriksham": "mamaram",
+      "pathigam": [
+        "Sambandar",
+        "Appar",
+        "Sundarar"
+      ],
+      "place": "Nagaikaronam",
+      "state": "Tamil Nadu",
+      "access": "Nagaikaronam, Tamil Nadu (15 miles from Tiruvarur)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "142-kayaroganeswarar"
+    },
+    {
+      "id": "143",
+      "name": "Vennailingeswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Vennailingeswarar",
+        "Veldedunkanniyammai"
+      ],
+      "theerthams": "Parkulam",
+      "sthalaVriksham": "Kudasamalligai",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tirusikkal",
+      "state": "Tamil Nadu",
+      "access": "Tirusikkal, Tamil Nadu (4.5 km from Nagapattinam is the railway station of Tirusikkal)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "143-vennailingeswarar"
+    },
+    {
+      "id": "144",
+      "name": "Kediliappar",
+      "region": "sozha-south",
+      "deities": [
+        "Kediliappar",
+        "Vananurlai naagiammai"
+      ],
+      "theerthams": "Sivagnana",
+      "sthalaVriksham": "illandai",
+      "pathigam": [
+        "Sambandar",
+        "Appar"
+      ],
+      "place": "Tirukeezhvellur",
+      "state": "Tamil Nadu",
+      "access": "Tirukeezhvellur, Tamil Nadu (11 km east of Tiruvarur)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "144-kediliappar"
+    },
+    {
+      "id": "145",
+      "name": "Devapureesar",
+      "region": "sozha-south",
+      "deities": [
+        "Devapureesar",
+        "Madura Padaniyammai"
+      ],
+      "theerthams": "Devatheertham",
+      "sthalaVriksham": "Vazhaimaram",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tiruthevur",
+      "state": "Tamil Nadu",
+      "access": "Tiruthevur, Tamil Nadu (3 km south of Keezhavelur railway station, next to Nagapattinam)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "145-devapureesar"
+    },
+    {
+      "id": "146",
+      "name": "Mukkonanathar",
+      "region": "sozha-south",
+      "deities": [
+        "Mukkonanathar",
+        "Maimevu Kanniyammai"
+      ],
+      "theerthams": "",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Appar"
+      ],
+      "place": "Tirupalliyinmukkudal",
+      "state": "Tamil Nadu",
+      "access": "Tirupalliyinmukkudal, Tamil Nadu (1.5 km from Tiruvirkudi station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "146-mukkonanathar"
+    },
+    {
+      "id": "147",
+      "name": "Araneriappar",
+      "region": "sozha-south",
+      "deities": [
+        "Araneriappar",
+        "Vandarkuzhzli"
+      ],
+      "theerthams": "",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Appar"
+      ],
+      "place": "Tiruvarur Araneri",
+      "state": "Tamil Nadu",
+      "access": "Tiruvarur Araneri, Tamil Nadu (15 miles from Nagapattinam)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "147-araneriappar"
+    },
+    {
+      "id": "148",
+      "name": "Vanmeekinathar",
+      "region": "sozha-south",
+      "deities": [
+        "Vanmeekinathar",
+        "Neelorbalambal"
+      ],
+      "theerthams": "Kamalalayam",
+      "sthalaVriksham": "pathiri",
+      "pathigam": [
+        "Sambandar",
+        "Appar",
+        "Sundarar"
+      ],
+      "place": "Tiruvarur Poonkoyil",
+      "state": "Tamil Nadu",
+      "access": "Tiruvarur Poonkoyil, Tamil Nadu (15 miles from Nagapattinam)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "148-vanmeekinathar"
+    },
+    {
+      "id": "149",
+      "name": "Thuvainathar",
+      "region": "sozha-south",
+      "deities": [
+        "Thuvainathar",
+        "Panjinmelladiammai"
+      ],
+      "theerthams": "",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sundarar"
+      ],
+      "place": "Tiruarurparavayunmandali",
+      "state": "Tamil Nadu",
+      "access": "Tiruarurparavayunmandali, Tamil Nadu (15 miles from Nagapattinam)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "149-thuvainathar"
+    },
+    {
+      "id": "150",
+      "name": "Pathanjali Manohar",
+      "region": "sozha-south",
+      "deities": [
+        "Pathanjali Manohar",
+        "Yazhinmen Mozhi"
+      ],
+      "theerthams": "Agni",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tiruvillamar",
+      "state": "Tamil Nadu",
+      "access": "Tiruvillamar, Tamil Nadu (3 km to the south west of Tiruvarur)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "150-pathanjali-manohar"
+    },
+    {
+      "id": "151",
+      "name": "Karaveeranathar",
+      "region": "sozha-south",
+      "deities": [
+        "Karaveeranathar",
+        "Pradhyatchaminammai"
+      ],
+      "theerthams": "Brahma",
+      "sthalaVriksham": "Alari Plants",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tirukaraveeram",
+      "state": "Tamil Nadu",
+      "access": "Tirukaraveeram, Tamil Nadu (11.5 km north-west of Tiruvarur railway station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "151-karaveeranathar"
+    },
+    {
+      "id": "152",
+      "name": "Priyanathar",
+      "region": "sozha-south",
+      "deities": [
+        "Priyanathar",
+        "Elavarkuzhali"
+      ],
+      "theerthams": "Moodika Theertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tirupperuvellur",
+      "state": "Tamil Nadu",
+      "access": "Tirupperuvellur, Tamil Nadu (5 km east of Tiruthalaialankadu. 2.5 km from karaiyapuram which is to the west of Tiruvarur)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "152-priyanathar"
+    },
+    {
+      "id": "153",
+      "name": "Aadavallanadar",
+      "region": "sozha-south",
+      "deities": [
+        "Aadavallanadar",
+        "Tirumadanthaiammai"
+      ],
+      "theerthams": "Sangatheertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Appar"
+      ],
+      "place": "Tiruthalaiyalankadu",
+      "state": "Tamil Nadu",
+      "access": "Tiruthalaiyalankadu, Tamil Nadu (8 km from Tirukudavayil)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "153-aadavallanadar"
+    },
+    {
+      "id": "154",
+      "name": "Aadavallanadar",
+      "region": "sozha-south",
+      "deities": [
+        "Aadavallanadar",
+        "Tirumadanthaiammai"
+      ],
+      "theerthams": "Sangatheertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Appar"
+      ],
+      "place": "Tiruthalaiyalankadu",
+      "state": "Tamil Nadu",
+      "access": "Tiruthalaiyalankadu, Tamil Nadu (8 km from Tirukudavayil)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "154-aadavallanadar"
+    },
+    {
+      "id": "155",
+      "name": "Senneriappar",
+      "region": "sozha-south",
+      "deities": [
+        "Senneriappar",
+        "Gnanavalliammai"
+      ],
+      "theerthams": "Markandatheertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar"
+      ],
+      "place": "Tirucherai",
+      "state": "Tamil Nadu",
+      "access": "Tirucherai, Tamil Nadu (14.5 km south-east of Kumbakonam)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "155-senneriappar"
+    },
+    {
+      "id": "156",
+      "name": "Palasavananathar",
+      "region": "sozha-south",
+      "deities": [
+        "Palasavananathar",
+        "Periyanayagi"
+      ],
+      "theerthams": "Chandra",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tirunallurmayanam",
+      "state": "Tamil Nadu",
+      "access": "Tirunallurmayanam, Tamil Nadu (4.5 km from Tirukudavasal. Which is 16 km south-east of Kumbakonam)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "156-palasavananathar"
+    },
+    {
+      "id": "157",
+      "name": "Swarnapureesar",
+      "region": "sozha-south",
+      "deities": [
+        "Swarnapureesar",
+        "Swarnapurinayaki"
+      ],
+      "theerthams": "",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Appar"
+      ],
+      "place": "Tirukkaduvaikaraiputtur",
+      "state": "Tamil Nadu",
+      "access": "Tirukkaduvaikaraiputtur, Tamil Nadu ( 17 km, on the way to Valangaiman, from Needamangalam railway station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "157-swarnapureesar"
+    },
+    {
+      "id": "158",
+      "name": "Kasiyaraniyar",
+      "region": "sozha-south",
+      "deities": [
+        "Kasiyaraniyar",
+        "Elavarkazhali"
+      ],
+      "theerthams": "Amirthapoigai",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tiruvirumpoollai",
+      "state": "Tamil Nadu",
+      "access": "Tiruvirumpoollai, Tamil Nadu (6 km north-west of Needamangalam railway station, on the way to Kumbakonam)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "158-kasiyaraniyar"
+    },
+    {
+      "id": "159",
+      "name": "Padalavaradhar",
+      "region": "sozha-south",
+      "deities": [
+        "Padalavaradhar",
+        "Alangaranayagi"
+      ],
+      "theerthams": "Brahma",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tiruaradai Perumpazhi",
+      "state": "Tamil Nadu",
+      "access": "Tiruaradai Perumpazhi, Tamil Nadu (Nearest railway station is Saliamangalam. 11 km from there is Avalival Nallur. 1.5 km from this place is Aridvara mangalam)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "159-padalavaradhar"
+    },
+    {
+      "id": "160",
+      "name": "Santchinayagar",
+      "region": "sozha-south",
+      "deities": [
+        "Santchinayagar",
+        "Soundaranayagi"
+      ],
+      "theerthams": "Sundarapushkarani",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar"
+      ],
+      "place": "Tiruavallivalnallur",
+      "state": "Tamil Nadu",
+      "access": "Tiruavallivalnallur, Tamil Nadu (10.5 km north-east of Saliamangalam railway station, in Thanjavur district)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "160-santchinayagar"
+    },
+    {
+      "id": "161",
+      "name": "Paridhiyappar",
+      "region": "sozha-south",
+      "deities": [
+        "Paridhiyappar",
+        "Mangalanayagi"
+      ],
+      "theerthams": "Surya",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tiruparidhiniyamam",
+      "state": "Tamil Nadu",
+      "access": "Tiruparidhiniyamam, Tamil Nadu(13 km south-west of Saliamangalam, Tanjore)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "161-paridhiyappar"
+    },
+    {
+      "id": "162",
+      "name": "Venninathar",
+      "region": "sozha-south",
+      "deities": [
+        "Venninathar",
+        "Azhgiyanayagi"
+      ],
+      "theerthams": "Surya",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar"
+      ],
+      "place": "Tiruvenniyur",
+      "state": "Tamil Nadu",
+      "access": "Tiruvenniyur, Tamil Nadu (4.5 km west of Ammapettai station, Tanjore)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "162-venninathar"
+    },
+    {
+      "id": "163",
+      "name": "Naganathar",
+      "region": "sozha-south",
+      "deities": [
+        "Naganathar",
+        "Amirthanayagi"
+      ],
+      "theerthams": "Nagatheertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tiruppadhaleswaram",
+      "state": "Tamil Nadu",
+      "access": "Tiruppadhaleswaram, Tamil Nadu (2.5 km North of Rasa Mannarkudi)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "163-naganathar"
+    },
+    {
+      "id": "164",
+      "name": "Kallarmullainatheswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Kallarmullainatheswarar",
+        "Illankombannal"
+      ],
+      "theerthams": "Duruvasa",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tirukkalar",
+      "state": "Tamil Nadu",
+      "access": "Tirukkalar, Tamil Nadu (15 km from Tiruthuraipoondi railway station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "164-kallarmullainatheswarar"
+    },
+    {
+      "id": "165",
+      "name": "Ponnvaidhyanathar",
+      "region": "sozha-south",
+      "deities": [
+        "Ponnvaidhyanathar",
+        "Akilandanayaki"
+      ],
+      "theerthams": "Swarna",
+      "sthalaVriksham": "Aathi",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tiruchittremam",
+      "state": "Tamil Nadu",
+      "access": "Tiruchittremam, Tamil Nadu (8 km from Alathambadi railway station, near Tiruthuraipoondi)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "165-ponnvaidhyanathar"
+    },
+    {
+      "id": "166",
+      "name": "Mandrapureeswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Mandrapureeswarar",
+        "Periyanayagi"
+      ],
+      "theerthams": "Vinmala",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tiruvusathanam",
+      "state": "Tamil Nadu",
+      "access": "Tiruvusathanam, Tamil Nadu (3 km north of Muttupettai railway station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "166-mandrapureeswarar"
+    },
+    {
+      "id": "167",
+      "name": "Sargunanatheswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Sargunanatheswarar",
+        "Mangalanayaki"
+      ],
+      "theerthams": "Kusumatheertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tiruidumbavanam",
+      "state": "Tamil Nadu",
+      "access": "Tiruidumbavanam, Tamil Nadu (16 km south-west of Tiruthuraipoondi)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "167-sargunanatheswarar"
+    },
+    {
+      "id": "168",
+      "name": "Neenerinathar",
+      "region": "sozha-south",
+      "deities": [
+        "Neenerinathar",
+        "Gnanambigai"
+      ],
+      "theerthams": "Kurundutheertham",
+      "sthalaVriksham": "Omaga",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tiruthandalaineeneri",
+      "state": "Tamil Nadu",
+      "access": "Tiruthandalaineeneri, Tamil Nadu (4 km north of Tiruthuraipoondi railway station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "168-neenerinathar"
+    },
+    {
+      "id": "169",
+      "name": "Kozhundunathar",
+      "region": "sozha-south",
+      "deities": [
+        "Kozhundunathar",
+        "Maduravasamammai"
+      ],
+      "theerthams": "Amirdha",
+      "sthalaVriksham": "Vanni",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tirukkottur",
+      "state": "Tamil Nadu",
+      "access": "Tirukkottur, Tamil Nadu (14.5 km north of Tiruthuraipoondi)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "169-kozhundunathar"
+    },
+    {
+      "id": "170",
+      "name": "Vendurainathar",
+      "region": "sozha-south",
+      "deities": [
+        "Vendurainathar",
+        "Venedunkannigammai"
+      ],
+      "theerthams": "Agathiyatheertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tiruvendurai",
+      "state": "Tamil Nadu",
+      "access": "Tiruvendurai, Tamil Nadu (10 km east of Mannarkudi railway station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "170-vendurainathar"
+    },
+    {
+      "id": "171",
+      "name": "Vilvaneswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Vilvaneswarar",
+        "Soundarambigai"
+      ],
+      "theerthams": "Brahma",
+      "sthalaVriksham": "Vilvamaram",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tirukollampudur",
+      "state": "Tamil Nadu",
+      "access": "Tirukollampudur, Tamil Nadu (5 km north of Koradacherri railway station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "171-vilvaneswarar"
+    },
+    {
+      "id": "172",
+      "name": "Jagadeeswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Jagadeeswarar",
+        "Pennamizhdanayagi"
+      ],
+      "theerthams": "Agni",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tirupereyil",
+      "state": "Tamil Nadu",
+      "access": "Tirupereyil, Tamil Nadu (5 km south of Kuzhikarai railway station near Tiruvarur)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "172-jagadeeswarar"
+    },
+    {
+      "id": "173",
+      "name": "Vellimalainathar",
+      "region": "sozha-south",
+      "deities": [
+        "Vellimalainathar",
+        "Periyanayagi"
+      ],
+      "theerthams": "Sivagangai",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tiruthengur",
+      "state": "Tamil Nadu",
+      "access": "Tiruthengur, Tamil Nadu (1.5 south-west of Tirunellikkaval station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "173-vellimalainathar"
+    },
+    {
+      "id": "174",
+      "name": "Nellivananathar",
+      "region": "sozha-south",
+      "deities": [
+        "Nellivananathar",
+        "Mangalanayaki"
+      ],
+      "theerthams": "Brahma",
+      "sthalaVriksham": "Nellimaram",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tirunellika",
+      "state": "Tamil Nadu",
+      "access": "Tirunellika, Tamil Nadu",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "174-nellivananathar"
+    },
+    {
+      "id": "175",
+      "name": "Manikkavannal",
+      "region": "sozha-south",
+      "deities": [
+        "Manikkavannal",
+        "Malarmangaiamman"
+      ],
+      "theerthams": "Suryatheertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tirunattiyathankudi",
+      "state": "Tamil Nadu",
+      "access": "Tirunattiyathankudi, Tamil Nadu (5.5 km from Mavur road railway station. Situated at about 9.5 km to the south of Tiruvarur)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "175-manikkavannal"
+    },
+    {
+      "id": "176",
+      "name": "Naduthariyappar",
+      "region": "sozha-south",
+      "deities": [
+        "Naduthariyappar",
+        "Madumaiammai"
+      ],
+      "theerthams": "Gnana",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Appar"
+      ],
+      "place": "Tirukannrappur",
+      "state": "Tamil Nadu",
+      "access": "Tirukannrappur, Tamil Nadu (9.5 km east of Mavur road railway station, near Tiruvarur)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "176-naduthariyappar"
+    },
+    {
+      "id": "177",
+      "name": "Manaithunainathar",
+      "region": "sozha-south",
+      "deities": [
+        "Manaithunainathar",
+        "Mazhayanleanni"
+      ],
+      "theerthams": "Sakkara",
+      "sthalaVriksham": "Punnaimaram",
+      "pathigam": [
+        "Sambandar",
+        "Appar",
+        "Sundarar"
+      ],
+      "place": "Tirukannrappur",
+      "state": "Tamil Nadu",
+      "access": "Tirukannrappur, Tamil Nadu (9 km from Mavur road railway station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "177-manaithunainathar"
+    },
+    {
+      "id": "178",
+      "name": "Kaichinathar",
+      "region": "sozha-south",
+      "deities": [
+        "Kaichinathar",
+        "Vellvallaiammai"
+      ],
+      "theerthams": "Indra",
+      "sthalaVriksham": "Konguillava",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tirukkaichinam",
+      "state": "Tamil Nadu",
+      "access": "Tirukkaichinam, Tamil Nadu (3 km east of Tirunellikka railway station, near Tiruvarur)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "178-kaichinathar"
+    },
+    {
+      "id": "179",
+      "name": "Kollilinathar",
+      "region": "sozha-south",
+      "deities": [
+        "Kollilinathar",
+        "Vandamarpoonkkuzhalammai"
+      ],
+      "theerthams": "Brahma",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar",
+        "Sundarar"
+      ],
+      "place": "Tirukkollili",
+      "state": "Tamil Nadu",
+      "access": "Tirukkollili, Tamil Nadu (6 km to the west of Tirunellikka)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "179-kollilinathar"
+    },
+    {
+      "id": "180",
+      "name": "Vaimooradigal",
+      "region": "sozha-south",
+      "deities": [
+        "Vaimooradigal",
+        "Palinumnanmozhiammai"
+      ],
+      "theerthams": "Surya",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar",
+        "Sundarar"
+      ],
+      "place": "Tiruthenthiruvoimur",
+      "state": "Tamil Nadu",
+      "access": "Tiruthenthiruvoimur, Tamil Nadu (24 km south-east of Tiruvarur. 3 km south-east of Tirukkollili)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "180-vaimooradigal"
+    },
+    {
+      "id": "181",
+      "name": "Maraikateesar",
+      "region": "sozha-south",
+      "deities": [
+        "Maraikateesar",
+        "Yazhaipazhitha Mozhiammai"
+      ],
+      "theerthams": "Manikarnika",
+      "sthalaVriksham": "Vanni",
+      "pathigam": [
+        "Sambandar",
+        "Appar",
+        "Sundarar"
+      ],
+      "place": "Tirumarikadu",
+      "state": "Tamil Nadu",
+      "access": "Tirumarikadu, Tamil Nadu (35 km south-east of Tiruthuraipoondi railway station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "181-maraikateesar"
+    },
+    {
+      "id": "182",
+      "name": "Agastheeswarar",
+      "region": "sozha-south",
+      "deities": [
+        "Agastheeswarar",
+        "Bagampiriyanayagi"
+      ],
+      "theerthams": "Agni",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tiruagathiyan Palli",
+      "state": "Tamil Nadu",
+      "access": "Tiruagathiyan Palli, Tamil Nadu (Tiruagathiyan Palli railway station is 1.5 km from Vedaranyam )",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "182-agastheeswarar"
+    },
+    {
+      "id": "244",
+      "name": "Ekambareswarar",
+      "region": "thondai",
+      "deities": [
+        "Ekambareswarar",
+        "Kamakshiammai",
+        "Elavar kuzhali"
+      ],
+      "theerthams": "Sivagangai, Kambai",
+      "sthalaVriksham": "Mamaram",
+      "pathigam": [
+        "Sambandar",
+        "Appar",
+        "Sundarar"
+      ],
+      "place": "Tirumettrali",
+      "state": "Tamil Nadu",
+      "access": "Tirumettrali, Tamil Nadu (Located in the temple town of Kanchipuram)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "244-ekambareswarar"
+    },
+    {
+      "id": "245",
+      "name": "Tirumettralinayagar",
+      "region": "thondai",
+      "deities": [
+        "Tirumettralinayagar",
+        "Kamakshiammai"
+      ],
+      "theerthams": "Vishnu theertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Appar",
+        "Sundarar"
+      ],
+      "place": "Tirumettrali",
+      "state": "Tamil Nadu",
+      "access": "Tirumettrali, Tamil Nadu (Located westwards to the temple town of Kanchipuram)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "245-tirumettralinayagar"
+    },
+    {
+      "id": "246",
+      "name": "Onakandeswarar",
+      "region": "thondai",
+      "deities": [
+        "Onakandeswarar",
+        "Kamakshiammai"
+      ],
+      "theerthams": "Onakanda theertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sundarar"
+      ],
+      "place": "Tiruonakandanthali",
+      "state": "Tamil Nadu",
+      "access": "Tiruonakandanthali, Tamil Nadu (Located westwards to the temple town of Kanchipuram)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "246-onakandeswarar"
+    },
+    {
+      "id": "246",
+      "name": "Kavadanathar",
+      "region": "thondai",
+      "deities": [
+        "Kavadanathar",
+        "Kamakshiammai"
+      ],
+      "theerthams": "Thanu theertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sundarar"
+      ],
+      "place": "Tirukkachi Anekadangkavatham",
+      "state": "Tamil Nadu",
+      "access": "Tirukkachi Anekadangkavatham, Tamil Nadu (Located in the temple town of Kanchipuram)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "246-kavadanathar"
+    },
+    {
+      "id": "247",
+      "name": "Karai Tirunatheswarar",
+      "region": "thondai",
+      "deities": [
+        "Karai Tirunatheswarar",
+        "Kamakshiammai"
+      ],
+      "theerthams": "Karai, Indra theertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tirukkachineri Karaikadu",
+      "state": "Tamil Nadu",
+      "access": "Tirukkachineri Karaikadu, Tamil Nadu (Located North-East to Kanchipuram)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "247-karai-tirunatheswarar"
+    },
+    {
+      "id": "248",
+      "name": "Valeeswarar",
+      "region": "thondai",
+      "deities": [
+        "Valeeswarar",
+        "Iraiyar Vallaiammai"
+      ],
+      "theerthams": "Vali Theertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tirukkurangani Muttam",
+      "state": "Tamil Nadu",
+      "access": "Tirukkurangani Muttam, Tamil Nadu (10 Kms from Kanchipuram, from Ekambaranathar Temple)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "248-valeeswarar"
+    },
+    {
+      "id": "249",
+      "name": "Adaikalankatha Nathar",
+      "region": "thondai",
+      "deities": [
+        "Adaikalankatha Nathar",
+        "Bhuvana Nayagi"
+      ],
+      "theerthams": "Agni Theertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tirumagaral",
+      "state": "Tamil Nadu",
+      "access": "Tirumagaral, Tamil Nadu (16 Kms from Kanchipuram)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "249-adaikalankatha-nathar"
+    },
+    {
+      "id": "250",
+      "name": "Vedanathar",
+      "region": "thondai",
+      "deities": [
+        "Vedanathar",
+        "Illamulainayagi"
+      ],
+      "theerthams": "Kaliyanakodi",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tiruothur",
+      "state": "Tamil Nadu",
+      "access": "Tiruothur, Tamil Nadu (30 Kms from Kanchipuram)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "250-vedanathar"
+    },
+    {
+      "id": "251",
+      "name": "Panankattunathar",
+      "region": "thondai",
+      "deities": [
+        "Panankattunathar",
+        "Amirthavalli"
+      ],
+      "theerthams": "Sadagangai",
+      "sthalaVriksham": "Pannai maram",
+      "pathigam": [
+        "Sundarar"
+      ],
+      "place": "Tiruppanankadu",
+      "state": "Tamil Nadu",
+      "access": "Tiruppanankadu, Tamil Nadu (14 Kms from Kanchipuram)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "251-panankattunathar"
+    },
+    {
+      "id": "252",
+      "name": "Vallanathar",
+      "region": "thondai",
+      "deities": [
+        "Vallanathar",
+        "Vallambigai"
+      ],
+      "theerthams": "Gowri theertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tiruvallam",
+      "state": "Tamil Nadu",
+      "access": "Tiruvallam, Tamil Nadu (on the Chennai - Katpadi, Vellore railway line)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "252-vallanathar"
+    },
+    {
+      "id": "253",
+      "name": "Manikandeswarar",
+      "region": "thondai",
+      "deities": [
+        "Manikandeswarar",
+        "Malvanangeesar",
+        "Anjanatchiammai",
+        "Anjanatchiammai"
+      ],
+      "theerthams": "Ari theertham",
+      "sthalaVriksham": "Vilvam",
+      "pathigam": [
+        "Sambandar",
+        "Appar"
+      ],
+      "place": "Tirumarperu",
+      "state": "Tamil Nadu",
+      "access": "Tirumarperu, Tamil Nadu (near Kanchipuram)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "253-manikandeswarar"
+    },
+    {
+      "id": "254",
+      "name": "Umapatheeswara",
+      "region": "thondai",
+      "deities": [
+        "Umapatheeswara",
+        "Umaiammai"
+      ],
+      "theerthams": "Parvathi theertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tiruvural",
+      "state": "Tamil Nadu",
+      "access": "Tiruvural, Tamil Nadu. Accessible 5 Kms from Thakkolam Railway station on Chengelput - Arakkonam Railway line",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "254-umapatheeswara"
+    },
+    {
+      "id": "255a",
+      "name": "Chandrasekar",
+      "region": "thondai",
+      "deities": [
+        "Chandrasekar",
+        "Vadivambikai"
+      ],
+      "theerthams": "Brahma theertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": null,
+      "state": null,
+      "access": "Tiruvakkarai, Tamil Nadu 90 Kms from Chennai, on the Dindivanam-Pondicherry Railway line",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "255a-chandrasekar"
+    },
+    {
+      "id": "255b",
+      "name": "Chandrasekar",
+      "region": "thondai",
+      "deities": [
+        "Chandrasekar",
+        "Kadirmulaiammai"
+      ],
+      "theerthams": "Chandra theertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": null,
+      "state": null,
+      "access": "Tiruvilampaiyankottur, Tamil Nadu 11 KMS south of Kadambathur Railway station. A lot of buses ply from Chennai City)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "255b-chandrasekar"
+    },
+    {
+      "id": "256",
+      "name": "Thiripuranthakar",
+      "region": "thondai",
+      "deities": [
+        "Thiripuranthakar",
+        "Thiripuranthakiammai"
+      ],
+      "theerthams": "Koopakini theertham",
+      "sthalaVriksham": "Pala maram",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": null,
+      "state": null,
+      "access": "Tiruvirkolam, Tamil Nadu 10 KMS south of Kadambathur Railway station. A lot of buses ply from Chennai City)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "256-thiripuranthakar"
+    },
+    {
+      "id": "257",
+      "name": "Urthuvathandava Perumal",
+      "region": "thondai",
+      "deities": [
+        "Urthuvathandava Perumal",
+        "Vandarkuzhalammai"
+      ],
+      "theerthams": "Mukthi theertham",
+      "sthalaVriksham": "Pala maram",
+      "pathigam": [
+        "Sambandar",
+        "Appar",
+        "Sundarar"
+      ],
+      "place": "Tiruvalankadu",
+      "state": "Tamil Nadu",
+      "access": "Tiruvalankadu, Tamil Nadu (en route Chennai-Arakkonam Railway route). The temple is 5 Kms from the station",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "257-urthuvathandava-perumal"
+    },
+    {
+      "id": "257",
+      "name": "Pasurnathar",
+      "region": "thondai",
+      "deities": [
+        "Pasurnathar",
+        "Pasupathinayagi"
+      ],
+      "theerthams": "",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar"
+      ],
+      "place": "Tiruppasur",
+      "state": "Tamil Nadu",
+      "access": "Tiruppasur, Tamil Nadu (7 KMS from Tiruevvulloor, 42 Kms from Chennai)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "257-pasurnathar"
+    },
+    {
+      "id": "258",
+      "name": "Venpakkanathar",
+      "region": "thondai",
+      "deities": [
+        "Venpakkanathar",
+        "Voondrisuvarar",
+        "Kanivaai Mozhiyammai",
+        "Minnozhiyammai"
+      ],
+      "theerthams": "Kailaya theertham",
+      "sthalaVriksham": "Elandai maram",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tiruvenpakkam",
+      "state": "Tamil Nadu",
+      "access": "Tiruvenpakkam, Tamil Nadu (11 KMS from Tiruevvulloor, 42 Kms from Chennai)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "258-venpakkanathar"
+    },
+    {
+      "id": "259",
+      "name": "Sivanandanathar",
+      "region": "thondai",
+      "deities": [
+        "Sivanandanathar",
+        "Aanandavalliyammai"
+      ],
+      "theerthams": "Sivananda theertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sundarar"
+      ],
+      "place": null,
+      "state": null,
+      "access": "Tirukkallam, Tamil Nadu, which is west of Periyapalayam, near northern Chennai",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "259-sivanandanathar"
+    },
+    {
+      "id": "259",
+      "name": "Kalahastiswara",
+      "region": "thondai",
+      "deities": [
+        "Kalahastiswara",
+        "Gnanapoongothai"
+      ],
+      "theerthams": "Ponmugali theertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar",
+        "Sundarar"
+      ],
+      "place": "Tirukalahasthi",
+      "state": "Andhra Pradesh",
+      "access": "Tirukalahasthi, Andhra Pradesh. You have lots of transportation ease both from Chennai and from Thirupathi",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "259-kalahastiswara"
+    },
+    {
+      "id": "260",
+      "name": "Adipureesar",
+      "region": "thondai",
+      "deities": [
+        "Adipureesar",
+        "Vadivudaiammai",
+        "Tiripurasundariammai"
+      ],
+      "theerthams": "Brahma theertham",
+      "sthalaVriksham": "Magizha maram",
+      "pathigam": [
+        "Sambandar",
+        "Appar",
+        "Sundarar"
+      ],
+      "place": "Situated @Thiruvottiyur",
+      "state": "which lies towards Northern region of Chennai",
+      "access": "Situated @Thiruvottiyur, which lies towards Northern region of Chennai",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "260-adipureesar"
+    },
+    {
+      "id": "261",
+      "name": "Validayanathar",
+      "region": "thondai",
+      "deities": [
+        "Validayanathar",
+        "Thayammai"
+      ],
+      "theerthams": "Validhayam",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": null,
+      "state": null,
+      "access": "Situated @Tiruvalidayam which is about 15 Kms travelling westward from Chennai",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "261-validayanathar"
+    },
+    {
+      "id": "262",
+      "name": "Masilamani Eswarar",
+      "region": "thondai",
+      "deities": [
+        "Masilamani Eswarar",
+        "Kodi-idai Nayagi"
+      ],
+      "theerthams": "Palaru",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sundarar Situated @Tirumullaivayil near Ambattur Industrial Estate (some 15 to 16 KMs from"
+      ],
+      "place": null,
+      "state": null,
+      "access": "Ambattur Railway Station), which is about 21 KMS west of Chennai Metropolitan City, the capital city of the state of Tamil Nadu, India",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "262-masilamani-eswarar"
+    },
+    {
+      "id": "263",
+      "name": "Vedapureesar",
+      "region": "thondai",
+      "deities": [
+        "Vedapureesar",
+        "Verkanniammai",
+        "Balambigai"
+      ],
+      "theerthams": "Verkanni Velayuda theertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Situated @Thiruverkadu",
+      "state": "which is near Poonamallee",
+      "access": "Situated @Thiruverkadu, which is near Poonamallee (21 KMS west of Chennai Metropolitan City, the capital city of the state of Tamil Nadu, India",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "263-vedapureesar"
+    },
+    {
+      "id": "264",
+      "name": "Kapaleeswarar",
+      "region": "thondai",
+      "deities": [
+        "Kapaleeswarar",
+        "Karpagavaliammai"
+      ],
+      "theerthams": "Kapali, Manikarnikaz",
+      "sthalaVriksham": "Punnai",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": null,
+      "state": null,
+      "access": "Situated @Mylapore (Thiru Mylai), in Chennai Metropolitan City, the capital city of the state of Tamil Nadu, India",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "264-kapaleeswarar"
+    },
+    {
+      "id": "265",
+      "name": "Virunditta Vradar",
+      "region": "thondai",
+      "deities": [
+        "Marundeesar",
+        "Chokkanayaki"
+      ],
+      "theerthams": "",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar Situated @Thiruvanmiyur",
+        "in Chennai Metropolitan City",
+        "the capital city of the state of"
+      ],
+      "place": "Tamil Nadu",
+      "state": "India",
+      "access": "Tamil Nadu, India",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "265-virunditta-vradar"
+    },
+    {
+      "id": "266",
+      "name": "Virunditta Vradar",
+      "region": "thondai",
+      "deities": [
+        "Virunditta Vradar",
+        "Anjanatchiyar",
+        "Umaiammai"
+      ],
+      "theerthams": "Virundu theertham",
+      "sthalaVriksham": "Aal maram",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": null,
+      "state": null,
+      "access": "Situated in Tirukkachhur Alakkoil, Tamil Nadu, which is 4 KMS from Singaperumal Koil station",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "266-virunditta-vradar"
+    },
+    {
+      "id": "267",
+      "name": "Idaichuranathar",
+      "region": "thondai",
+      "deities": [
+        "Idaichuranathar",
+        "Imayamadakodi"
+      ],
+      "theerthams": "Madura theertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": null,
+      "state": null,
+      "access": "Situated in Tiruvidaichuram, Tamil Nadu, which is 8 KMS from Chengulput, en route Thirupporur",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "267-idaichuranathar"
+    },
+    {
+      "id": "268",
+      "name": "Vedagireeswarar",
+      "region": "thondai",
+      "deities": [
+        "Vedagireeswarar",
+        "Pennin Nallal Ammai"
+      ],
+      "theerthams": "Patchi theertham, Sangu theertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar",
+        "Sundarar"
+      ],
+      "place": null,
+      "state": null,
+      "access": "Situated in Tirukazhukkundram, Tamil Nadu, which is 15 KMS South-West of Chengalput Railway Station",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "268-vedagireeswarar"
+    },
+    {
+      "id": "269",
+      "name": "Pakkapuresar",
+      "region": "thondai",
+      "deities": [
+        "Pakkapuresar",
+        "Sundaranayaki"
+      ],
+      "theerthams": "Deva theertham",
+      "sthalaVriksham": "Konrai maram",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": null,
+      "state": null,
+      "access": "Situated 90 km from Chennai on the Chennai-Villupuram railway line. This place is called Achiruppakkam in the state of Tamil Nadu",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "269-pakkapuresar"
+    },
+    {
+      "id": "270",
+      "name": "Chandrasekar",
+      "region": "thondai",
+      "deities": [
+        "Chandrasekar",
+        "Vadivambikai"
+      ],
+      "theerthams": "Brahma theertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": null,
+      "state": null,
+      "access": "3 km from Manoor in the Dindivanam-Pondicherry railway line.Located 90 km from Chennai. The place is called Thiruvakkarai in Tamil Nadu limits",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "270-chandrasekar"
+    },
+    {
+      "id": "271",
+      "name": "Chandrasekar",
+      "region": "thondai",
+      "deities": [
+        "Chandrasekar",
+        "Devanayagar",
+        "Kadirmulaiammai"
+      ],
+      "theerthams": "Chandra theertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": null,
+      "state": null,
+      "access": "Tiruvilampaiyankottur, Tamil Nadu; Located 11 Kms from Kadambathur Railway Station",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "271-chandrasekar"
+    },
+    {
+      "id": "272",
+      "name": "Arisilinathar",
+      "region": "thondai",
+      "deities": [
+        "Arisilinathar",
+        "Periyanayagi"
+      ],
+      "theerthams": "Arasili theertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": null,
+      "state": null,
+      "access": "Tiruarisili is 5 km from Irumbaimakalam via Oddanpalayam. Irumbaimakalam is 8 km from Pondicherry. The place is called as Tiruarisili in Tamil Nadu state limits",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "272-arisilinathar"
+    },
+    {
+      "id": "273",
+      "name": "Makaleshwarar",
+      "region": "thondai",
+      "deities": [
+        "Makaleshwarar",
+        "Kuyinmozhi nayaki"
+      ],
+      "theerthams": "Gokarna theertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": null,
+      "state": null,
+      "access": "Located 8 km from Pondicherry railway station towards north-west direction. The place is called as Tiruvirumbaimakalam in Tamil Nadu state limits",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "273-makaleshwarar"
+    },
+    {
+      "id": "238",
+      "name": "Paruppathanathar",
+      "region": "nadu",
+      "deities": [
+        "Paruppathanathar",
+        "Paruppathanayaki"
+      ],
+      "theerthams": "Palaazhi Theertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar",
+        "Sundarar"
+      ],
+      "place": "Srisailam",
+      "state": "Andhra Pradesh",
+      "access": "Srisailam, Andhra Pradesh. It is connected to Kurnool, Hyderabad and Nandyal",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "238-paruppathanathar"
+    },
+    {
+      "id": "196",
+      "name": "Chokkanathar",
+      "region": "pandya",
+      "deities": [
+        "Chokkanathar",
+        "Meenakshi ammai"
+      ],
+      "theerthams": "Pottramaraikulam, Vaigai",
+      "sthalaVriksham": "Kadambu",
+      "pathigam": [
+        "Sambandar",
+        "Appar"
+      ],
+      "place": null,
+      "state": null,
+      "access": "Tirualavai, Tamil Nadu [Madurai is well-connected by Road/Rail/Air routes from all sections of Tamil Nadu]",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "196-chokkanathar"
+    },
+    {
+      "id": "198",
+      "name": "Tiruappudaiyarkoil",
+      "region": "pandya",
+      "deities": [
+        "Appanurappar",
+        "Tiruappudaiyar",
+        "Kuravangamai Kuzhalammai",
+        "Ambigaiammai"
+      ],
+      "theerthams": "Edaba theertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": null,
+      "state": null,
+      "access": "Tiru Appanur, Tamil Nadu [About 2 KMS from Madurai Meenakshi Amman Temple]",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "198-tiruappudaiyarkoil"
+    },
+    {
+      "id": "199",
+      "name": "Parangirinathar",
+      "region": "pandya",
+      "deities": [
+        "Parangirinathar",
+        "Avudinayagi"
+      ],
+      "theerthams": "Saravanan poigai",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Sundarar"
+      ],
+      "place": "Tirupparankundram",
+      "state": "Tamil Nadu",
+      "access": "Tirupparankundram, Tamil Nadu (About 6 Kms from Madurai Meenakshi Amman Temple)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "199-parangirinathar"
+    },
+    {
+      "id": "200",
+      "name": "Edaganathar",
+      "region": "pandya",
+      "deities": [
+        "Edaganathar",
+        "Umadevi",
+        "Madevi"
+      ],
+      "theerthams": "Vegavathi",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tiruedagam",
+      "state": "Tamil Nadu",
+      "access": "Tiruedagam, Tamil Nadu (4 Kms south of Cholavantham Railway Station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "200-edaganathar"
+    },
+    {
+      "id": "201",
+      "name": "Kodunkundreesar",
+      "region": "pandya",
+      "deities": [
+        "Kodunkundreesar",
+        "Kuyilamudha nayagi",
+        "Mangai nayagi"
+      ],
+      "theerthams": "Sundara theertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tirukodunkundram",
+      "state": "Tamil Nadu",
+      "access": "Tirukodunkundram, Tamil Nadu (About 42 Kms from Karaikudi Railway Station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "201-kodunkundreesar"
+    },
+    {
+      "id": "202",
+      "name": "Tiruthallinathar",
+      "region": "pandya",
+      "deities": [
+        "Tiruthallinathar",
+        "Puthur Esar",
+        "Sivagamiammai"
+      ],
+      "theerthams": "Garuda theertham",
+      "sthalaVriksham": "Kondrai",
+      "pathigam": [
+        "Sambandar",
+        "Appar"
+      ],
+      "place": "Tiruputhur",
+      "state": "Tamil Nadu",
+      "access": "Tiruputhur, Tamil Nadu (About 20 Kms from Karikudi Railway Station and 43 Kms from Aranthangi Railway Station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "202-tiruthallinathar"
+    },
+    {
+      "id": "203",
+      "name": "Pazhampathinayagar",
+      "region": "pandya",
+      "deities": [
+        "Pazhampathinayagar",
+        "Karunainayagi",
+        "Karunanadhi"
+      ],
+      "theerthams": "Garuda theertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Sundarar"
+      ],
+      "place": "Tiruppunavayil",
+      "state": "Tamil Nadu",
+      "access": "Tiruppunavayil, Tamil Nadu (About 48 Kms from Aranthangi Railway Station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "203-pazhampathinayagar"
+    },
+    {
+      "id": "204",
+      "name": "Ramanathar",
+      "region": "pandya",
+      "deities": [
+        "Ramanathar",
+        "Malaivalar kadhali"
+      ],
+      "theerthams": "Danushkodi",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar"
+      ],
+      "place": "Rameswaram",
+      "state": "Tamil Nadu",
+      "access": "Rameswaram, Tamil Nadu (This is a mail railway route for Southern Railway and is located 160 Kms from Madurai in the South-East direction.)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "204-ramanathar"
+    },
+    {
+      "id": "205",
+      "name": "Adanainathar",
+      "region": "pandya",
+      "deities": [
+        "Adanainathar",
+        "Ambayiravali",
+        "Snegavali"
+      ],
+      "theerthams": "Suryavaruna theertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tiruvadanai",
+      "state": "Tamil Nadu",
+      "access": "Tiruvadanai, Tamil Nadu (About 51 Kms from Paramakudi; About 34 Kms from Kalayar Koil)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "205-adanainathar"
+    },
+    {
+      "id": "206",
+      "name": "Kallaiyappar",
+      "region": "pandya",
+      "deities": [
+        "Kallaiyappar",
+        "Mahamayi",
+        "Swarnavali"
+      ],
+      "theerthams": "Suryavaruna theertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Sundarar"
+      ],
+      "place": "Tirukkanapper",
+      "state": "Tamil Nadu",
+      "access": "Tirukkanapper, Tamil Nadu (About 180 Kms from Sivaganga Railway Station; 10 Kms from Nattarasan Kottai.)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "206-kallaiyappar"
+    },
+    {
+      "id": "207",
+      "name": "Poovanathar",
+      "region": "pandya",
+      "deities": [
+        "Poovanathar",
+        "Minnanaiallammai"
+      ],
+      "theerthams": "Vaigai",
+      "sthalaVriksham": "Pala maram",
+      "pathigam": [
+        "Sambandar",
+        "Appar",
+        "Sundarar"
+      ],
+      "place": "Tiruppoovanam",
+      "state": "Tamil Nadu",
+      "access": "Tiruppoovanam, Tamil Nadu (About 19 Kms east of Madurai)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "207-poovanathar"
+    },
+    {
+      "id": "208",
+      "name": "Tirumeninathar",
+      "region": "pandya",
+      "deities": [
+        "Tirumeninathar",
+        "Thunaimalainayagi"
+      ],
+      "theerthams": "Pralaya theertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sundarar"
+      ],
+      "place": "Tiruchuzhiyal",
+      "state": "Tamil Nadu",
+      "access": "Tiruchuzhiyal, Tamil Nadu (About 31 Kms south of Virudhu Nagar)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "208-tirumeninathar"
+    },
+    {
+      "id": "209",
+      "name": "Kurumpalanathar",
+      "region": "pandya",
+      "deities": [
+        "Kurumpalanathar",
+        "Kuzhalvaimozhiammai"
+      ],
+      "theerthams": "Chitra river",
+      "sthalaVriksham": "Kumpala maram",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Kuttralam",
+      "state": "Tamil Nadu",
+      "access": "Kuttralam, Tamil Nadu (6 Kms West of Tenkasi in Tirunelveli District)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "209-kurumpalanathar"
+    },
+    {
+      "id": "210",
+      "name": "Nellaiappar",
+      "region": "pandya",
+      "deities": [
+        "Nellaiappar",
+        "Venuvananathar",
+        "Gandhmathiammai",
+        "Vadivudaimangai"
+      ],
+      "theerthams": "",
+      "sthalaVriksham": "Moongil maram",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tirunelveli",
+      "state": "Tamil Nadu",
+      "access": "Tirunelveli, Tamil Nadu (This is an important town in Tamil Nadu and is well-connected to all major cities.)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "210-nellaiappar"
+    },
+    {
+      "id": "210",
+      "name": "Avinasiappar",
+      "region": "kongu",
+      "deities": [
+        "Avinasiappar",
+        "Perunkarunainayagi"
+      ],
+      "theerthams": "Mutthalai Theertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sundarar"
+      ],
+      "place": null,
+      "state": null,
+      "access": "Tiruppukkoliyur (about 10 Kms from Thiruppur Railway Station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "210-avinasiappar"
+    },
+    {
+      "id": "211",
+      "name": "Tirumuruganathaswamy",
+      "region": "kongu",
+      "deities": [
+        "Tirumuruganathaswamy",
+        "Avudainayagi"
+      ],
+      "theerthams": "Avudai Theertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sundarar"
+      ],
+      "place": "Tirumurugapoondi",
+      "state": "Tamil Nadu",
+      "access": "Tirumurugapoondi, Tamil Nadu (about 8 Kms from Thiruppur Railway Station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "211-tirumuruganathaswamy"
+    },
+    {
+      "id": "212",
+      "name": "Sangamuganatheswarar",
+      "region": "kongu",
+      "deities": [
+        "Sangamuganatheswarar",
+        "Vedamangai"
+      ],
+      "theerthams": "Bhavani Theertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Thriunanaa",
+      "state": "Tamil Nadu",
+      "access": "Thriunanaa, Tamil Nadu (about 15 Kms from Erode Railway Station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "212-sangamuganatheswarar"
+    },
+    {
+      "id": "213",
+      "name": "Ardhanareeswarar",
+      "region": "kongu",
+      "deities": [
+        "Ardhanareeswarar",
+        "Ardhanareeswari"
+      ],
+      "theerthams": "Sangu Theertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tiruchengode",
+      "state": "Tamil Nadu",
+      "access": "Tiruchengode, Tamil Nadu (about 10 Kms from Sankari-Durgam Railway Station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "213-ardhanareeswarar"
+    },
+    {
+      "id": "214",
+      "name": "Vigirthanatheswarar",
+      "region": "kongu",
+      "deities": [
+        "Vigirthanatheswarar",
+        "Vigirthanayagi"
+      ],
+      "theerthams": "Vigirtha Theertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sundarar"
+      ],
+      "place": "Tiruvenjamaakudal",
+      "state": "Tamil Nadu",
+      "access": "Tiruvenjamaakudal, Tamil Nadu (about 24 Kms from Karavur Railway Station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "214-vigirthanatheswarar"
+    },
+    {
+      "id": "215",
+      "name": "Kodumudinathar",
+      "region": "kongu",
+      "deities": [
+        "Kodumudinathar",
+        "Panmozhiammai"
+      ],
+      "theerthams": "Kaveri Theertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar",
+        "Sundarar"
+      ],
+      "place": "Tiruppandikodumudi",
+      "state": "Tamil Nadu",
+      "access": "Tiruppandikodumudi, Tamil Nadu (near Kodumudi Railway Station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "215-kodumudinathar"
+    },
+    {
+      "id": "216a",
+      "name": "Pasupathinathar",
+      "region": "kongu",
+      "deities": [
+        "Pasupathinathar",
+        "Ulaganaagi"
+      ],
+      "theerthams": "Chakkra Theertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tiruthenkudithitai",
+      "state": "Tamil Nadu",
+      "access": "Tiruthenkudithitai, Tamil Nadu (10 Kms north-east of Tanjore)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "216a-pasupathinathar"
+    },
+    {
+      "id": "216b",
+      "name": "Pasupathinathar",
+      "region": "kongu",
+      "deities": [
+        "Pasupathinathar",
+        "Kirupanayagi"
+      ],
+      "theerthams": "Ambiravathi Theertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tirukaruvuraanilai",
+      "state": "Tamil Nadu",
+      "access": "Tirukaruvuraanilai, Tamil Nadu (near Karuvur Railway Station)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "216b-pasupathinathar"
+    },
+    {
+      "id": "209",
+      "name": "Anjaikalathappar",
+      "region": "malai",
+      "deities": [
+        "Anjaikalathappar",
+        "Umaiammai"
+      ],
+      "theerthams": "Sivagangai",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sundarar"
+      ],
+      "place": "STiruanjaikalam",
+      "state": "Kerala",
+      "access": "STiruanjaikalam, Kerala (about 35 Kms from Ernakulam)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "209-anjaikalathappar"
+    },
+    {
+      "id": "239",
+      "name": "Paruppathanathar",
+      "region": "vada",
+      "deities": [
+        "Paruppathanathar",
+        "Paruppathanayaki"
+      ],
+      "theerthams": "Palaazhi Theertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar",
+        "Sundarar"
+      ],
+      "place": "Srisailam",
+      "state": "Andhra Pradesh",
+      "access": "Srisailam, Andhra Pradesh. It is connected to Kurnool, Hyderabad and Nandyal",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "239-paruppathanathar"
+    },
+    {
+      "id": "240",
+      "name": "Neelasalanathar",
+      "region": "vada",
+      "deities": [
+        "Neelasalanathar",
+        "Neelambigai"
+      ],
+      "theerthams": "Indra Theertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tiru Indraneela Paruppatham",
+      "state": "Uttar Pradesh",
+      "access": "Tiru Indraneela Paruppatham, Uttar Pradesh. It is en-route Haridwar-Kedarnath route. It is located 13 kms from Kathmandu, the capital city of the kingdom of Nepal",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "240-neelasalanathar"
+    },
+    {
+      "id": "241",
+      "name": "Arul Manna Nayakar",
+      "region": "vada",
+      "deities": [
+        "Arul Manna Nayakar",
+        "Manonmaniammai"
+      ],
+      "theerthams": "Gnana Theertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tiru Anekadankavatham",
+      "state": "Uttar Pradesh",
+      "access": "Tiru Anekadankavatham, Uttar Pradesh. It is en-route Haridwar-Kedarnath route",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "241-arul-manna-nayakar"
+    },
+    {
+      "id": "242",
+      "name": "Kedarnath",
+      "region": "vada",
+      "deities": [
+        "Kedarnath",
+        "Kedaragowri"
+      ],
+      "theerthams": "Mandagini",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Sundarar"
+      ],
+      "place": "Kedarnath",
+      "state": "Uttar Pradesh",
+      "access": "Kedarnath, Uttar Pradesh (in The Great Himalayan Range, 253 KMS from Haridwar. It is located 18 kms from Anekadan kavatham",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "242-kedarnath"
+    },
+    {
+      "id": "243",
+      "name": "Kailashnath",
+      "region": "vada",
+      "deities": [
+        "Kailashnath",
+        "Parvathiammai"
+      ],
+      "theerthams": "Saravanpoigai",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Sundarar",
+        "Appar"
+      ],
+      "place": "Kailash",
+      "state": "Uttar Pradesh",
+      "access": "Kailash, Uttar Pradesh (in The Great Himalayan Range at the height of 22, 980 ft from the sea level",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "243-kailashnath"
+    },
+    {
+      "id": "274",
+      "name": "Mahabaleshwar Temple",
+      "region": "thulluva",
+      "deities": [
+        "Mahabalanath",
+        "Gokarnanayaki"
+      ],
+      "theerthams": "Gokarna theertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar",
+        "Appar"
+      ],
+      "place": null,
+      "state": null,
+      "access": "168 km from Hubli railway staion in Karnataka",
+      "posture": "Prathyaksham Indran, Brahma, Uromasar, Bhrugu, Markendaya (The Lord being accompanied by Sri, To: Bhoo, Neela Devis, Senai Mudaliyaar, Periya Thiruvadi, Chandra, Surya)",
+      "prathyaksham": "",
+      "slug": "274-mahabaleshwar-temple"
+    },
+    {
+      "id": "195a",
+      "name": "Koneswarar",
+      "region": "ezha",
+      "deities": [
+        "Koneswarar",
+        "Periyanayagi"
+      ],
+      "theerthams": "Amirtatheertham",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tirukudavayil",
+      "state": "Tamil Nadu",
+      "access": "Tirukudavayil, Tamil Nadu (about 10 Kms from Koradacherri Railway Station in Tanjore district)",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "195a-koneswarar"
+    },
+    {
+      "id": "195b",
+      "name": "Koneswarar",
+      "region": "ezha",
+      "deities": [
+        "Koneswarar",
+        "Maadumaiyammai"
+      ],
+      "theerthams": "",
+      "sthalaVriksham": "",
+      "pathigam": [
+        "Sambandar"
+      ],
+      "place": "Tirukonamalai",
+      "state": "Sri Lanka",
+      "access": "Tirukonamalai, Sri Lanka",
+      "posture": "",
+      "prathyaksham": "",
+      "slug": "195b-koneswarar"
+    }
+  ]
+}

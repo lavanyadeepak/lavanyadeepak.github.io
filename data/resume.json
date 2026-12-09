@@ -1,0 +1,366 @@
+{
+  "basics": {
+    "name": "Deepak Vasudevan",
+    "penName": "Lavanya Deepak",
+    "label": "Software Architect",
+    "summary": "Software professional with two decades plus of experience across Microsoft technologies, open-source stacks, cloud development and consulting.",
+    "location": "Chennai, Tamil Nadu, India",
+    "profiles": [
+      {
+        "username": "lavanyadeepak",
+        "url": "https://twitter.com/lavanyadeepak",
+        "network": "twitter"
+      },
+      {
+        "url": "https://github.com/lavanyadeepak",
+        "username": "lavanyadeepak",
+        "network": "github"
+      }
+    ]
+  },
+  "highlights": [
+    "Hands-on experience building rich internet applications with industry-grade tools and frameworks such as jQuery and Kendo UI.",
+    "Designing database-driven applications with performance tuning on Access, SQL Server, MySQL, Oracle and PostgreSQL.",
+    "Source control and configuration management with Team Foundation Server, ClearCase, SVN and Git.",
+    "Waterfall and Agile delivery across every stage of the SDLC.",
+    "Migrating web and Windows applications, from intranet and extranet to business-critical internet systems."
+  ],
+  "education": [
+    {
+      "studyType": "Bachelor of Engineering",
+      "area": "Computer Science and Engineering",
+      "institution": "Vellore Engineering College (University of Madras)",
+      "startYear": 1995,
+      "endYear": 1999
+    },
+    {
+      "studyType": "Master of Business Administration",
+      "area": "Systems",
+      "institution": "Alagappa University",
+      "startYear": 2005,
+      "endYear": 2007
+    }
+  ],
+  "skills": [
+    {
+      "keywords": [
+        "HTML ",
+        "SCSS / CSS / BEM / Styled Components",
+        "Javascript / Typescript",
+        "Angular / ReactJS"
+      ],
+      "level": "Intermediate",
+      "name": "Frontend"
+    },
+    {
+      "keywords": [
+        "ASP.NET MVC",
+        "ASP.NET Classic",
+        "ASP",
+        "PHP"
+      ],
+      "level": "Senior",
+      "name": "Frameworks and Languages"
+    },
+    {
+      "keywords": [
+        "SQL Server",
+        "MongoDB",
+        "MySQL",
+        "Postgres"
+      ],
+      "level": "Senior",
+      "name": "Database"
+    },
+    {
+      "keywords": [
+        "VSS",
+        "TFS",
+        "ClearCase",
+        "SVN",
+        "GIT"
+      ],
+      "level": "Senior",
+      "name": "Source Control"
+    },
+    {
+      "keywords": [
+        "Apache 2.0.4",
+        "IIS 10",
+        "NGinx"
+      ],
+      "level": "Senior",
+      "name": "Web Servers"
+    },
+    {
+      "keywords": [
+        "Windows Server 2019",
+        "Windows 11",
+        "Ubuntu 20.04"
+      ],
+      "level": "Senior",
+      "name": "Operating Systems"
+    },
+    {
+      "keywords": [
+        "AWS",
+        "Azure Devops"
+      ],
+      "level": "Senior",
+      "name": "Devops"
+    }
+  ],
+  "awards": [
+    {
+      "title": "Microsoft Valuable Professional (2003: .NET Framework; 2004 to 2005: C#, 2006+: ASP/ASP.NET)",
+      "awarder": "Microsoft"
+    },
+    {
+      "title": "Verizon AES Excellency Award (2005)",
+      "awarder": "Verizon"
+    },
+    {
+      "title": "Dotnetspider Valuable Professional (2007)",
+      "awarder": "Dotnetspider"
+    },
+    {
+      "title": "Community Credit Hall of Fame (2008",
+      "awarder": "Community Credit by David Silverlight"
+    }
+  ],
+  "current": {
+    "placeholder": true,
+    "position": "Sr. Technical Architect",
+    "name": "[Redacted]",
+    "location": "Bengaluru",
+    "summary": "A state of the art application for logistics partners and a portal to track the movement of goods and services across the country. The application is built on a microservices architecture with a focus on scalability and performance.",
+    "highlights": []
+  },
+  "work": [
+    {
+      "position": "Technical Architect",
+      "name": "Expleo Group for FiServ",
+      "location": "Bengaluru/Chennai",
+      "startDate": "2021-03-01",
+      "endDate": "2025-01-31",
+      "summary": "Supported BillPay API enhancements, bug fixes and security hardening for healthcare-focused microservices. Led RESTful microservice design, scaffolding and data modeling, and coordinated with QA and BA teams to meet acceptance criteria across sprints.",
+      "highlights": [
+        "Microservices",
+        "REST",
+        "Agile"
+      ]
+    },
+    {
+      "summary": "Was roped in to support on feature developments and bug fixes of an existing application framework for a few healthcare customers. Participate in the scrum ceremonies to understand the stories/tasks and then liaise with the technical team toward implementation of the same. Coordinate with QA and BA team to ensure the story’s acceptance criteria is met.",
+      "name": "Guidehouse",
+      "location": "Bengaluru",
+      "position": "SR.SOFTWARE ENGINEER (C2H) AT GUIDEHOUSE INDIA LTD",
+      "startDate": "2020-08-01",
+      "endDate": "2021-03-31",
+      "highlights": [
+        "ASP.NET",
+        "Core",
+        "Web API",
+        "Product"
+      ]
+    },
+    {
+      "summary": "Mobotix CMS: A value added online web service component for their flagship product called Toolbox for Mobotix AG wherein rest of the applications can at ease manage their PDF documents like cobranding their respective sponsor identity, compress, implode and explode the document",
+      "name": "IdeaPlunge LLP",
+      "location": "Chennai/Bengaluru/Germany",
+      "position": "Freelance Technical Architect",
+      "startDate": "2019-01-20",
+      "endDate": "2019-12-31",
+      "highlights": [
+        "ASP.NET",
+        "WPF",
+        "Web API",
+        ".NET Core"
+      ]
+    },
+    {
+      "summary": "Converge is a bouquet of enterprise applications powering SLK Intranet and Extranet towards accomplishing business objectives. One of the applications in Converge is Empower.  Empower monitors the actual productivity and time spent by executives on the production floor. It helps view the operations holistically and identify opportunities for collaboration and optimization across the enterprise. It facilitates unlocking the full potential of the human capital and digital investments by identifying how teams spend time that impacts the customers and the enterprise",
+      "name": "SLK Group",
+      "location": "Bengaluru",
+      "position": "Development Manager",
+      "startDate": "2018-06-20",
+      "endDate": "2018-12-31",
+      "highlights": [
+        "ASP.NET",
+        "WPF",
+        "Web API",
+        "SQL Server"
+      ]
+    },
+    {
+      "summary": "Value Creation Portal is precisely a web application that recognizes the value creation of the employees and rewards them for their contribution to the organization. It is a platform that allows employees to submit their ideas, suggestions and feedback on various aspects of the organization including fruition of ideations into sales deals. The portal also allows managers to review and approve the submissions and reward the employees accordingly.",
+      "name": "HCL Technologies",
+      "location": "Noida",
+      "position": "Technical Manager",
+      "startDate": "2016-07-22",
+      "endDate": "2018-06-19",
+      "highlights": [
+        "ASP.NET",
+        "MVC",
+        "Web API",
+        "Product",
+        "SAP"
+      ]
+    },
+    {
+      "summary": "Facets Claims and Rejections Management System for Blue Cross Blue Shield of Michigan",
+      "name": "HP (through Growell Softech)",
+      "location": "Bengaluru",
+      "position": "Project Lead",
+      "startDate": "2016-01-18",
+      "endDate": "2016-07-22",
+      "highlights": [
+        ".NET Windows Service",
+        "SQL Server 2014"
+      ]
+    },
+    {
+      "summary": "CMS System for Axalta",
+      "name": "Coteng (previously ITBright)",
+      "location": "Chennai",
+      "position": "Technical Specialist .NET (Freelance Consultant)",
+      "startDate": "2015-09-30",
+      "endDate": "2016-01-17",
+      "highlights": [
+        "ASP.NET",
+        "MVC"
+      ]
+    },
+    {
+      "summary": "IdeaConnect Portal for Magna",
+      "name": "Softura",
+      "location": "Chennai",
+      "position": "Project Lead",
+      "startDate": "2015-05-15",
+      "endDate": "2015-09-30",
+      "highlights": [
+        "ASP.NET",
+        "MVC",
+        "AngularJS"
+      ]
+    },
+    {
+      "summary": "MyEncompass",
+      "name": "My Encompass",
+      "location": "Northbrook IL USA, Pune MH IN and Chennai TN IN",
+      "position": "Project Lead",
+      "startDate": "2014-05-18",
+      "endDate": "2015-04-24",
+      "highlights": [
+        "ASP.NET",
+        "MVC",
+        "Web API"
+      ]
+    },
+    {
+      "summary": "EMS PI",
+      "name": "EMSPI product for HCA TN USA",
+      "location": "Waltham MA USA/Pune MH IN",
+      "position": "Project Lead",
+      "startDate": "2013-05-01",
+      "endDate": "2014-05-04",
+      "highlights": [
+        "ASP.NET",
+        "MVC",
+        "Web API",
+        "Product",
+        "SAP"
+      ]
+    },
+    {
+      "summary": "PG RMA Tool for Dell",
+      "name": "Dell (through Ordusion)",
+      "location": "Nashua NH USA",
+      "position": "Project Member",
+      "startDate": "2012-06-12",
+      "endDate": "2013-04-30",
+      "highlights": [
+        "ASP.NET",
+        "Highcharts",
+        "SQL Server"
+      ]
+    },
+    {
+      "summary": "Resource Advisor for Summit Energy",
+      "name": "Resource Advisor for Summit Energy",
+      "location": "Louisville KY USA",
+      "position": "Technical Manager",
+      "startDate": "2011-10-04",
+      "endDate": "2012-06-11",
+      "highlights": [
+        "ASP.NET",
+        "VB.NET",
+        "Telerik",
+        "WCF"
+      ]
+    },
+    {
+      "summary": "Verizon Call Assistant",
+      "name": "VCA for Verizon",
+      "location": "Chennai TN IN and Irving TX US",
+      "position": "Architect",
+      "startDate": "2004-11-15",
+      "endDate": "2010-02-26",
+      "highlights": [
+        "ASP.NET",
+        "C#",
+        "Product",
+        "SAP"
+      ]
+    },
+    {
+      "summary": "Synatris Reporter",
+      "name": "Synaptris Reporter",
+      "location": "Chennai TN IN",
+      "position": "Technical Manager",
+      "startDate": "2004-04-10",
+      "endDate": "2004-10-19",
+      "highlights": [
+        "ASP.NET",
+        "SQL Server"
+      ]
+    },
+    {
+      "summary": "Member Portfolio Systems",
+      "name": "CS Solutions Inc",
+      "location": "Chennai TN",
+      "position": "Software Engineer",
+      "startDate": "2001-07-05",
+      "endDate": "2004-04-30",
+      "highlights": [
+        "ASP.NET",
+        "SQL Server"
+      ]
+    },
+    {
+      "summary": "Wheels Intranet Application",
+      "name": "Sakshi Automation",
+      "location": "Gurgaon",
+      "position": "Onsite Consultant (Freelance)",
+      "startDate": "2001-05-10",
+      "endDate": "2001-07-15",
+      "highlights": [
+        "ASP",
+        "SQL Server 2007",
+        "VB 6.0"
+      ]
+    },
+    {
+      "summary": "Sidco",
+      "name": "SIDCO",
+      "location": "Chennai TN IN",
+      "position": "Software Engineer",
+      "startDate": "1999-12-06",
+      "endDate": "2001-04-05",
+      "highlights": [
+        "ASP",
+        "SQL Server 7.0"
+      ]
+    }
+  ]
+}

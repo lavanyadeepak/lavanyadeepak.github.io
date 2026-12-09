@@ -1,0 +1,2002 @@
+{
+  "title": "Chanting",
+  "categories": [
+    {
+      "key": "vishnu",
+      "name": "Vishnu",
+      "count": 110
+    },
+    {
+      "key": "andal",
+      "name": "Andal",
+      "count": 30
+    },
+    {
+      "key": "beej",
+      "name": "Beej",
+      "count": 11
+    },
+    {
+      "key": "narasimha",
+      "name": "Narasimha",
+      "count": 5
+    },
+    {
+      "key": "shiva",
+      "name": "Shiva",
+      "count": 4
+    },
+    {
+      "key": "surya",
+      "name": "Surya",
+      "count": 4
+    },
+    {
+      "key": "hanuman",
+      "name": "Hanuman",
+      "count": 3
+    },
+    {
+      "key": "parvathy",
+      "name": "Parvathy",
+      "count": 3
+    },
+    {
+      "key": "shani",
+      "name": "Shani",
+      "count": 3
+    },
+    {
+      "key": "ganapathi",
+      "name": "Ganapathi",
+      "count": 2
+    },
+    {
+      "key": "lakshmi",
+      "name": "Lakshmi",
+      "count": 2
+    },
+    {
+      "key": "murugan",
+      "name": "Murugan",
+      "count": 2
+    },
+    {
+      "key": "varuna",
+      "name": "Varuna",
+      "count": 2
+    },
+    {
+      "key": "amman",
+      "name": "Amman",
+      "count": 1
+    },
+    {
+      "key": "dattatreya",
+      "name": "Dattatreya",
+      "count": 1
+    },
+    {
+      "key": "garuda-dandakam",
+      "name": "Garuda Dandakam",
+      "count": 1
+    },
+    {
+      "key": "gayatri",
+      "name": "Gayatri",
+      "count": 1
+    },
+    {
+      "key": "kadgamala",
+      "name": "Kadgamala",
+      "count": 1
+    },
+    {
+      "key": "kamasikashtakam",
+      "name": "Kamasikashtakam",
+      "count": 1
+    },
+    {
+      "key": "om-saravana-bhava",
+      "name": "Om Saravana Bhava",
+      "count": 1
+    },
+    {
+      "key": "rama",
+      "name": "Rama",
+      "count": 1
+    }
+  ],
+  "chants": [
+    {
+      "id": 1,
+      "name": "Samayapuram",
+      "category": "Amman",
+      "url": "https://audio.jukehost.co.uk/c08Y9BVNVypRbYFYpyaaFQ0yJ5waFGn0",
+      "origin": "Devotional hymn to Samayapuram Mariamman. Traditional Tamil composition.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "amman"
+    },
+    {
+      "id": 2,
+      "name": "Gayatri Mantra",
+      "category": "Gayatri",
+      "url": "https://audio.jukehost.co.uk/t5GXnjWEuZI86VUdKFqF2Mn0VavFz3QV",
+      "origin": "From Rigveda (Mandala 3.62.10). Among the oldest known mantras. Entirely public domain.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "gayatri"
+    },
+    {
+      "id": 3,
+      "name": "Hanuman Chaleesa",
+      "category": "Hanuman",
+      "url": "https://audio.jukehost.co.uk/MMqW837zMk4yqDWHfuZVIvGmg51FJ5Ip",
+      "origin": "Hanuman Chalisa composed by Tulsidas (~16th century CE). Public domain.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "hanuman"
+    },
+    {
+      "id": 4,
+      "name": "Hanuman Mantra",
+      "category": "Hanuman",
+      "url": "https://audio.jukehost.co.uk/5T9NOPYC16aOcElxjpCdwRa5bPj0xOW2",
+      "origin": "Traditional Mantra.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "hanuman"
+    },
+    {
+      "id": 5,
+      "name": "Kanakadhara Stotram",
+      "category": "Lakshmi",
+      "url": "https://audio.jukehost.co.uk/PBuSxEhsDU7tNsj3Fi0prBQ2lFMoMEsv",
+      "origin": "Kanakadhara Stotram by Adi Shankaracharya (~8th century CE). Public domain.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "lakshmi"
+    },
+    {
+      "id": 6,
+      "name": "Lakshmyashtottaram",
+      "category": "Lakshmi",
+      "url": "https://audio.jukehost.co.uk/Wus9pTJq4uMD2czlmMjolr7dMMDxhsSX",
+      "origin": "Traditional Ashtottaram. Public domain.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "lakshmi"
+    },
+    {
+      "id": 7,
+      "name": "Kandaranubooti",
+      "category": "Murugan",
+      "url": "https://audio.jukehost.co.uk/NXFDXsBsS7MJJa8cy3QfMg6l1X5xYhLM",
+      "origin": "Tamil composition by Arunagirinathar (~15th century CE). Public domain.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "murugan"
+    },
+    {
+      "id": 8,
+      "name": "Kandashastikavacham",
+      "category": "Murugan",
+      "url": "https://audio.jukehost.co.uk/gNA2eYlUQRJRdvLiM1W2BPMamkjUhAbH",
+      "origin": "Tamil composition by Devaraya Swamigal (~19th century CE). Public domain.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "murugan"
+    },
+    {
+      "id": 9,
+      "name": "Narayaneeyam 001",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/MDSLBDACvPN34Zx0kAdweIKAqNkukxWW",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 1.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 10,
+      "name": "Narayaneeyam 002",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/iER5fmxYJW24OdGWYjF3gFMzk0iP3JuU",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 2.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 11,
+      "name": "Narayaneeyam 003",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/FlNO41VqUtyf1cb61JJAkIJdyPMYie4m",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 3.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 12,
+      "name": "Narayaneeyam 004",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/SJ7Ql1Pielo5WchvU1vHPaynRm6OLCa8",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 4.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 13,
+      "name": "Narayaneeyam 005",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/hM6RrzF26lVYJ70lB3iDo4xLGMCgdNeM",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 5.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 14,
+      "name": "Narayaneeyam 006",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/6s8NmWeNDCzDpL5EevDmmpwiJzSTFOlc",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 6.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 15,
+      "name": "Narayaneeyam 007",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/o1HTpBvxPvXYj7eDrEuAATvkDNNauIHb",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 7.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 16,
+      "name": "Narayaneeyam 008",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/0au8yHH1xu8R6a2YxfooWXvBdgXjmchM",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 8.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 17,
+      "name": "Narayaneeyam 008/13",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/019ed395-0739-7374-a09e-3ed3a8e69bf8",
+      "origin": "Dasakam 8, verse 13 (Cosmic balance → practice moderation in food, sleep, and stress.)",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 18,
+      "name": "Narayaneeyam 009",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/nLsTiXhD58wUH6Td4D6RW9wka8M5kmmg",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 9.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 19,
+      "name": "Narayaneeyam 010",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/daQ4OpbixsvB44OJoGbXmYBCCz0VD1cD",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 10.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 20,
+      "name": "Narayaneeyam 011",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/s8N8JIWqs3KZanttRCnOV4T20tPelD4u",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 11.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 21,
+      "name": "Narayaneeyam 012",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/OxpxJiH0mzdV3iIrl7TCxsbcNMXHA1yr",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 12.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 22,
+      "name": "Narayaneeyam 013",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/8WUMvvzLHySyUbTOH4b8O75Ls3E3PEpM",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 13.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 23,
+      "name": "Narayaneeyam 014",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/HXrh4R3Jj5FZrwp4k29ljYz8skchXSu1",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 14.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 24,
+      "name": "Narayaneeyam 015",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/anYK5lLu2parKuFo89aAW5W49eeOFThj",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 15.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 25,
+      "name": "Narayaneeyam 016",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/0NT77cVDgpkPTbFj7njk7ntT6Emm0kCQ",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 16.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 26,
+      "name": "Narayaneeyam 017",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/dcJ3ganKoVIWU4vxDpOQR4jQOJgEriaV",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 17.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 27,
+      "name": "Narayaneeyam 018",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/IfaTMmocVtDXSoUJgkqCR2Mkdjwe88pv",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 18.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 28,
+      "name": "Narayaneeyam 019",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/R3s6vtaGidgmkEFYZ5kpCBfvWsxADh63",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 19.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 29,
+      "name": "Narayaneeyam 020",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/OPhDxADsIwxuqdpfON2ksbDqrkuXjYET",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 20.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 30,
+      "name": "Narayaneeyam 021",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/2ONrVA25yDYGT9Tbc5rI2qmlxjBg204T",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 21.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 31,
+      "name": "Narayaneeyam 022",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/vPBGrPbLWlIJrkOrVi8SrYnSJv8kYBfz",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 22.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 32,
+      "name": "Narayaneeyam 023",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/qKQuRwaHSs2FvX5gLLycJY2MUhKsRZDi",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 23.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 33,
+      "name": "Narayaneeyam 024",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/Vx4f4KgGDGwyJyrsZT3yEPXRAY7TrWQm",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 24.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 34,
+      "name": "Narayaneeyam 025",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/3vjyYjPcOHGQTIT9wvnmDTE1suSCajRR",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 25.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 35,
+      "name": "Narayaneeyam 026",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/3aMJ77XuKqwFbnv5XXkPRmDoGC7NQjDP",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 26.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 36,
+      "name": "Narayaneeyam 027",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/ZkdX8BALRfyAjDqzrOWQVTZq9FjIZP5W",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 27.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 37,
+      "name": "Narayaneeyam 028",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/KD2DgwH3Yf45DFjwidk9MOgj2BlGpwN1",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 28.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 38,
+      "name": "Narayaneeyam 029",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/KWSssoAI2zW4EHdyEnW73Go0DdLV15lU",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 29.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 39,
+      "name": "Narayaneeyam 030",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/rgThLQwkIUEw6N3DmosX3CJL1wXQP1VV",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 30.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 40,
+      "name": "Narayaneeyam 031",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/j97urX5Yjib3xD7HwvCmy2wjubGmqRKs",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 31.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 41,
+      "name": "Narayaneeyam 032",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/1KQ1LacX6aU1EeCKBM6XGU809nsfEEx6",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 32.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 42,
+      "name": "Narayaneeyam 033",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/KeFvAXWDLMqxapafXTDhpal6xABwDbty",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 33.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 43,
+      "name": "Narayaneeyam 034",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/gMKEDbF5Q2M8dTSaV9v7bSQd7s1MxxKG",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 34.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 44,
+      "name": "Narayaneeyam 035",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/enu6l4wBEy0rSexGs58R6WFCABqt5dj4",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 35.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 45,
+      "name": "Narayaneeyam 036",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/lJyhKJOHX9tAPQmAU4xcR0Mr7zssMYXb",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 36.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 46,
+      "name": "Narayaneeyam 037",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/6yV0IZW8EVbc69TmXHJrvC6uub03cYoe",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 37.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 47,
+      "name": "Narayaneeyam 038",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/zldILETOS5VumGUPRPBeRoh2J4yMTLJ8",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 38.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 48,
+      "name": "Narayaneeyam 039",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/RXpLoHJTXGR5B1ZzBIzA7DYgR0Rw7ct5",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 39.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 49,
+      "name": "Narayaneeyam 040",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/SFomK1jeUdvWyW3B1joi8di3Edflxbrq",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 40.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 50,
+      "name": "Narayaneeyam 041",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/cwK39DdsGxs8J5ahaObt3KdOUoKQikSQ",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 41.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 51,
+      "name": "Narayaneeyam 042",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/cwK39DdsGxs8J5ahaObt3KdOUoKQikSQ",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 42.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 52,
+      "name": "Narayaneeyam 043",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/HidIdlWHghRsjnsxkszmAdn52v6j5Ldb",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 43.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 53,
+      "name": "Narayaneeyam 044",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/O7yQD83yt9JeDl7lsaTMc4Sr3D3stloB",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 44.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 54,
+      "name": "Narayaneeyam 045",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/lH8k8EMbTaXKttfr8Tcjl1XzuD4j00FG",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 45.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 55,
+      "name": "Narayaneeyam 046",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/fMwlzFAmeoAwknt86FS3slI3ZZQ08OAp",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 46.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 56,
+      "name": "Narayaneeyam 047",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/tkhQTp6KDl8EDAdBNnJNLe6DzbgQUTIP",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 47.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 57,
+      "name": "Narayaneeyam 048",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/KRU8oWnay7RAbkyWPmvfzqWIOq0f1K8S",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 48.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 58,
+      "name": "Narayaneeyam 049",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/yYVEQPXT7xXSbCTHUX7rEKvPGks9ndLF",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 49.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 59,
+      "name": "Narayaneeyam 050",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/KUbwjbfKCdOjcBmXdA95nzVg56UMRmB1",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 50.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 60,
+      "name": "Narayaneeyam 051",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/YLrcFA5Rief9CQB9M3L07JpZA4sl1uQN",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 51.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 61,
+      "name": "Narayaneeyam 052",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/WmBVaysSvwpDIsGh7X74M04OmiLQDU5c",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 52.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 62,
+      "name": "Narayaneeyam 053",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/ovGcM8MgDDwnKKXliE3GDY7LqJsxXSl1",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 53.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 63,
+      "name": "Narayaneeyam 054",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/u9E10bCGrBvc23rtALFZJHhZ9DXLgORY",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 54.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 64,
+      "name": "Narayaneeyam 055",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/hEIPJ4eWXuyFk8gth9LkEbteUJZQmoAh",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 55.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 65,
+      "name": "Narayaneeyam 056",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/x133A0bj1IjGjM78GLj8lcaSFMsYOc6h",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 56.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 66,
+      "name": "Narayaneeyam 057",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/AJjuFlFGF9DitJlyHHJnNSVhKuRnwLBd",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 57.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 67,
+      "name": "Narayaneeyam 058",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/69uUJ2SaLSP9OEWSq5sLVkPWeh3PpmSM",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 58.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 68,
+      "name": "Narayaneeyam 059",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/C9LSV2wym7RzkburXRd9JaRePVdjdlGh",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 59.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 69,
+      "name": "Narayaneeyam 060",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/XNMpc9QN5Cepc8yGG4M1FPYLsWOF9NDn",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 60.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 70,
+      "name": "Narayaneeyam 061",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/QhBUibs364Z3UIYIitcMq6JlnCLx9GtA",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 61.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 71,
+      "name": "Narayaneeyam 062",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/d1kUKI5vPjeYTh3OuapEjSwSkSiAey7S",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 62.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 72,
+      "name": "Narayaneeyam 063",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/Dy5xnVT4N80xiQUgLeFe9V0wHccU2JL5",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 63.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 73,
+      "name": "Narayaneeyam 064",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/4kHgrqfbria67eC0WXHxCxfMxBJZM1zf",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 64.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 74,
+      "name": "Narayaneeyam 065",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/AmjpLTXZloFpQ2A7Hr6SDITo3kiXI4bF",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 65.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 75,
+      "name": "Narayaneeyam 066",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/er7RcbFd63Be76W9yZCD0yDUUdngG0Mo",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 66.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 76,
+      "name": "Narayaneeyam 067",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/eDQhXGL1s0KhzY957EGfSKDtRwolXBlZ",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 67.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 77,
+      "name": "Narayaneeyam 068",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/3fqPdEisi2gYS8j1pkIHjuuqtenBdxc0",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 68.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 78,
+      "name": "Narayaneeyam 069",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/xA0vnWU9dWM2QxGCmLMJjKYlGGuPgrCE",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 69.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 79,
+      "name": "Narayaneeyam 070",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/zGRZnQGtpVZHvGvyC7Sf1k6F3Tof1Nfx",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 70.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 80,
+      "name": "Narayaneeyam 071",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/7BM7z7wJ3uprzQtOsc4eAQPBg98aHUm0",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 71.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 81,
+      "name": "Narayaneeyam 072",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/uSdBkzCjgHoW7QjLdgDZF52MYDOeLQv2",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 72.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 82,
+      "name": "Narayaneeyam 073",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/z1w4nPT6oVnY0KoCtomX09u0UUnjKlx2",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 73.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 83,
+      "name": "Narayaneeyam 074",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/SeDjw8o1RZcl9c8A98VRt0TgnZ8Vc8Mb",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 74.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 84,
+      "name": "Narayaneeyam 075",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/wMReYzHl9kykd8BhkRzlpj83g7u38rcB",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 75.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 85,
+      "name": "Narayaneeyam 076",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/zXtMBx5sTYWH8N978LUubS45OLscvrAP",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 76.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 86,
+      "name": "Narayaneeyam 077",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/OFU2UhMY95PHzk7J87wy8y3BqfGmtFSX",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 77.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 87,
+      "name": "Narayaneeyam 078",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/FRxe9CYf2xcjiLGO33npfIHw4ECsZdQP",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 78.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 88,
+      "name": "Narayaneeyam 079",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/6OxtG8ee7aBmbBTYEUlgUPO3anyJnAJm",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 79.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 89,
+      "name": "Narayaneeyam 080",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/WqDhX31SBbYI3i2AvHJuObVw8j8Qn9if",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 80.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 90,
+      "name": "Narayaneeyam 081",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/VmqHcmP6MEZu721R3znTln279TzjTNyN",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 81.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 91,
+      "name": "Narayaneeyam 082",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/YlFeYchjwrUmiF2DTcNtapnoUWYN74uu",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 82.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 92,
+      "name": "Narayaneeyam 083",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/ZDUSu9H1oGNaLVIgPmOI605bWzqQwZ6D",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 83.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 93,
+      "name": "Narayaneeyam 084",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/eq25nWFUZYho1eI4aOKcl9TEFH8eXqE7",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 84.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 94,
+      "name": "Narayaneeyam 085",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/u2DhCZTsocp6ESKTdGexMwG1JYqoT2BC",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 85.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 95,
+      "name": "Narayaneeyam 086",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/BiaiMUHuMZIAj2ExEtV0NT8C5ZQt6tag",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 86.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 96,
+      "name": "Narayaneeyam 087",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/7uqfKwG58DFb1xo7n4QercdbvtMrXOme",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 87.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 97,
+      "name": "Narayaneeyam 088",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/2rVgVb0oC9sTr1NvFhrC3JuRIR08EOzO",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 88.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 98,
+      "name": "Narayaneeyam 089",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/F9WXx3szGgMY4EsmDfYte8zk5t1VLZ5t",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 89.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 99,
+      "name": "Narayaneeyam 090",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/0p2oQNYFr5eu5xrmEm9VPZVBjnrYF1HY",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 90.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 100,
+      "name": "Narayaneeyam 091",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/k3U7r54qN3QwUtrqbqAyFzw6QT5iFI0w",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 91.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 101,
+      "name": "Narayaneeyam 092",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/OyJBAGQIREsS6PcWnbXurEgL9qBSzOK2",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 92.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 102,
+      "name": "Narayaneeyam 093",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/re25WSAVb2p7wQbV57OfjS35GX0TuniC",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 93.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 103,
+      "name": "Narayaneeyam 094",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/WSv7UUsaQKBrW1rtO8Q6BC0lSlIiL06S",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 94.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 104,
+      "name": "Narayaneeyam 095",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/RUyxhdWVwIklwO66GRx59E9o16x1YuAc",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 95.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 105,
+      "name": "Narayaneeyam 096",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/1YaZ0GrEGkJ43SYnSb72YpdXd1iQw1g4",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 96.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 106,
+      "name": "Narayaneeyam 097",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/kby7beJfK5cUJM56dTZ71DeIaminknMw",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 97.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 107,
+      "name": "Narayaneeyam 098",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/NINwbuJUV5l4zEHIPtdcvcTaa3pBLSwe",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 98.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 108,
+      "name": "Narayaneeyam 099",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/Y5pHpou5MWYWCn4Md7MWWzcgnCl3mno9",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 99.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 109,
+      "name": "Narayaneeyam 100",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/ZBULtRfL8pIdp6dZG8R3RPa1v7aO3RF8",
+      "origin": "Composed by Melpathur Narayana Bhattathiri (~16th century CE). Dasakam 100.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 110,
+      "name": "Dasharatha Stotram",
+      "category": "Shani",
+      "url": "https://audio.jukehost.co.uk/EJoH2TmJUUngkh6e9oeVYSNB4HT37do0",
+      "origin": "Navagraha stotra from Puranic tradition. Public domain.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "shani"
+    },
+    {
+      "id": 111,
+      "name": "Neelanchana",
+      "category": "Shani",
+      "url": "https://audio.jukehost.co.uk/5Z3J5BOH3W6Q63nxsvJOtt3OymiL3Fr5",
+      "origin": "Navagraha stotra from Puranic tradition. Public domain.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "shani"
+    },
+    {
+      "id": 112,
+      "name": "Aadityahrudayam",
+      "category": "Surya",
+      "url": "https://audio.jukehost.co.uk/VoH5DnORFgZRex4sKs2AbceOeqKlH0qp",
+      "origin": "From Valmiki Ramayana (Yuddha Kanda). Public domain.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "surya"
+    },
+    {
+      "id": 113,
+      "name": "Aadityahrudayam Core",
+      "category": "Surya",
+      "url": "https://audio.jukehost.co.uk/D0P7UVJCHn3GuIRr2n5Tei7krOsdTsr6",
+      "origin": "From Valmiki Ramayana (Yuddha Kanda). Public domain.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "surya"
+    },
+    {
+      "id": 114,
+      "name": "Aadityahrudayam Dhyanam",
+      "category": "Surya",
+      "url": "https://audio.jukehost.co.uk/Lf3UbWApGIiuyOgaynK4ZYdvrPbXBIaK",
+      "origin": "From Valmiki Ramayana (Yuddha Kanda). Public domain.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "surya"
+    },
+    {
+      "id": 115,
+      "name": "Aadityahrudayam Phala",
+      "category": "Surya",
+      "url": "https://audio.jukehost.co.uk/z4NeuVuVAK1YVCNohXHvUgHEOby1DCvY",
+      "origin": "From Valmiki Ramayana (Yuddha Kanda). Public domain.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "surya"
+    },
+    {
+      "id": 116,
+      "name": "Annapoorna Stotram",
+      "category": "Parvathy",
+      "url": "https://audio.jukehost.co.uk/ihY1QveC1yu1nysvAirmx8nL6UTOabEs",
+      "origin": "Annapoorna Stotram by Adi Shankaracharya. Public domain.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "parvathy"
+    },
+    {
+      "id": 117,
+      "name": "Mylai Karpagam",
+      "category": "Parvathy",
+      "url": "https://audio.jukehost.co.uk/M1771b42JXDRCQMxargcNUnxxlOEmPX0",
+      "origin": "Tamil devotional composition. Public domain.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "parvathy"
+    },
+    {
+      "id": 118,
+      "name": "Varuna",
+      "category": "Varuna",
+      "url": "https://audio.jukehost.co.uk/jSD80g799XCDH94QuxrigxAKCNkCT5Fm",
+      "origin": "Vedic hymn to Varuna from Rigveda. Public domain.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "varuna"
+    },
+    {
+      "id": 119,
+      "name": "Ananda Amrutavarshini",
+      "category": "Varuna",
+      "url": "https://audio.jukehost.co.uk/019e4ec6-0e97-738f-87db-c70cd37bba8d",
+      "origin": "Muthuswami Dikshitar",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "varuna"
+    },
+    {
+      "id": 120,
+      "name": "Sivapuranam",
+      "category": "Shiva",
+      "url": "https://audio.jukehost.co.uk/Okr9pKcHxzrbo7pSt2YDZES2mHTfNppQ",
+      "origin": "Sivapuranam by Manikkavasagar (~9th century CE). Public domain.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "shiva"
+    },
+    {
+      "id": 121,
+      "name": "Rudram Chamakam",
+      "category": "Shiva",
+      "url": "https://audio.jukehost.co.uk/brUfX4SVzEqKpf1dhUonPaT6wS8lmRnc",
+      "origin": "From Krishna Yajurveda. Public domain.",
+      "rights": "Verify Recording",
+      "recordingSource": "Likely SVBC (Sri Venkateswara Bhakti Channel) — verify before distribution",
+      "categoryKey": "shiva"
+    },
+    {
+      "id": 122,
+      "name": "Triambakam",
+      "category": "Shiva",
+      "url": "https://audio.jukehost.co.uk/lUhTnDctQMycPSlaNlcnjPSL3pEpdYwM",
+      "origin": "Mahamrityunjaya Mantra from Rigveda. Public domain.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "shiva"
+    },
+    {
+      "id": 123,
+      "name": "Kaamaasikaashtakam",
+      "category": "Narasimha",
+      "url": "https://audio.jukehost.co.uk/ObXgOL2pLsvl96Skykkwkz1Ft8AXNiAY",
+      "origin": "Traditional Vaishnava stotra. Public domain.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "narasimha"
+    },
+    {
+      "id": 124,
+      "name": "Karavalambam",
+      "category": "Narasimha",
+      "url": "https://audio.jukehost.co.uk/S5z9P9hrknUQZeQW6OhwlwyVNYQWaj6C",
+      "origin": "Traditional Vaishnava stotra. Public domain.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "narasimha"
+    },
+    {
+      "id": 125,
+      "name": "Sahasranamam",
+      "category": "Narasimha",
+      "url": "https://audio.jukehost.co.uk/OwMfV5p0UOZlfvueBKX3am2lBg1Qi76r",
+      "origin": "Traditional Vaishnava stotra. Public domain.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "narasimha"
+    },
+    {
+      "id": 126,
+      "name": "Sri Lakshmi Narasimha Infection Control",
+      "category": "Narasimha",
+      "url": "https://audio.jukehost.co.uk/s1EfOF2G61WpwQ11VyNaHjfvxAfWKWep",
+      "origin": "Traditional Vaishnava stotra. Public domain.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "narasimha"
+    },
+    {
+      "id": 127,
+      "name": "Ugramveeram",
+      "category": "Narasimha",
+      "url": "https://audio.jukehost.co.uk/KaAInd7LyYWXntpxFP4KTwK98AKbeRt9",
+      "origin": "Traditional Vaishnava stotra. Public domain.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "narasimha"
+    },
+    {
+      "id": 128,
+      "name": "Sri Vishnu Core",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/B56NT7unL1cAY6tgM01CepRsc8Smz3Ba",
+      "origin": "Traditional Vaishnava stotra. Public domain.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 129,
+      "name": "Sri Vishnu Dhyanam",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/qknoxhSEb1qnLBekIjdcjBQpuPoOwzWS",
+      "origin": "Traditional Vaishnava stotra. Public domain.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 130,
+      "name": "Sri Vishnu Phalasruthi",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/s7XgVVkQzsNBI54U4M2OrpPzGvAuRrWn",
+      "origin": "Traditional Vaishnava stotra. Public domain.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 131,
+      "name": "Sri Vishnu Ashwini",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/nFUnQdt8cREFAa3335dMciNNIo9ftKPe",
+      "origin": "Traditional Vaishnava stotra. Public domain.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 132,
+      "name": "Sri Vishnu Swathi",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/MMU8WA7wBfmFiTAJde0dKkr0YKsD3W64",
+      "origin": "Traditional Vaishnava stotra. Public domain.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 133,
+      "name": "Sri Vishnu Uthirattadhi",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/SHkUHmgduOMtufWumcrl8CASjVq9X76D",
+      "origin": "Traditional Vaishnava stotra. Public domain.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 134,
+      "name": "Aim",
+      "category": "Beej",
+      "url": "https://audio.jukehost.co.uk/NaN2k0b6jy1aRebfPbcIO1RUiOomjw2a",
+      "origin": "Primordial seed (Beej) mantra. Public domain.",
+      "rights": "SSRF — Verify Terms",
+      "recordingSource": "SSRF (Spiritual Science Research Foundation)",
+      "categoryKey": "beej"
+    },
+    {
+      "id": 135,
+      "name": "Durga Devi Yainamaha Om Namah Shivaya",
+      "category": "Parvathy",
+      "url": "https://audio.jukehost.co.uk/INQJOHxNfEHxzT1nv0QFFfZqTRjYjAbC",
+      "origin": "Traditional Mantra. Public domain.",
+      "rights": "SSRF — Verify Terms",
+      "recordingSource": "SSRF (Spiritual Science Research Foundation)",
+      "categoryKey": "parvathy"
+    },
+    {
+      "id": 136,
+      "name": "Dvayam",
+      "category": "Beej",
+      "url": "https://audio.jukehost.co.uk/8lt62WIIchRGqfxV4Rjp1dAqaOFuw4qL",
+      "origin": "Primordial seed (Beej) mantra. Public domain.",
+      "rights": "SSRF — Verify Terms",
+      "recordingSource": "SSRF (Spiritual Science Research Foundation)",
+      "categoryKey": "beej"
+    },
+    {
+      "id": 137,
+      "name": "Gam",
+      "category": "Beej",
+      "url": "https://audio.jukehost.co.uk/w5GDpf6cQkBuyH8zstKus27c7cjnmYn6",
+      "origin": "Primordial seed (Beej) mantra. Public domain.",
+      "rights": "SSRF — Verify Terms",
+      "recordingSource": "SSRF (Spiritual Science Research Foundation)",
+      "categoryKey": "beej"
+    },
+    {
+      "id": 138,
+      "name": "Ganeshaya Namaha",
+      "category": "Ganapathi",
+      "url": "https://audio.jukehost.co.uk/mTaD5IXhsRUe7UcgvQc5ZeV979oMTGmQ",
+      "origin": "Traditional Mantra. Public domain.",
+      "rights": "SSRF — Verify Terms",
+      "recordingSource": "SSRF (Spiritual Science Research Foundation)",
+      "categoryKey": "ganapathi"
+    },
+    {
+      "id": 139,
+      "name": "Ham",
+      "category": "Beej",
+      "url": "https://audio.jukehost.co.uk/Ar2EBHSgkKweq4WrZuejr147uZzveqtw",
+      "origin": "Primordial seed (Beej) mantra. Public domain.",
+      "rights": "SSRF — Verify Terms",
+      "recordingSource": "SSRF (Spiritual Science Research Foundation)",
+      "categoryKey": "beej"
+    },
+    {
+      "id": 140,
+      "name": "Hanumate",
+      "category": "Hanuman",
+      "url": "https://audio.jukehost.co.uk/AemPcKj66yGT4qGtfxq58ILhkt01JSo5",
+      "origin": "Traditional Mantra. Public domain.",
+      "rights": "SSRF — Verify Terms",
+      "recordingSource": "SSRF (Spiritual Science Research Foundation)",
+      "categoryKey": "hanuman"
+    },
+    {
+      "id": 141,
+      "name": "Hraam",
+      "category": "Beej",
+      "url": "https://audio.jukehost.co.uk/HDqDzQxSIC16PfofvKS6y8t6ciUv6apX",
+      "origin": "Primordial seed (Beej) mantra. Public domain.",
+      "rights": "SSRF — Verify Terms",
+      "recordingSource": "SSRF (Spiritual Science Research Foundation)",
+      "categoryKey": "beej"
+    },
+    {
+      "id": 142,
+      "name": "Hrim",
+      "category": "Beej",
+      "url": "https://audio.jukehost.co.uk/2tmQwJRPyhfmFW3pjBIuvOo9Etkrk3Xj",
+      "origin": "Primordial seed (Beej) mantra. Public domain.",
+      "rights": "SSRF — Verify Terms",
+      "recordingSource": "SSRF (Spiritual Science Research Foundation)",
+      "categoryKey": "beej"
+    },
+    {
+      "id": 143,
+      "name": "Hroum",
+      "category": "Beej",
+      "url": "https://audio.jukehost.co.uk/E2RQA4PXxOkHmRTsTA2Hcv42SUlit0zT",
+      "origin": "Primordial seed (Beej) mantra. Public domain.",
+      "rights": "SSRF — Verify Terms",
+      "recordingSource": "SSRF (Spiritual Science Research Foundation)",
+      "categoryKey": "beej"
+    },
+    {
+      "id": 144,
+      "name": "Hrum",
+      "category": "Beej",
+      "url": "https://audio.jukehost.co.uk/E2RQA4PXxOkHmRTsTA2Hcv42SUlit0zT",
+      "origin": "Primordial seed (Beej) mantra. Public domain.",
+      "rights": "SSRF — Verify Terms",
+      "recordingSource": "SSRF (Spiritual Science Research Foundation)",
+      "categoryKey": "beej"
+    },
+    {
+      "id": 145,
+      "name": "Klim",
+      "category": "Beej",
+      "url": "https://audio.jukehost.co.uk/7aAJLBvbFCrJ88cxtDjohH1WBcuoKnYw",
+      "origin": "Primordial seed (Beej) mantra. Public domain.",
+      "rights": "SSRF — Verify Terms",
+      "recordingSource": "SSRF (Spiritual Science Research Foundation)",
+      "categoryKey": "beej"
+    },
+    {
+      "id": 146,
+      "name": "Om",
+      "category": "Beej",
+      "url": "https://audio.jukehost.co.uk/QbvNthDY07w2XDjVXaGT7JB6sJwUeDm4",
+      "origin": "Primordial seed (Beej) mantra. Public domain.",
+      "rights": "SSRF — Verify Terms",
+      "recordingSource": "SSRF (Spiritual Science Research Foundation)",
+      "categoryKey": "beej"
+    },
+    {
+      "id": 147,
+      "name": "Om Namah Shivaya",
+      "category": "Shiva",
+      "url": "https://audio.jukehost.co.uk/5i8Z7LSdvdUa47pqspzIpdv8I1V3WELT",
+      "origin": "Panchakshara Mantra from Yajurveda. Public domain.",
+      "rights": "SSRF — Verify Terms",
+      "recordingSource": "SSRF (Spiritual Science Research Foundation)",
+      "categoryKey": "shiva"
+    },
+    {
+      "id": 148,
+      "name": "Om Namo Bhagavate Vasudevaya",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/SJGg3LmUVCqvfr87huTerjBJaeo6DOMk",
+      "origin": "Dwadasakshara Mantra from Srimad Bhagavatam. Public domain.",
+      "rights": "SSRF — Verify Terms",
+      "recordingSource": "SSRF (Spiritual Science Research Foundation)",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 149,
+      "name": "Om Namo Venkatesaya",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/SJGg3LmUVCqvfr87huTerjBJaeo6DOMk",
+      "origin": "Traditional Ashtakshara Mantra. Public domain.",
+      "rights": "SSRF — Verify Terms",
+      "recordingSource": "SSRF (Spiritual Science Research Foundation)",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 150,
+      "name": "Om Sham",
+      "category": "Shani",
+      "url": "https://audio.jukehost.co.uk/89Af138ITxv1fdtMS3ImdJydsZXyviBt",
+      "origin": "Shani Beej Mantra. Public domain.",
+      "rights": "SSRF — Verify Terms",
+      "recordingSource": "SSRF (Spiritual Science Research Foundation)",
+      "categoryKey": "shani"
+    },
+    {
+      "id": 151,
+      "name": "Sham",
+      "category": "Beej",
+      "url": "https://audio.jukehost.co.uk/89Af138ITxv1fdtMS3ImdJydsZXyviBt",
+      "origin": "Primordial seed (Beej) mantra. Public domain.",
+      "rights": "SSRF — Verify Terms",
+      "recordingSource": "SSRF (Spiritual Science Research Foundation)",
+      "categoryKey": "beej"
+    },
+    {
+      "id": 152,
+      "name": "Shree Ram",
+      "category": "Rama",
+      "url": "https://audio.jukehost.co.uk/AdTOE14jFwZPGwkg3lrXnnLhlDWuONhF",
+      "origin": "Rama Nama. Public domain.",
+      "rights": "SSRF — Verify Terms",
+      "recordingSource": "SSRF (Spiritual Science Research Foundation)",
+      "categoryKey": "rama"
+    },
+    {
+      "id": 153,
+      "name": "Shuklam",
+      "category": "Ganapathi",
+      "url": "https://audio.jukehost.co.uk/KUtFY3qcEcfCZhcCPyqYtkzIlfCkHX3R",
+      "origin": "Traditional Vedic prayer (Shuklam Baradharam...). Public domain.",
+      "rights": "SSRF — Verify Terms",
+      "recordingSource": "SSRF (Spiritual Science Research Foundation)",
+      "categoryKey": "ganapathi"
+    },
+    {
+      "id": 154,
+      "name": "Sri Datta",
+      "category": "Dattatreya",
+      "url": "https://audio.jukehost.co.uk/edS8T6Gy96wG8YExQp9MlAeDx21jMmVi",
+      "origin": "Datta Nama. Public domain.",
+      "rights": "SSRF — Verify Terms",
+      "recordingSource": "SSRF (Spiritual Science Research Foundation)",
+      "categoryKey": "dattatreya"
+    },
+    {
+      "id": 155,
+      "name": "Sudarshana Ashtakam",
+      "category": "Vishnu",
+      "url": "https://audio.jukehost.co.uk/lkfjX4aehKGPAScfxXxo1KKD39om3zaq",
+      "origin": "Composed by Vedanta Desika (~13th century CE). Public domain.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "vishnu"
+    },
+    {
+      "id": 156,
+      "name": "Thiruppavai 01",
+      "category": "Andal",
+      "url": "https://audio.jukehost.co.uk/wzIwy1EampNCVgGHhKP9EFEQ93p7tEfA",
+      "origin": "Composed by Andal (~8th century CE). Pasuram 1.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "andal"
+    },
+    {
+      "id": 157,
+      "name": "Thiruppavai 02",
+      "category": "Andal",
+      "url": "https://audio.jukehost.co.uk/84VHlu1QrBEWj5DxzaVoQJtU81ip04RN",
+      "origin": "Composed by Andal (~8th century CE). Pasuram 2.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "andal"
+    },
+    {
+      "id": 158,
+      "name": "Thiruppavai 03",
+      "category": "Andal",
+      "url": "https://audio.jukehost.co.uk/V4UitW1TyQ9znVgLDTRQppFBZQgcparo",
+      "origin": "Composed by Andal (~8th century CE). Pasuram 3.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "andal"
+    },
+    {
+      "id": 159,
+      "name": "Thiruppavai 04",
+      "category": "Andal",
+      "url": "https://audio.jukehost.co.uk/eKpask1WWQITXpQ4BE6dCxhmWSwVFReG",
+      "origin": "Composed by Andal (~8th century CE). Pasuram 4.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "andal"
+    },
+    {
+      "id": 160,
+      "name": "Thiruppavai 05",
+      "category": "Andal",
+      "url": "https://audio.jukehost.co.uk/xZPiy619KBA4YwTRYBHe6mZpUovKvMZQ",
+      "origin": "Composed by Andal (~8th century CE). Pasuram 5.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "andal"
+    },
+    {
+      "id": 161,
+      "name": "Thiruppavai 06",
+      "category": "Andal",
+      "url": "https://audio.jukehost.co.uk/VjB8ApqTFqHJd8PsITXGxRoR5ZYJYncL",
+      "origin": "Composed by Andal (~8th century CE). Pasuram 6.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "andal"
+    },
+    {
+      "id": 162,
+      "name": "Thiruppavai 07",
+      "category": "Andal",
+      "url": "https://audio.jukehost.co.uk/IRv3AuXDH2DFjaWJj8erTIOdFt9xsct5",
+      "origin": "Composed by Andal (~8th century CE). Pasuram 7.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "andal"
+    },
+    {
+      "id": 163,
+      "name": "Thiruppavai 08",
+      "category": "Andal",
+      "url": "https://audio.jukehost.co.uk/RiWXYR0pDykpEyyq5leLpBL63vl2tZ9k",
+      "origin": "Composed by Andal (~8th century CE). Pasuram 8.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "andal"
+    },
+    {
+      "id": 164,
+      "name": "Thiruppavai 09",
+      "category": "Andal",
+      "url": "https://audio.jukehost.co.uk/CVON47y4uDf3uO9kiGlX7IPxXN1Glfdt",
+      "origin": "Composed by Andal (~8th century CE). Pasuram 9.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "andal"
+    },
+    {
+      "id": 165,
+      "name": "Thiruppavai 10",
+      "category": "Andal",
+      "url": "https://audio.jukehost.co.uk/QBkD3ZTHHSliuk7C7gkaaXjPbpPhybDF",
+      "origin": "Composed by Andal (~8th century CE). Pasuram 10.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "andal"
+    },
+    {
+      "id": 166,
+      "name": "Thiruppavai 11",
+      "category": "Andal",
+      "url": "https://audio.jukehost.co.uk/GcHmOlswfXaH3KQ6sJM8axGzDkHzBVX9",
+      "origin": "Composed by Andal (~8th century CE). Pasuram 11.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "andal"
+    },
+    {
+      "id": 167,
+      "name": "Thiruppavai 12",
+      "category": "Andal",
+      "url": "https://audio.jukehost.co.uk/K71b2dg8sDUVbQ4aH9tdyHOQAy5bqdS7",
+      "origin": "Composed by Andal (~8th century CE). Pasuram 12.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "andal"
+    },
+    {
+      "id": 168,
+      "name": "Thiruppavai 13",
+      "category": "Andal",
+      "url": "https://audio.jukehost.co.uk/H07wEECIylmClOiqOaRcU6NO8sSe20wb",
+      "origin": "Composed by Andal (~8th century CE). Pasuram 13.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "andal"
+    },
+    {
+      "id": 169,
+      "name": "Thiruppavai 14",
+      "category": "Andal",
+      "url": "https://audio.jukehost.co.uk/2DTlWTVCxZgsctmgbeQQJi58eKxpd3LV",
+      "origin": "Composed by Andal (~8th century CE). Pasuram 14.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "andal"
+    },
+    {
+      "id": 170,
+      "name": "Thiruppavai 15",
+      "category": "Andal",
+      "url": "https://audio.jukehost.co.uk/Or6gJzUpBsSf8Y4LMtRi0KSAXucyjgt1",
+      "origin": "Composed by Andal (~8th century CE). Pasuram 15.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "andal"
+    },
+    {
+      "id": 171,
+      "name": "Thiruppavai 16",
+      "category": "Andal",
+      "url": "https://audio.jukehost.co.uk/LBv2wCj8TNcPwcjhzjIxD3Cwn5Fquw9C",
+      "origin": "Composed by Andal (~8th century CE). Pasuram 16.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "andal"
+    },
+    {
+      "id": 172,
+      "name": "Thiruppavai 17",
+      "category": "Andal",
+      "url": "https://audio.jukehost.co.uk/8x6noxUnEWszUIZmuSV9S0zd0zHjQMlK",
+      "origin": "Composed by Andal (~8th century CE). Pasuram 17.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "andal"
+    },
+    {
+      "id": 173,
+      "name": "Thiruppavai 18",
+      "category": "Andal",
+      "url": "https://audio.jukehost.co.uk/2g8gNNX48VFnlCSpZbWyJDIOAFghY9bR",
+      "origin": "Composed by Andal (~8th century CE). Pasuram 18.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "andal"
+    },
+    {
+      "id": 174,
+      "name": "Thiruppavai 19",
+      "category": "Andal",
+      "url": "https://audio.jukehost.co.uk/9bBEh13Y0nThKudnc1V0ZbuP53tFt7hr",
+      "origin": "Composed by Andal (~8th century CE). Pasuram 19.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "andal"
+    },
+    {
+      "id": 175,
+      "name": "Thiruppavai 20",
+      "category": "Andal",
+      "url": "https://audio.jukehost.co.uk/GpVS7JS6nwRn9WylWPOWOlu8vsU0B7Z3",
+      "origin": "Composed by Andal (~8th century CE). Pasuram 20.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "andal"
+    },
+    {
+      "id": 176,
+      "name": "Thiruppavai 21",
+      "category": "Andal",
+      "url": "https://audio.jukehost.co.uk/Z0nMKYclqdJ0yg6ZwZVC1qL7Z7z83888",
+      "origin": "Composed by Andal (~8th century CE). Pasuram 21.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "andal"
+    },
+    {
+      "id": 177,
+      "name": "Thiruppavai 22",
+      "category": "Andal",
+      "url": "https://audio.jukehost.co.uk/V9BlwLr3fnx6JjO8bhfFSaJ23AeuQxAP",
+      "origin": "Composed by Andal (~8th century CE). Pasuram 22.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "andal"
+    },
+    {
+      "id": 178,
+      "name": "Thiruppavai 23",
+      "category": "Andal",
+      "url": "https://audio.jukehost.co.uk/OurtrI7B5VelbJSnvhgHeWuKc4tEEWJI",
+      "origin": "Composed by Andal (~8th century CE). Pasuram 23.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "andal"
+    },
+    {
+      "id": 179,
+      "name": "Thiruppavai 24",
+      "category": "Andal",
+      "url": "https://audio.jukehost.co.uk/Kj6zt6ouQpEznv2aLeNBehUKitcVUuYf",
+      "origin": "Composed by Andal (~8th century CE). Pasuram 24.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "andal"
+    },
+    {
+      "id": 180,
+      "name": "Thiruppavai 25",
+      "category": "Andal",
+      "url": "https://audio.jukehost.co.uk/JVoo0xFyKLv5PcifrPStl9gba0qTUbMv",
+      "origin": "Composed by Andal (~8th century CE). Pasuram 25.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "andal"
+    },
+    {
+      "id": 181,
+      "name": "Thiruppavai 26",
+      "category": "Andal",
+      "url": "https://audio.jukehost.co.uk/OagLakYtBJX7evW5P495vtotApkgbwCN",
+      "origin": "Composed by Andal (~8th century CE). Pasuram 26.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "andal"
+    },
+    {
+      "id": 182,
+      "name": "Thiruppavai 27",
+      "category": "Andal",
+      "url": "https://audio.jukehost.co.uk/Ru75frYmP5vSHWxnCxGPMq3VbX2S0aVm",
+      "origin": "Composed by Andal (~8th century CE). Pasuram 27.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "andal"
+    },
+    {
+      "id": 183,
+      "name": "Thiruppavai 28",
+      "category": "Andal",
+      "url": "https://audio.jukehost.co.uk/AbmIRK0fCwZIi3jqmS6bAkeC3U5VKuG9",
+      "origin": "Composed by Andal (~8th century CE). Pasuram 28.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "andal"
+    },
+    {
+      "id": 184,
+      "name": "Thiruppavai 29",
+      "category": "Andal",
+      "url": "https://audio.jukehost.co.uk/4Ey5BChoxrficzR42AvGQ56Dj3VDwdVK",
+      "origin": "Composed by Andal (~8th century CE). Pasuram 29.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "andal"
+    },
+    {
+      "id": 185,
+      "name": "Thiruppavai 30",
+      "category": "Andal",
+      "url": "https://audio.jukehost.co.uk/c0Qab48TItcRkM3lmHwuaLIIQwhtqpZ1",
+      "origin": "Composed by Andal (~8th century CE). Pasuram 30.",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "andal"
+    },
+    {
+      "id": 186,
+      "name": "Kadgamala Stotram",
+      "category": "Kadgamala",
+      "url": "https://audio.jukehost.co.uk/019eb435-a0f8-71a7-bdca-f70b208a4bad",
+      "origin": "Kadgamala Stotram",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "kadgamala"
+    },
+    {
+      "id": 187,
+      "name": "Kamasikashtakam",
+      "category": "Kamasikashtakam",
+      "url": "https://audio.jukehost.co.uk/5ae26475-40b0-11f1-a012-fa163edb0845",
+      "origin": "Kamasikashtakam",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "kamasikashtakam"
+    },
+    {
+      "id": 188,
+      "name": "Garuda Dandakam",
+      "category": "Garuda Dandakam",
+      "url": "https://audio.jukehost.co.uk/01a00eff-f9a5-71ff-bedd-753a2b2a2914",
+      "origin": "Garuda Dandakam",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "garuda-dandakam"
+    },
+    {
+      "id": 189,
+      "name": "Om Saravana Bhava Om",
+      "category": "Om Saravana Bhava",
+      "url": "https://audio.jukehost.co.uk/01a210db-4b23-726d-bb97-8e4c67418708",
+      "origin": "Lord Muruga Chanting",
+      "rights": "Verify Recording",
+      "recordingSource": "Recording artist/publisher unknown — verify before distribution",
+      "categoryKey": "om-saravana-bhava"
+    }
+  ]
+}
