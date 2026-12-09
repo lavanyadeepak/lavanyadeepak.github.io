@@ -72,6 +72,23 @@ function asset(string $path): string
     return u('assets/' . ltrim($path, '/'));
 }
 
+/** Build a site-local viewer URL for an asset PDF, preserving an optional page fragment. */
+function pdf_viewer_url(string $file, string $return = ''): string
+{
+    [$path, $fragment] = array_pad(explode('#', $file, 2), 2, '');
+    $query = [
+        'page' => 'pdf',
+        'file' => ltrim($path, '/'),
+    ];
+    if ($fragment !== '') {
+        $query['fragment'] = $fragment;
+    }
+    if ($return !== '') {
+        $query['return'] = trim($return, '/');
+    }
+    return u('?' . http_build_query($query, '', '&', PHP_QUERY_RFC3986));
+}
+
 /** "2021-03-01" -> "Mar 2021"; empty -> "Present". */
 function month_year(?string $date): string
 {

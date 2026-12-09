@@ -11,6 +11,7 @@ $routes = [
     'writing' => 'writing',
     'lavanya' => 'lavanya',
     'contact' => 'contact',
+    'pdf'     => 'pdf',
 ];
 
 $key = isset($_GET['page']) ? (string) $_GET['page'] : 'home';

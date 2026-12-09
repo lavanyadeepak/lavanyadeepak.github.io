@@ -15,7 +15,8 @@ foreach ($d['regions'] as $r) {
   <p class="eyebrow">Siva temples</p>
   <h1><?= e($region['name']) ?></h1>
   <?php if (!empty($region['pdf'])): ?>
-    <p class="lead"><a href="<?= e(asset($region['pdf'])) ?>">Original PDF list</a> (<?= e(size_label($region['pdf'])) ?>)</p>
+    <?php $regionReturn = 'temples/siva/' . ($region['key'] === 'all' ? 'all' : $region['key']); ?>
+    <p class="lead"><a href="<?= e(pdf_viewer_url($region['pdf'], $regionReturn)) ?>">Original PDF list</a> (<?= e(size_label($region['pdf'])) ?>)</p>
   <?php endif; ?>
   <?= t_tabs('siva') ?>
 </div>

@@ -43,7 +43,7 @@ $writing = data('writing');
       <div class="section-head"><p class="eyebrow">Technical tips</p><h2>Short PDFs</h2></div>
       <ul class="plain-list">
         <?php foreach ($writing['tips'] ?? [] as $t): ?>
-          <li><a href="<?= e(asset($t['file'])) ?>"><?= e($t['title']) ?></a> <span class="muted">(PDF)</span></li>
+          <li><a href="<?= e(pdf_viewer_url($t['file'], 'writing')) ?>"><?= e($t['title']) ?></a> <span class="muted">(PDF)</span></li>
         <?php endforeach; ?>
       </ul>
     </div>

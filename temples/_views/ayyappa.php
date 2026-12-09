@@ -20,11 +20,11 @@ $book = $d['prayerBook'];
   <div class="two-col">
     <ol class="toc">
       <?php foreach ($book['contents'] as $item): ?>
-        <li><a href="<?= e(asset($book['file'])) ?>#page=<?= e($item['page']) ?>"><?= e($item['title']) ?></a> <span class="muted">p. <?= e($item['page']) ?></span></li>
+        <li><a href="<?= e(pdf_viewer_url($book['file'] . '#page=' . $item['page'], 'temples/ayyappa')) ?>"><?= e($item['title']) ?></a> <span class="muted">p. <?= e($item['page']) ?></span></li>
       <?php endforeach; ?>
     </ol>
     <div>
-      <a class="btn btn-primary" href="<?= e(asset($book['file'])) ?>">Open the prayer book</a>
+      <a class="btn btn-primary" href="<?= e(pdf_viewer_url($book['file'], 'temples/ayyappa')) ?>">Open the prayer book</a>
     </div>
   </div>
 </section>
@@ -35,7 +35,7 @@ $book = $d['prayerBook'];
   <ul class="doc-list">
     <?php foreach ($group['items'] as $item): ?>
       <li>
-        <a href="<?= e(asset($item['file'])) ?>"><?= e($item['title']) ?></a>
+        <a href="<?= e(pdf_viewer_url($item['file'], 'temples/ayyappa')) ?>"><?= e($item['title']) ?></a>
         <span class="muted"><?= e($item['pages']) ?> <?= $item['pages'] === 1 ? 'page' : 'pages' ?> &middot; PDF <?= e(size_label($item['file'])) ?></span>
       </li>
     <?php endforeach; ?>
@@ -50,7 +50,7 @@ $book = $d['prayerBook'];
   </div>
   <ul class="page-grid">
     <?php foreach ($d['guide']['pages'] as $p): ?>
-      <li><a href="<?= e(asset($p['file'])) ?>"><span class="page-n"><?= e($p['n']) ?></span><span><?= e($p['label']) ?></span></a></li>
+      <li><a href="<?= e(pdf_viewer_url($p['file'], 'temples/ayyappa')) ?>"><span class="page-n"><?= e($p['n']) ?></span><span><?= e($p['label']) ?></span></a></li>
     <?php endforeach; ?>
   </ul>
 </section>

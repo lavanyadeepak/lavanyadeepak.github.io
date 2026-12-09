@@ -34,7 +34,7 @@ $renderRole = function (array $w, bool $placeholder = false) {
   <h1>Experience and projects</h1>
   <p class="lead"><?= e($resume['basics']['summary'] ?? '') ?></p>
   <div class="btn-row" style="margin-top:24px">
-    <a class="btn btn-primary" href="<?= e(asset('downloads/resume.pdf')) ?>">Resume (PDF)</a>
+    <a class="btn btn-primary" href="<?= e(pdf_viewer_url('downloads/resume.pdf', 'work')) ?>">Resume (PDF)</a>
     <a class="btn btn-ghost" href="<?= e(asset('downloads/resume.docx')) ?>">Resume (Word)</a>
   </div>
 </div>
