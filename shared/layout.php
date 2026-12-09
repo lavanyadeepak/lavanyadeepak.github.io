@@ -30,6 +30,12 @@ $extraCss = $meta['css'] ?? [];
 <?php foreach ($extraCss as $css): ?>
 <link rel="stylesheet" href="<?= e(u($css)) ?>">
 <?php endforeach; ?>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WTSFCX6G"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
