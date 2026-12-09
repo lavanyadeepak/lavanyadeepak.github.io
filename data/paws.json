@@ -1,0 +1,29 @@
+{
+  "title": "Animal welfare",
+  "pages": [
+    {
+      "key": "campaigns",
+      "title": "Campaigns",
+      "lead": "Active campaigns for street dogs and how to support them.",
+      "planned": ["Current campaigns and their goals", "How to take part", "Updates and outcomes"]
+    },
+    {
+      "key": "resources",
+      "title": "Resources",
+      "lead": "Practical help for people who feed, shelter and protect street dogs.",
+      "planned": ["Feeding guidelines", "Vets and clinics", "Adoption", "Legal help and rules"]
+    },
+    {
+      "key": "report",
+      "title": "Report a case",
+      "lead": "What to do when you see an animal in need.",
+      "planned": ["What to note down", "Who to contact", "Report form"]
+    },
+    {
+      "key": "get-involved",
+      "title": "Get involved",
+      "lead": "Ways to help, whatever time you have.",
+      "planned": ["Volunteer", "Donate", "Spread the word"]
+    }
+  ]
+}

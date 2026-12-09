@@ -14,6 +14,21 @@ assets/              css, images, downloads (resume, tips)
 tools/validate.php   run before uploading
 ```
 
+## Microsites
+
+**/temples/** (Global Hindu Temple Network) is routed by `temples/index.php`; views live in `temples/_views/`.
+
+| URL | Data |
+| --- | --- |
+| `/temples/ayyappa` | `data/ayyappa.json`, PDFs in `assets/temples/ayyappa/` |
+| `/temples/siva`, `/temples/siva/<region>`, `/temples/siva/all` | `data/siva.json` (parsed from the Siva PDFs), PDFs in `assets/temples/siva/` |
+| `/temples/divyadesams`, `/temples/divyadesams/<region>`, `/temples/divyadesams/all` | `data/divyadesams.json` |
+| `/temples/chanting`, `/temples/chanting/<category>` | `data/chants.json` |
+
+**/paws/** has four placeholder pages defined in `data/paws.json` (campaigns, resources, report, get-involved). Edit the JSON to rename or add pages.
+
+To add a Siva or Divya Desam temple, copy an entry in its JSON file, give it a unique `slug`, and set `region` to an existing region key. Run `php tools/validate.php` afterwards.
+
 ## Before you upload
 
 1. `php tools/validate.php` — fails on broken JSON, lists remaining `[PLACEHOLDERS]`.

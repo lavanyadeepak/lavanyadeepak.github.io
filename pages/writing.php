@@ -21,7 +21,7 @@ $writing = data('writing');
       <p>The story of a pen name: a college pen-friend, a Sanskrit meaning and a logo.</p>
       <a class="card-link" href="<?= e(u('lavanya')) ?>">Read the story &rarr;</a>
     </div>
-    <div class="card">
+    <div class="card" style="display: none;">
       <div class="card-bar"></div>
       <h3>The Digital Diary</h3>
       <p>A personal diary tool I have used for years to record the day-to-day and decide things calmly. It began in ASP and grew into ASP.NET.</p>

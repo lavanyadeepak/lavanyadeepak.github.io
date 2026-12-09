@@ -1,0 +1,82 @@
+{
+  "title": "Swami Ayyappan",
+  "lead": "Prayers, history and pilgrimage resources for devotees of Swami Ayyappan and pilgrims to Sabarimala.",
+  "prayerBook": {
+    "title": "Ayyappa Prayer Book (English)",
+    "file": "temples/ayyappa/Ayyappa_Prayer_Book_-_English.pdf",
+    "pages": 44,
+    "credit": "Compiled by Sri Siva Vishnu Temple",
+    "contents": [
+      { "title": "Sri Ayyappa Suprabhatam", "page": 2 },
+      { "title": "Vrata Mala Uddhyapana Mantram", "page": 3 },
+      { "title": "Sri Hariharaputra Mandala Puja and Sahasranama Abhisheka Mantram", "page": 4 },
+      { "title": "Sri Hariharaputra Sahasranama Stotram", "page": 17 },
+      { "title": "Sri Dharmasastha Ashtottarashata Namavali", "page": 29 },
+      { "title": "Sri Ayyappa Kavacham", "page": 33 },
+      { "title": "Namaskaram", "page": 36 },
+      { "title": "Sri Ayyappa Namaskaram", "page": 37 },
+      { "title": "Jayamangalam", "page": 42 },
+      { "title": "Sri Harivarasanam (Bhutanatha Ashtakam)", "page": 43 }
+    ]
+  },
+  "groups": [
+    {
+      "key": "prayers",
+      "title": "Prayers and mantras (Tamil)",
+      "items": [
+        { "title": "108 Saranam", "file": "temples/ayyappa/108Saranam.pdf", "pages": 3 },
+        { "title": "Pancharatna Slokam", "file": "temples/ayyappa/PancharathnaSlogam.pdf", "pages": 1 },
+        { "title": "Saranam and mantras", "file": "temples/ayyappa/saranamandmantras.pdf", "pages": 3 }
+      ]
+    },
+    {
+      "key": "history",
+      "title": "History (Tamil)",
+      "items": [
+        { "title": "History of Sri Ayyappa Swami", "file": "temples/ayyappa/AboutAyyappa.pdf", "pages": 2 },
+        { "title": "Sastha details", "file": "temples/ayyappa/sasthadetails.pdf", "pages": 21 }
+      ]
+    },
+    {
+      "key": "pilgrimage",
+      "title": "Pilgrimage",
+      "items": [
+        { "title": "Erumeli to Pamba (Tamil)", "file": "temples/ayyappa/erumeli2pamba.pdf", "pages": 4 },
+        { "title": "Sabarimala calendar 2002 to 2003 (Tamil)", "file": "temples/ayyappa/022.pdf", "pages": 1 },
+        { "title": "Sabarimala telephone numbers (Tamil, 2002 to 2003)", "file": "temples/ayyappa/023.pdf", "pages": 1 },
+        { "title": "Train timings (Tamil, 2002 to 2003)", "file": "temples/ayyappa/024.pdf", "pages": 1 },
+        { "title": "Sabarimala route guide map (Tamil)", "file": "temples/ayyappa/025.pdf", "pages": 1 }
+      ]
+    }
+  ],
+  "guide": {
+    "title": "Sabarimala illustrated guide (Tamil)",
+    "description": "A page-by-page Tamil guide to Sabarimala and Swami Ayyappan, arranged by Tamil letters. Each page is a separate PDF.",
+    "pages": [
+      { "n": 1, "label": "Entrance", "file": "temples/ayyappa/001.pdf" },
+      { "n": 2, "label": "Guide page 2", "file": "temples/ayyappa/002.pdf" },
+      { "n": 3, "label": "Guide page 3", "file": "temples/ayyappa/003.pdf" },
+      { "n": 4, "label": "Guide page 4", "file": "temples/ayyappa/004.pdf" },
+      { "n": 5, "label": "Guide page 5", "file": "temples/ayyappa/005.pdf" },
+      { "n": 6, "label": "Guide page 6", "file": "temples/ayyappa/006.pdf" },
+      { "n": 7, "label": "Guide page 7", "file": "temples/ayyappa/007.pdf" },
+      { "n": 8, "label": "Guide page 8", "file": "temples/ayyappa/008.pdf" },
+      { "n": 9, "label": "Guide page 9", "file": "temples/ayyappa/009.pdf" },
+      { "n": 10, "label": "Guide page 10", "file": "temples/ayyappa/010.pdf" },
+      { "n": 11, "label": "Guide page 11", "file": "temples/ayyappa/011.pdf" },
+      { "n": 12, "label": "Guide page 12", "file": "temples/ayyappa/012.pdf" },
+      { "n": 13, "label": "Guide page 13", "file": "temples/ayyappa/013.pdf" },
+      { "n": 14, "label": "Guide page 14", "file": "temples/ayyappa/014.pdf" },
+      { "n": 15, "label": "Guide page 15", "file": "temples/ayyappa/015.pdf" },
+      { "n": 16, "label": "Guide page 16", "file": "temples/ayyappa/016.pdf" },
+      { "n": 17, "label": "Guide page 17", "file": "temples/ayyappa/017.pdf" },
+      { "n": 18, "label": "Guide page 18", "file": "temples/ayyappa/018.pdf" },
+      { "n": 19, "label": "Guide page 19", "file": "temples/ayyappa/019.pdf" },
+      { "n": 20, "label": "Guide page 20", "file": "temples/ayyappa/020.pdf" },
+      { "n": 21, "label": "Guide page 21", "file": "temples/ayyappa/021.pdf" },
+      { "n": 26, "label": "Around Ayyan (photos)", "file": "temples/ayyappa/026.pdf" },
+      { "n": 27, "label": "Photo page", "file": "temples/ayyappa/027.pdf" },
+      { "n": 28, "label": "Thiruvabaranam", "file": "temples/ayyappa/028.pdf" }
+    ]
+  }
+}

@@ -1,30 +1,108 @@
 <?php
 declare(strict_types=1);
 
-// Stub for the Global Hindu Temple Network microsite. Uses the shared layout with the temples accent.
+/**
+ * Router for the Global Hindu Temple Network microsite.
+ *   /temples/                      home
+ *   /temples/ayyappa               Ayyappa resources
+ *   /temples/siva[/<region|all>]   Siva temples
+ *   /temples/divyadesams[/<region|all>]
+ *   /temples/chanting[/<category>]
+ */
 require __DIR__ . '/../shared/bootstrap.php';
+require __DIR__ . '/_lib.php';
+
+$section = clean_slug($_GET['section'] ?? '');
+$sub     = clean_slug($_GET['sub'] ?? '');
 
 $meta = [
-    'title'       => 'Global Hindu Temple Network',
-    'description' => 'Ayyappa and Siva temples, the 108 Divya Desams, prayer hall and chants.',
-    'nav'         => 'temples',
-    'css'         => ['assets/css/profile.css'],
+    'nav' => 'temples',
+    'css' => ['assets/css/profile.css', 'assets/css/microsite.css'],
+    'js'  => [],
 ];
+$view = 'home';
+$vars = [];
 
+/** Find a region by key in a data file, or null. */
+$findRegion = function (array $regions, string $key): ?array {
+    foreach ($regions as $r) {
+        if ($r['key'] === $key) {
+            return $r;
+        }
+    }
+    return null;
+};
+
+switch ($section) {
+    case '':
+        break;
+
+    case 'ayyappa':
+        $view = 'ayyappa';
+        $vars['d'] = data('ayyappa');
+        break;
+
+    case 'siva':
+        $d = data('siva');
+        if ($sub === '') {
+            $view = 'siva-index';
+        } elseif ($sub === 'all') {
+            $view = 'siva-region';
+            $vars['region'] = ['key' => 'all', 'name' => 'All Siva temples', 'count' => count($d['temples'])];
+            $vars['temples'] = $d['temples'];
+        } elseif ($r = $findRegion($d['regions'], $sub)) {
+            $view = 'siva-region';
+            $vars['region'] = $r;
+            $vars['temples'] = array_values(array_filter($d['temples'], fn ($t) => $t['region'] === $sub));
+        } else {
+            $view = '404';
+        }
+        $vars['d'] = $d;
+        $meta['js'][] = 'assets/js/filter.js';
+        break;
+
+    case 'divyadesams':
+        $d = data('divyadesams');
+        if ($sub === '') {
+            $view = 'divya-index';
+        } elseif ($sub === 'all') {
+            $view = 'divya-region';
+            $vars['region'] = ['key' => 'all', 'name' => 'All 108 Divya Desams', 'count' => 108];
+            $vars['temples'] = $d['temples'];
+        } elseif ($r = $findRegion($d['regions'], $sub)) {
+            $view = 'divya-region';
+            $vars['region'] = $r;
+            $vars['temples'] = array_values(array_filter($d['temples'], fn ($t) => $t['region'] === $sub));
+        } else {
+            $view = '404';
+        }
+        $vars['d'] = $d;
+        $meta['js'][] = 'assets/js/filter.js';
+        break;
+
+    case 'chanting':
+        $d = data('chants');
+        if ($sub === '') {
+            $view = 'chanting-index';
+        } elseif ($r = $findRegion($d['categories'], $sub)) {
+            $view = 'chanting-category';
+            $vars['category'] = $r;
+            $vars['chants'] = array_values(array_filter($d['chants'], fn ($c) => $c['categoryKey'] === $sub));
+        } else {
+            $view = '404';
+        }
+        $vars['d'] = $d;
+        break;
+
+    default:
+        $view = '404';
+}
+
+if ($view === '404') {
+    http_response_code(404);
+}
+
+extract($vars);
 ob_start();
-?>
-<div class="container page-head">
-  <p class="eyebrow">Global Hindu Temple Network</p>
-  <h1>Temples, hymns and pilgrimage</h1>
-  <p class="lead">A searchable directory is on its way. It will replace the old PDF lists with a page for every temple.</p>
-</div>
-<div class="container section">
-  <div class="card-row">
-    <div class="card"><div class="card-bar temples"></div><h3>Ayyappa</h3><p>Temples, history, rituals, pilgrimages and festivals.</p></div>
-    <div class="card"><div class="card-bar temples"></div><h3>Siva temples</h3><p>Prominent temples by region (nadu), with their significance.</p></div>
-    <div class="card"><div class="card-bar temples"></div><h3>Divya Desams</h3><p>The 108 abodes of Lord Vishnu praised by the Alvars.</p></div>
-    <div class="card"><div class="card-bar temples"></div><h3>Prayer hall</h3><p>Choose a sloka and begin praying.</p></div>
-  </div>
-</div>
-<?php
+require __DIR__ . '/_views/' . $view . '.php';
 render_page('temples', $meta, (string) ob_get_clean());

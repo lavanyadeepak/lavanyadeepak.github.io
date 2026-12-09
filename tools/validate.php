@@ -17,7 +17,27 @@ $required = [
     'resume'   => ['basics', 'education', 'skills', 'awards', 'work'],
     'projects' => ['projects'],
     'writing'  => ['blogs', 'tips'],
+    'siva'        => ['regions', 'temples'],
+    'divyadesams' => ['regions', 'temples'],
+    'chants'      => ['categories', 'chants'],
+    'ayyappa'     => ['prayerBook', 'groups', 'guide'],
+    'paws'        => ['pages'],
 ];
+
+/** Collect every "file"/"pdf" path mentioned in a data structure. */
+function referenced_files($node, array &$out = []): array
+{
+    if (is_array($node)) {
+        foreach ($node as $k => $v) {
+            if (($k === 'file' || $k === 'pdf') && is_string($v)) {
+                $out[] = $v;
+            } else {
+                referenced_files($v, $out);
+            }
+        }
+    }
+    return $out;
+}
 
 $errors = 0;
 foreach (glob($dir . '/*.json') as $file) {
@@ -37,6 +57,14 @@ foreach (glob($dir . '/*.json') as $file) {
         $errors++;
     } else {
         echo "ok    {$name}.json\n";
+    }
+
+    // Linked PDFs and downloads must exist under /assets
+    foreach (referenced_files($json) as $rel) {
+        if (!is_file(dirname(__DIR__) . '/assets/' . $rel)) {
+            echo "FAIL  {$name}.json: missing file assets/{$rel}\n";
+            $errors++;
+        }
     }
 
     if (preg_match_all('/\[[A-Z][A-Z0-9 ]{3,}\]|REPLACE_WITH_[A-Z_]+/', $raw, $m)) {

@@ -1,0 +1,65 @@
+/* Styles shared by the temples and paws microsites. Loaded after profile.css. */
+
+[hidden] { display: none !important; }
+
+/* Breadcrumb */
+.crumbs { margin: 0 0 12px; font-size: 14px; color: var(--muted); }
+.crumbs a { color: var(--muted); }
+.crumbs a:hover { color: var(--accent); }
+
+/* Section tabs */
+.tabs { margin-top: 28px; }
+.tabs ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.tabs a { display: inline-block; padding: 10px 18px; border: 1.5px solid var(--line); border-radius: 999px; color: var(--ink); text-decoration: none; font-weight: 500; font-size: 15px; background: var(--surface); }
+.tabs a:hover { border-color: var(--accent); color: var(--accent); }
+.tabs a[aria-current="page"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+
+/* Tile cards (links) */
+.card-tile { display: block; text-decoration: none; color: var(--ink); transition: border-color .15s ease; }
+.card-tile:hover { border-color: var(--accent); color: var(--ink); }
+.card-tile:focus-visible { border-radius: var(--radius); }
+.card-tile p { margin-bottom: 16px; }
+.card-meta { font-size: 14px; font-weight: 600; color: var(--accent); }
+.card-small { flex: 1 1 220px; }
+.card-quad { flex: 1 1 230px; }
+.card-small h3 { margin-top: 0; font-size: 20px; }
+.source-note { margin-top: 24px; font-size: 14px; max-width: 640px; }
+
+/* Filter box */
+.filter { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; margin-bottom: 28px; }
+.filter label { font-weight: 600; }
+.filter input { flex: 1 1 260px; max-width: 420px; font: inherit; color: var(--ink); background: var(--surface); border: 1.5px solid var(--line); border-radius: 10px; padding: 11px 14px; }
+.filter input:focus { border-color: var(--accent); outline: none; box-shadow: 0 0 0 3px rgba(0, 0, 0, .12); }
+
+/* Temple cards */
+.t-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 20px; }
+.t-card { background: var(--surface); border: 1px solid var(--line-soft); border-radius: var(--radius); padding: 22px 24px; display: flex; flex-direction: column; }
+.t-card h3 { font-size: 22px; margin: 2px 0 6px; }
+.t-num { margin: 0; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); font-weight: 600; }
+.t-deities { margin: 0 0 12px; color: var(--muted); }
+.facts { margin: 0 0 14px; display: grid; gap: 8px; font-size: 14px; }
+.facts dt { font-weight: 600; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.facts dd { margin: 0; }
+.t-map { margin-top: auto; font-weight: 600; font-size: 14px; }
+
+/* Document lists (Ayyappa) */
+.doc-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.doc-list li { display: flex; flex-wrap: wrap; gap: 4px 24px; justify-content: space-between; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.doc-list a { font-weight: 600; }
+.toc { margin: 0; padding-left: 1.4em; max-width: 640px; }
+.toc li { padding: 6px 0; }
+.page-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); gap: 10px; }
+.page-grid a { display: flex; align-items: center; gap: 12px; padding: 12px 14px; background: var(--surface); border: 1px solid var(--line-soft); border-radius: 12px; text-decoration: none; color: var(--ink); }
+.page-grid a:hover { border-color: var(--accent); }
+.page-n { min-width: 28px; text-align: center; font-weight: 700; color: var(--accent); }
+
+/* Chants */
+.chant-list { list-style: none; margin: 0 0 32px; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 380px), 1fr)); gap: 16px; }
+.chant { background: var(--surface); border: 1px solid var(--line-soft); border-radius: var(--radius); padding: 18px 20px; }
+.chant h3 { font-size: 20px; margin: 0 0 6px; }
+.chant p { margin: 0 0 10px; font-size: 14px; }
+.chant audio { width: 100%; }
+
+/* Placeholder */
+.placeholder-box { border: 2px dashed var(--line); border-radius: var(--radius); padding: 32px; max-width: 640px; background: var(--surface); }
+.placeholder-box h2 { font-size: 28px; margin-bottom: 12px; }

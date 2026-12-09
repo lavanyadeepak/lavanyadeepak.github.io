@@ -7,11 +7,16 @@ RewriteEngine On
 # Never serve raw data, tooling or PHP includes
 RewriteRule ^(data|tools)/ - [F,L]
 RewriteRule ^shared/.*\.php$ - [F,L]
+RewriteRule ^(temples|paws)/_ - [F,L]
 
 # Real files and folders (assets, /temples/, /paws/) are served directly
 RewriteCond %{REQUEST_FILENAME} -f [OR]
 RewriteCond %{REQUEST_FILENAME} -d
 RewriteRule ^ - [L]
+
+# Microsites: /temples/siva/pandya -> temples/index.php?section=siva&sub=pandya
+RewriteRule ^temples/([a-z0-9-]+)/?([a-z0-9-]*)/?$ temples/index.php?section=$1&sub=$2 [L,QSA]
+RewriteRule ^paws/([a-z0-9-]+)/?$ paws/index.php?section=$1 [L,QSA]
 
 # Everything else goes to the profile router: /work -> index.php?page=work
 RewriteRule ^([a-z0-9-]+)/?$ index.php?page=$1 [L,QSA]
@@ -25,6 +30,7 @@ Header set Referrer-Policy "strict-origin-when-cross-origin"
 <IfModule mod_expires.c>
 ExpiresActive On
 ExpiresByType text/css "access plus 1 week"
+ExpiresByType application/javascript "access plus 1 week"
 ExpiresByType image/png "access plus 1 month"
 ExpiresByType image/jpeg "access plus 1 month"
 ExpiresByType application/pdf "access plus 1 month"

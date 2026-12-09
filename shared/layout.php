@@ -37,7 +37,7 @@ $extraCss = $meta['css'] ?? [];
 <header class="site-header">
   <div class="container header-row">
     <a class="brand" href="<?= e(u()) ?>">
-      <span  aria-hidden="true"><img src="<?= e(u('assets/img/ldicon.png')) ?>" alt="LD"></span>
+      <span aria-hidden="true"><img src="<?= e(u('assets/img/ldicon.png')) ?>" alt="LD"></span>
       <span class="brand-name"><?= e($site['name']) ?></span>
     </a>
     <nav aria-label="Main">
@@ -72,5 +72,8 @@ $extraCss = $meta['css'] ?? [];
   </div>
   <div class="container footer-note muted">&copy; <?= e(date('Y')) ?> <?= e($site['name']) ?></div>
 </footer>
+<?php foreach ($meta['js'] ?? [] as $js): ?>
+<script src="<?= e(u($js)) ?>" defer></script>
+<?php endforeach; ?>
 </body>
 </html>
