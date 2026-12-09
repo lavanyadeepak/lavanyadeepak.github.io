@@ -8,6 +8,7 @@ RewriteEngine On
 RewriteRule ^(data|tools)/ - [F,L]
 RewriteRule ^shared/.*\.php$ - [F,L]
 RewriteRule ^(temples|paws)/_ - [F,L]
+RewriteRule ^(?:\.htpasswd|chants\.prod\.json)$ - [F,L]
 
 # Real files and folders (assets, /temples/, /paws/) are served directly
 RewriteCond %{REQUEST_FILENAME} -f [OR]

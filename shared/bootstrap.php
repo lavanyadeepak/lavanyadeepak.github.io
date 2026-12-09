@@ -23,6 +23,26 @@ function data(string $name): array
         $path = SITE_ROOT . '/data/' . $name . '.json';
         $decoded = is_file($path) ? json_decode((string) file_get_contents($path), true) : null;
         $cache[$name] = is_array($decoded) ? $decoded : [];
+
+        // chants.prod.json is the publishing source for recording metadata.
+        // Overlay its authorization flag without duplicating the full dataset
+        // in the site-facing data file.
+        if ($name === 'chants' && isset($cache[$name]['chants']) && is_file(SITE_ROOT . '/chants.prod.json')) {
+            $published = json_decode((string) file_get_contents(SITE_ROOT . '/chants.prod.json'), true);
+            $authorization = [];
+            if (is_array($published)) {
+                foreach ($published as $chant) {
+                    if (is_array($chant) && isset($chant['chanturl'])) {
+                        $authorization[(string) $chant['chanturl']] = strtolower((string) ($chant['authorization'] ?? 'no'));
+                    }
+                }
+            }
+            foreach ($cache[$name]['chants'] as &$chant) {
+                $url = (string) ($chant['url'] ?? '');
+                $chant['authorization'] = $authorization[$url] ?? 'no';
+            }
+            unset($chant);
+        }
     }
     return $cache[$name];
 }

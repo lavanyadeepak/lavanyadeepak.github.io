@@ -14,6 +14,27 @@ require __DIR__ . '/_lib.php';
 
 $section = clean_slug($_GET['section'] ?? '');
 $sub     = clean_slug($_GET['sub'] ?? '');
+$authError = '';
+
+if ($section === 'chanting') {
+    chant_start_session();
+    if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+        $csrf = (string) ($_POST['csrf'] ?? '');
+        if (!hash_equals(chant_csrf_token(), $csrf)) {
+            $authError = 'Your session expired. Please try again.';
+        } elseif (($_POST['auth_action'] ?? '') === 'logout') {
+            unset($_SESSION['chant_authenticated']);
+            header('Location: ' . strtok((string) $_SERVER['REQUEST_URI'], '?'));
+            exit;
+        } elseif (chant_verify_credentials(trim((string) ($_POST['username'] ?? '')), (string) ($_POST['password'] ?? ''))) {
+            $_SESSION['chant_authenticated'] = true;
+            header('Location: ' . strtok((string) $_SERVER['REQUEST_URI'], '?'));
+            exit;
+        } else {
+            $authError = 'The username or password was not recognised.';
+        }
+    }
+}
 
 $meta = [
     'nav' => 'temples',
@@ -92,6 +113,7 @@ switch ($section) {
             $view = '404';
         }
         $vars['d'] = $d;
+        $vars['authError'] = $authError;
         break;
 
     default:

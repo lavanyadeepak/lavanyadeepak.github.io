@@ -66,3 +66,45 @@ function id_num(string $id): int
 {
     return (int) $id;
 }
+
+function chant_start_session(): void
+{
+    if (session_status() === PHP_SESSION_NONE) {
+        session_set_cookie_params([
+            'httponly' => true,
+            'samesite' => 'Lax',
+            'secure' => !empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off',
+        ]);
+        session_start();
+    }
+}
+
+function chant_is_authenticated(): bool
+{
+    return !empty($_SESSION['chant_authenticated']);
+}
+
+function chant_csrf_token(): string
+{
+    if (empty($_SESSION['chant_csrf'])) {
+        $_SESSION['chant_csrf'] = bin2hex(random_bytes(32));
+    }
+    return (string) $_SESSION['chant_csrf'];
+}
+
+/** Validate credentials against SITE_ROOT/.htpasswd (bcrypt or crypt hashes). */
+function chant_verify_credentials(string $username, string $password): bool
+{
+    $path = SITE_ROOT . '/.htpasswd';
+    if ($username === '' || !is_readable($path)) {
+        return false;
+    }
+
+    foreach ((array) file($path, FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES) as $line) {
+        [$entryUser, $hash] = array_pad(explode(':', trim($line), 2), 2, '');
+        if (hash_equals($entryUser, $username) && $hash !== '') {
+            return password_verify($password, $hash) || hash_equals($hash, crypt($password, $hash));
+        }
+    }
+    return false;
+}

@@ -59,6 +59,15 @@
 .chant h3 { font-size: 20px; margin: 0 0 6px; }
 .chant p { margin: 0 0 10px; font-size: 14px; }
 .chant audio { width: 100%; }
+.chant-auth { display: flex; justify-content: flex-end; align-items: center; gap: 10px; margin-top: 14px; }
+.inline-form { display: inline; }
+.text-button { border: 0; padding: 0; color: var(--accent); background: transparent; font: inherit; text-decoration: underline; cursor: pointer; }
+.auth-dialog { width: min(92vw, 380px); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; color: var(--ink); background: var(--surface); }
+.auth-dialog::backdrop { background: rgba(0, 0, 0, .45); }
+.auth-dialog label { display: grid; gap: 6px; margin: 14px 0; font-weight: 600; }
+.auth-dialog input:not([type="hidden"]) { width: 100%; box-sizing: border-box; padding: 10px; font: inherit; }
+.dialog-actions { display: flex; align-items: center; gap: 16px; margin-top: 20px; }
+.auth-error { color: #a33; }
 
 /* Placeholder */
 .placeholder-box { border: 2px dashed var(--line); border-radius: var(--radius); padding: 32px; max-width: 640px; background: var(--surface); }
