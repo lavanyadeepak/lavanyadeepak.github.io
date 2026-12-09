@@ -47,6 +47,9 @@ $renderRole = function (array $w, bool $placeholder = false) {
         <h3><?= e($p['title']) ?></h3>
         <p><?= e($p['summary']) ?></p>
         <div class="stack"><?= e(implode(', ', $p['stack'])) ?></div>
+        <?php if (!empty($p['url'])): ?>
+          <a href="<?= e($p['url']) ?>" target="_blank" rel="noopener noreferrer">View project</a>
+        <?php endif; ?>
       </div>
     <?php endforeach; ?>
   </div>

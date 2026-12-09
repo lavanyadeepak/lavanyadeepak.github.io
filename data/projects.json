@@ -7,7 +7,7 @@
       "stack": ["Node", "EJS", "SQLite"],
       "featured": true,
       "placeholder": false,
-      "url": null
+      "url": "https://github.com/lavanyadeepak/todolist/"
     },
     {
       "id": "spiritual-chanting",
@@ -16,7 +16,7 @@
       "stack": ["Javascript", "HTML", "CSS"],
       "featured": true,
       "placeholder": false,
-      "url": null
+      "url": "https://github.com/lavanyadeepak/spiritualchanting"
     },
     {
       "id": "spiritual-chanting-android",
@@ -25,16 +25,16 @@
       "stack": ["Flutter"],
       "featured": true,
       "placeholder": true,
-      "url": null
+      "url": "https://github.com/lavanyadeepak/spiritualchanting_app"
     },
     {
-      "id": "tweet-helper",
+      "id": "LD Tweet Bank",
       "title": "Tweet Bank",
       "summary": "A tool to generate tweets from a bank of pre-written tweets, allowing users to click a button to post a tweet from the bank or copy a tweet to their clipboard.",
       "stack": ["Node", "Express", "JSON"],
       "featured": true,
       "placeholder": false,
-      "url": null
+      "url": "https://github.com/lavanyadeepak/ldtweetbank"
     }
   ]
 }
