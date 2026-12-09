@@ -13,7 +13,7 @@ $older    = array_slice($work, 8);
 
 /** Render one timeline entry. */
 $renderRole = function (array $w, bool $placeholder = false) {
-    $dates = $placeholder ? '[START] to Present' : month_year($w['startDate'] ?? null) . ' to ' . month_year($w['endDate'] ?? null);
+    $dates = $placeholder ? 'June 2025 to Present' : month_year($w['startDate'] ?? null) . ' to ' . month_year($w['endDate'] ?? null);
     ?>
     <li<?= $placeholder ? ' class="placeholder"' : '' ?>>
       <div class="when"><?= e($dates) ?></div>
