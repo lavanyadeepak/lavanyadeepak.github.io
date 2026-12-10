@@ -25,5 +25,71 @@
       "lead": "Ways to help, whatever time you have.",
       "planned": ["Volunteer", "Donate", "Spread the word"]
     }
+  ],
+  "default_city": "chennai",
+  "cities": [
+    {
+      "key": "chennai",
+      "name": "Chennai",
+      "state": "Tamil Nadu",
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "radius_km": 55,
+      "emergency": [
+        {"label": "Greater Chennai Corporation (GCC)", "purpose": "ABC / rabies helpline", "phone": "1913"},
+        {"label": "Blue Cross of India, Guindy", "purpose": "Rescue and outpatient care", "phone": "+914422354959"},
+        {"label": "Madras Veterinary College, Vepery", "purpose": "Emergency and trauma care", "phone": "+914425381506"}
+      ],
+      "resources": [
+        {
+          "category": "feeding",
+          "label": "Feeding guidelines",
+          "title": "Safe and responsible feeding",
+          "items": [
+            "Safe staples: plain rice with curd or buttermilk, boiled chicken or eggs without cooked bones, and dog-safe biscuits in moderation.",
+            "Avoid chocolate, onions, garlic, grapes, raisins, spicy or salty leftovers, and sugary treats.",
+            "Feed away from traffic and building gates, clean up bowls afterwards, and leave fresh water in a shaded corner."
+          ]
+        },
+        {
+          "category": "vets",
+          "label": "Vets and clinics",
+          "title": "Chennai emergency directory",
+          "items": [
+            "Blue Cross of India (Guindy): Rescue and outpatient care — +91 44 2235 4959",
+            "Madras Veterinary College (Vepery): Emergency and trauma care — +91 44 2538 1506",
+            "Greater Chennai Corporation: ABC / rabies helpline — 1913"
+          ]
+        },
+        {
+          "category": "adoption",
+          "label": "Adoption",
+          "title": "Adopt local Indies",
+          "items": [
+            "Plan basic deworming and core vaccinations, including anti-rabies.",
+            "Plan spaying or neutering with a veterinarian around six to eight months where appropriate.",
+            "Never permanently relocate an adult community dog unless it is safely adopted into a secure home."
+          ]
+        },
+        {
+          "category": "legal",
+          "label": "Legal help and rules",
+          "title": "Know your rights as a feeder",
+          "items": [
+            "Animal Birth Control Rules, 2023: feeding arrangements should be agreed at a suitable designated spot rather than prohibited outright.",
+            "Community dogs are territorial; relocation to unfamiliar areas can endanger them and disrupt sterilisation and vaccination work.",
+            "Harming, poisoning, or maiming animals should be reported to the police and the relevant local authority."
+          ]
+        }
+      ],
+      "report": {
+        "whatsapp": "919445407856",
+        "contacts": [
+          "Road accidents or trauma: Madras Veterinary College or Blue Cross ambulance.",
+          "Rabies or aggressive behaviour: GCC 1913 or the relevant municipal helpline.",
+          "Minor wounds or maggots: contact a veterinarian before administering medication."
+        ]
+      }
+    }
   ]
 }
