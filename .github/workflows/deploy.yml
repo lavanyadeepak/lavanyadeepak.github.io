@@ -1,14 +1,9 @@
-name: 🚀 Deploy website on push
-
-on:
-  push:
-    branches:
-      - master
-
 jobs:
   web-deploy:
     name: 🎉 Deploy to homepage
     runs-on: ubuntu-latest
+    environment: Production
+
     steps:
       - name: 🚚 Get latest code
         uses: actions/checkout@v4
@@ -21,8 +16,3 @@ jobs:
           password: ${{ secrets.FTP_PASSWORD }}
           port: ${{ secrets.FTP_PORT }}
           server-dir: homepage/
-          exclude: |
-            **/.git*
-            **/.git*/**
-            **/.github/**
-            **/node_modules/**
