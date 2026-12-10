@@ -1,12 +1,20 @@
-const ALLOWED_ORIGIN = "https://rf.gd";
+const ALLOWED_ORIGINS = new Set([
+  "https://rf.gd",
+  "https://www.rf.gd",
+  "https://lavanyadeepak.github.io",
+  "http://localhost:8088",
+  "http://127.0.0.1:8088",
+]);
 const MAX_ATTACHMENTS = 5;
 const MAX_ATTACHMENT_BYTES = 10 * 1024 * 1024;
 const MAX_TOTAL_ATTACHMENT_BYTES = 20 * 1024 * 1024;
 
 export default {
   async fetch(request, env) {
+    const requestOrigin = request.headers.get("Origin") || "";
+    const allowedOrigin = ALLOWED_ORIGINS.has(requestOrigin) ? requestOrigin : "https://lavanyadeepak.github.io";
     const corsHeaders = {
-      "Access-Control-Allow-Origin": ALLOWED_ORIGIN,
+      "Access-Control-Allow-Origin": allowedOrigin,
       "Access-Control-Allow-Methods": "POST, OPTIONS",
       "Access-Control-Allow-Headers": "Content-Type",
     };
@@ -20,11 +28,23 @@ export default {
     }
 
     try {
-      const data = await request.json();
+      let data;
+      let attachments;
+      const contentType = request.headers.get("Content-Type") || "";
+      if (contentType.includes("multipart/form-data")) {
+        const form = await request.formData();
+        data = JSON.parse(String(form.get("payload") || "{}"));
+        attachments = normaliseAttachments([...form.entries()]
+          .filter(([name, value]) => name === "media" && value instanceof Blob)
+          .map(([, value]) => ({ name: value.name, blob: value })));
+      } else {
+        data = await request.json();
+        attachments = normaliseAttachments(data.attachments);
+      }
 
       // Silently drop bot submissions that fill the hidden honeypot field.
       if (data.website) {
-        return jsonResponse({ status: "ok" }, 200, corsHeaders);
+        return jsonResponse({ status: "ok", ok: true }, 200, corsHeaders);
       }
 
       if (!data.turnstileToken) {
@@ -51,7 +71,7 @@ export default {
         return jsonResponse({ status: "error", message: "CAPTCHA verification failed" }, 403, corsHeaders);
       }
 
-      const attachments = normaliseAttachments(data.attachments);
+      attachments = attachments || [];
       const text = buildTelegramHtml(data);
       const channelId = env.CHANNEL_ID || "@petcarevolunteer";
 
@@ -66,7 +86,7 @@ export default {
         await sendAttachment(env, channelId, attachments[index], index);
       }
 
-      return jsonResponse({ status: "ok" }, 200, corsHeaders);
+      return jsonResponse({ status: "ok", ok: true }, 200, corsHeaders);
     } catch (error) {
       return jsonResponse({ status: "error", message: error instanceof Error ? error.message : "Unexpected error" }, 500, corsHeaders);
     }
@@ -148,7 +168,7 @@ function normaliseAttachments(items) {
   if (items.length > MAX_ATTACHMENTS) throw new Error(`Maximum ${MAX_ATTACHMENTS} attachments allowed`);
   let totalBytes = 0;
   return items.map((item, index) => {
-    const blob = attachmentToBlob(item);
+    const blob = item && item.blob instanceof Blob ? item.blob : attachmentToBlob(item);
     if (!blob || blob.size === 0) throw new Error(`Invalid attachment ${index + 1}`);
     if (blob.size > MAX_ATTACHMENT_BYTES) throw new Error(`Attachment ${index + 1} exceeds 10 MB`);
     totalBytes += blob.size;

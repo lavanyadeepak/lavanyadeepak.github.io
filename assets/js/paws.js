@@ -143,7 +143,7 @@
         // No Content-Type header: the browser sets the multipart boundary.
         const res = await fetch(WORKER_URL, { method: 'POST', body: fd });
         const out = await res.json();
-        if (!out.ok) throw new Error(out.message || out.error || 'The server rejected the alert.');
+        if (!out.ok && out.status !== 'ok') throw new Error(out.message || out.error || 'The server rejected the alert.');
 
         form.reset();
         tags.clear();
