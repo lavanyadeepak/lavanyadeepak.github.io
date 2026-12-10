@@ -1,0 +1,212 @@
+:root {
+  --bg-cream: #F7F5EE;
+  --card-bg: #FCFBF7;
+  --border-subtle: #E2DFD5;
+  --text-primary: #1F2421;
+  --text-muted: #5C635E;
+  --accent-green: #2C4C3B;
+  --accent-green-hover: #213A2D;
+  --accent-soft: #E8EFEA;
+  --alert-bg: #FDF4F2;
+  --alert-border: #E8C5BE;
+  --alert-text: #8A2C1D;
+}
+
+/* Sub-navigation Pills */
+.paws-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 1.5rem 0 2.5rem;
+}
+
+.paws-location { display: flex; flex-wrap: wrap; align-items: end; gap: .65rem; margin-bottom: 1.5rem; }
+.paws-location label { width: 100%; font-weight: 600; color: var(--text-primary); }
+.paws-location select { min-width: 12rem; padding: .65rem .85rem; border: 1px solid var(--border-subtle); border-radius: 8px; background: #fff; font: inherit; }
+.paws-location-status { align-self: center; color: var(--text-muted); font-size: .9rem; }
+.paws-actions { display: flex; flex-wrap: wrap; gap: .6rem; }
+.paws-card[hidden] { display: none; }
+.paws-form-status { color: var(--text-muted); font-size: .9rem; }
+
+.paws-pill {
+  padding: 0.45rem 1.1rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-subtle);
+  background: var(--card-bg);
+  color: var(--text-primary);
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.15s ease;
+  cursor: pointer;
+}
+
+.paws-pill:hover {
+  border-color: var(--accent-green);
+}
+
+.paws-pill.active {
+  background: var(--accent-green);
+  color: #FFFFFF;
+  border-color: var(--accent-green);
+}
+
+/* Grid & Cards */
+.paws-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.25rem;
+  margin-bottom: 2.5rem;
+}
+
+.paws-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.paws-card h3 {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 1.25rem;
+  margin: 0.4rem 0 0.6rem;
+  color: var(--text-primary);
+}
+
+.paws-card p, .paws-card li {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+.paws-tag {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.2rem 0.6rem;
+  border-radius: 6px;
+  background: var(--accent-soft);
+  color: var(--accent-green);
+  width: fit-content;
+}
+
+/* Emergency Banner */
+.paws-emergency {
+  background: var(--alert-bg);
+  border: 1px solid var(--alert-border);
+  border-radius: 12px;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.paws-emergency h2 {
+  color: var(--alert-text);
+  font-size: 1.1rem;
+  margin: 0 0 0.4rem;
+}
+
+/* Interactive Checklist & Forms */
+.paws-checklist {
+  list-style: none;
+  padding: 0;
+  margin: 0.75rem 0 0;
+}
+
+.paws-checklist li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  margin-bottom: 0.65rem;
+}
+
+.paws-checklist input[type="checkbox"] {
+  margin-top: 0.3rem;
+  accent-color: var(--accent-green);
+  width: 16px;
+  height: 16px;
+}
+
+.paws-form-group {
+  margin-bottom: 1rem;
+}
+
+.paws-form-group label {
+  display: block;
+  font-size: 0.88rem;
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+  color: var(--text-primary);
+}
+
+.paws-form-group input,
+.paws-form-group select,
+.paws-form-group textarea {
+  width: 100%;
+  padding: 0.65rem 0.85rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  background: #FFFFFF;
+  font-family: inherit;
+  font-size: 0.95rem;
+  box-sizing: border-box;
+}
+
+.paws-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.65rem 1.3rem;
+  border-radius: 999px;
+  border: 1px solid var(--accent-green);
+  background: var(--accent-green);
+  color: #FFFFFF;
+  font-size: 0.92rem;
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.paws-btn:hover {
+  background: var(--accent-green-hover);
+}
+
+.paws-btn-outline {
+  background: transparent;
+  color: var(--accent-green);
+}
+
+.paws-btn-outline:hover {
+  background: var(--accent-soft);
+}
+
+/* Legal Accordions */
+details.paws-accordion {
+  border-top: 1px solid var(--border-subtle);
+  padding: 0.85rem 0;
+}
+
+details.paws-accordion:last-child {
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+details.paws-accordion summary {
+  font-weight: 600;
+  cursor: pointer;
+  color: var(--text-primary);
+  list-style: none;
+}
+
+details.paws-accordion summary::-webkit-details-marker {
+  display: none;
+}
+
+details.paws-accordion p {
+  margin: 0.6rem 0 0;
+}
