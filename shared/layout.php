@@ -9,6 +9,21 @@ $fullTitle = $title !== '' ? $title . ' | ' . $site['name'] : $site['name'] . ' 
 $description = $meta['description'] ?? $site['description'];
 $activeNav = $meta['nav'] ?? '';
 $extraCss = $meta['css'] ?? [];
+$socialIcons = [
+  'x / twitter' => 'x',
+  'github' => 'github',
+  'linkedin' => 'linkedin',
+  'facebook' => 'facebook',
+  'instagram' => 'instagram',
+  'mastodon' => 'mastodon',
+  'tumblr' => 'tumblr',
+  'reddit' => 'reddit',
+  'pinterest' => 'pinterest',
+  'threads' => 'threads',
+  'bluesky' => 'bluesky',
+  'telegram' => 'telegram',
+  'whatsapp' => 'whatsapp',
+];
 ?>
 <!DOCTYPE html>
 <html lang="en" data-theme="<?= e($theme) ?>">
@@ -72,7 +87,20 @@ $extraCss = $meta['css'] ?? [];
     </div>
     <ul class="footer-links">
       <?php foreach ($site['social'] as $s): ?>
-        <li><a href="<?= e($s['url']) ?>" rel="me noopener"><?= e($s['label']) ?></a></li>
+        <?php
+          $socialLabel = trim($s['label']);
+          $socialSlug = $socialIcons[strtolower($socialLabel)] ?? null;
+        ?>
+        <li>
+          <a class="social-link" href="<?= e($s['url']) ?>" rel="me noopener" aria-label="<?= e($socialLabel) ?>" title="<?= e($socialLabel) ?>">
+            <?php if ($socialSlug): ?>
+              <img src="https://cdn.simpleicons.org/<?= e($socialSlug) ?>" alt="" aria-hidden="true" loading="lazy">
+            <?php else: ?>
+              <span aria-hidden="true"><?= e(strtoupper(substr($socialLabel, 0, 1))) ?></span>
+            <?php endif; ?>
+            <span class="visually-hidden"><?= e($socialLabel) ?></span>
+          </a>
+        </li>
       <?php endforeach; ?>
     </ul>
   </div>

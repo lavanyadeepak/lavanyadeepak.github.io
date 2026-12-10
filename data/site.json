@@ -17,7 +17,18 @@
   "social": [
     { "label": "X / Twitter", "url": "https://twitter.com/lavanyadeepak" },
     { "label": "GitHub", "url": "https://github.com/lavanyadeepak" },
-    { "label": "Blog", "url": "https://deepakvasudevan.blogspot.com/" }
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/lavanyadeepak" },
+    { "label": "Facebook", "url": "https://www.facebook.com/ldlavanyadeepak" },
+    { "label": "Instagram", "url": "https://www.instagram.com/lavydeepak" },
+    { "label": " Mastodon", "url": "https://mastodon.social/@lavanyadeepak" },
+    { "label": "Tumblr", "url": "https://www.tumblr.com/lavanyadeepak" },
+    { "label": "Reddit", "url": "https://www.reddit.com/user/lavanyadeepak" },
+    { "label": "PInterest", "url": "https://www.pinterest.com/lavydeepak" },
+    { "label": "Threads", "url": "https://www.threads.net/@lavanyadeepak" },
+    { "label": "Bluesky", "url": "https://bsky.app/profile/lavanyadeepak.bsky.social" },
+    { "label": "Telegram", "url": "https://t.me/lavanyadeepak" },
+    { "label": "Arattai", "url": "https://www.arattai.in/lavanyadeepak" },
+    { "label": "Whatsapp", "url": "https://www.whatsapp.com/lavydeepak" }
   ],
   "about": [
     "I am a developer and community builder. I started on the web in the late 1990s, building homepages while still in college, and I have been building ever since: intranet and extranet portals, healthcare microservices, document systems and small tools for myself.",
