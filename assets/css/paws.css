@@ -27,6 +27,15 @@
 .paws-actions { display: flex; flex-wrap: wrap; gap: .6rem; }
 .paws-card[hidden] { display: none; }
 .paws-form-status { color: var(--text-muted); font-size: .9rem; }
+.paws-field-label { display: block; font-size: .88rem; font-weight: 600; margin-bottom: .35rem; color: var(--text-primary); }
+.paws-inline-field { display: flex; gap: .6rem; align-items: stretch; }
+.paws-inline-field input { flex: 1; min-width: 0; }
+.paws-chip-group, .paws-selected-tags { display: flex; flex-wrap: wrap; gap: .45rem; }
+.paws-chip, .paws-selected-tags span { padding: .35rem .7rem; border: 1px solid var(--border-subtle); border-radius: 999px; background: var(--card-bg); color: var(--text-primary); font: inherit; font-size: .86rem; cursor: pointer; }
+.paws-chip.active, .paws-selected-tags span { border-color: var(--accent-green); background: var(--accent-soft); color: var(--accent-green); }
+.paws-chip:hover { border-color: var(--accent-green); }
+.paws-form-group small { display: block; margin-top: .35rem; color: var(--text-muted); }
+@media (max-width: 640px) { .paws-inline-field { flex-direction: column; } }
 
 .paws-pill {
   padding: 0.45rem 1.1rem;
