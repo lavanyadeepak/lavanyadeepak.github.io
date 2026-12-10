@@ -1,3 +1,10 @@
+name: 🚀 Deploy website on push
+
+on:
+  push:
+    branches:
+      - master
+
 jobs:
   web-deploy:
     name: 🎉 Deploy to homepage
@@ -16,3 +23,8 @@ jobs:
           password: ${{ secrets.FTP_PASSWORD }}
           port: ${{ secrets.FTP_PORT }}
           server-dir: homepage/
+          exclude: |
+            **/.git*
+            **/.git*/**
+            **/.github/**
+            **/node_modules/**
